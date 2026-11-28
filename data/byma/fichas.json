@@ -1,5 +1,5 @@
 {
- "corrida": "2026-11-28T16:10:25-03:00",
+ "corrida": "2026-11-28T20:47:00-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -176,10 +176,6 @@
    "http": 200,
    "montoNominal": 400000000,
    "montoResidual": 400000000
-  },
-  "BCRA": {
-   "estado": "Sin datos",
-   "http": 200
   },
   "BDCKO": {
    "estado": "Sin datos",
@@ -1622,10 +1618,6 @@
    "http": 200,
    "montoNominal": 68415046,
    "montoResidual": 68415046
-  },
-  "ROKU": {
-   "estado": "Sin datos",
-   "http": 200
   },
   "RUCDO": {
    "estado": "OK",
