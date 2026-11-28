@@ -1,0 +1,2586 @@
+{
+ "corrida": "2026-11-28T16:10:25-03:00",
+ "fichas": {
+  "AE38": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 12324977546,
+   "montoResidual": 12324977546
+  },
+  "AEC2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 121990601,
+   "montoResidual": 60995300.5
+  },
+  "AEC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50000000,
+   "montoResidual": 50000000
+  },
+  "AER1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 306000066,
+   "montoResidual": 4511864.18
+  },
+  "AER4O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 62016667,
+   "montoResidual": 39988346.88
+  },
+  "AER5O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 137989000,
+   "montoResidual": 137989000
+  },
+  "AERAO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 53066000,
+   "montoResidual": 1250187.82
+  },
+  "AERBO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 28756612,
+   "montoResidual": 28756612
+  },
+  "AFCIO": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "AFCJO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 39996813,
+   "montoResidual": 39996813
+  },
+  "AFCKO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 7035509,
+   "montoResidual": 7035509
+  },
+  "AFCLO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 30544114,
+   "montoResidual": 30544114
+  },
+  "AFCMO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 20346573,
+   "montoResidual": 20346573
+  },
+  "AFCNO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 58439748065,
+   "montoResidual": 58439748065
+  },
+  "AFCOO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 13016076,
+   "montoResidual": 13016076
+  },
+  "AFCPO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 12833373,
+   "montoResidual": 12833373
+  },
+  "AFCRO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 15152253,
+   "montoResidual": 15152253
+  },
+  "AFCTO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 11216164,
+   "montoResidual": 11216164
+  },
+  "AL29": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1394901484,
+   "montoResidual": 836940890.4
+  },
+  "AL30": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 13102738119,
+   "montoResidual": 8385752396.16
+  },
+  "AL35": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 20243999549,
+   "montoResidual": 20243999549
+  },
+  "AL41": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1542233749,
+   "montoResidual": 1542233749
+  },
+  "AN29": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1000000000,
+   "montoResidual": 1000000000
+  },
+  "AO27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2000370497,
+   "montoResidual": 2000370497
+  },
+  "AO28": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2000369685,
+   "montoResidual": 2000369685
+  },
+  "AO29": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1225915864,
+   "montoResidual": 1225915864
+  },
+  "ARC1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 272949631,
+   "montoResidual": 266334969.64
+  },
+  "BACAO": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "BACGO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 530000000,
+   "montoResidual": 530000000
+  },
+  "BACHO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 400000000,
+   "montoResidual": 400000000
+  },
+  "BCRA": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "BDCKO": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "BF38O": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "BF39O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50000000,
+   "montoResidual": 50000000
+  },
+  "BF40O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 36503161,
+   "montoResidual": 36503161
+  },
+  "BF41O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 45457222222,
+   "montoResidual": 45457222222
+  },
+  "BF44O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 48018887,
+   "montoResidual": 48018887
+  },
+  "BF45O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 25072002,
+   "montoResidual": 25072002
+  },
+  "BF46O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 83914298305,
+   "montoResidual": 83914298305
+  },
+  "BF47O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 161298353596,
+   "montoResidual": 161298353596
+  },
+  "BF48O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 42074070,
+   "montoResidual": 42074070
+  },
+  "BF49O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 34323771,
+   "montoResidual": 34323771
+  },
+  "BF50O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 58729484,
+   "montoResidual": 58729484
+  },
+  "BGC4O": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "BGC5O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 39338295,
+   "montoResidual": 39338295
+  },
+  "BGC6O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 16434376,
+   "montoResidual": 16434376
+  },
+  "BPCTO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 5013156,
+   "montoResidual": 5013156
+  },
+  "BPCUO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 27307959,
+   "montoResidual": 27307959
+  },
+  "BPCVO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 20142407,
+   "montoResidual": 20142407
+  },
+  "BPCWO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 32499122,
+   "montoResidual": 32499122
+  },
+  "BPCXD": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 46625144,
+   "montoResidual": 46625144
+  },
+  "BPOA7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 115439794,
+   "montoResidual": 115439794
+  },
+  "BPOA8": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 281725850,
+   "montoResidual": 281725850
+  },
+  "BPOB7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 941046006,
+   "montoResidual": 941046006
+  },
+  "BPOB8": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 563451700,
+   "montoResidual": 563451700
+  },
+  "BPOC7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1494011529,
+   "montoResidual": 1494011529
+  },
+  "BPOD7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1494011529,
+   "montoResidual": 1494011529
+  },
+  "BVCRO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 10891553,
+   "montoResidual": 10891553
+  },
+  "BVCTO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 10239990000,
+   "montoResidual": 10239990000
+  },
+  "BVCUD": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 8204906,
+   "montoResidual": 8204906
+  },
+  "BVCWX": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 5316998,
+   "montoResidual": 5316998
+  },
+  "BVCXD": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 9064596,
+   "montoResidual": 9064596
+  },
+  "BY34O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 70443312,
+   "montoResidual": 70443312
+  },
+  "BYCHO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 325000000,
+   "montoResidual": 325000000
+  },
+  "BYCWO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 144323518,
+   "montoResidual": 144323518
+  },
+  "BYCXO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 71863952,
+   "montoResidual": 71863952
+  },
+  "BYY1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 156553654957,
+   "montoResidual": 156553654957
+  },
+  "BYY2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 53059085,
+   "montoResidual": 53059085
+  },
+  "BYY3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 36728372,
+   "montoResidual": 36728372
+  },
+  "BYZ1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 151393967,
+   "montoResidual": 151393967
+  },
+  "BYZ2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 66446676,
+   "montoResidual": 66446676
+  },
+  "CAC4O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 17566441,
+   "montoResidual": 17566441
+  },
+  "CAC5O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 188801600,
+   "montoResidual": 94400800
+  },
+  "CAC7O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 39323500,
+   "montoResidual": 39323500
+  },
+  "CACAO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 55599334,
+   "montoResidual": 55599334
+  },
+  "CACBO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 45097020,
+   "montoResidual": 45097020
+  },
+  "CACDO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 70905879,
+   "montoResidual": 70905879
+  },
+  "CIC7O": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "CIC8O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 11056884,
+   "montoResidual": 11056884
+  },
+  "CIC9O": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "CICAO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 56429788,
+   "montoResidual": 56429788
+  },
+  "CICBO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 46506336,
+   "montoResidual": 46506336
+  },
+  "CICDD": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 56817670,
+   "montoResidual": 56817670
+  },
+  "CP27O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 76863734,
+   "montoResidual": 51498701.78
+  },
+  "CP36O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 40060771,
+   "montoResidual": 40060771
+  },
+  "CP37O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 16480165,
+   "montoResidual": 16480165
+  },
+  "CP38O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 500000000,
+   "montoResidual": 500000000
+  },
+  "CP39O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 78565892,
+   "montoResidual": 78565892
+  },
+  "CP40O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 55197497,
+   "montoResidual": 55197497
+  },
+  "CP41O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 83573632,
+   "montoResidual": 83573632
+  },
+  "CS40O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 38210127,
+   "montoResidual": 12991443.18
+  },
+  "CS46O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 28553518,
+   "montoResidual": 28553518
+  },
+  "CS47O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 64417023,
+   "montoResidual": 64417023
+  },
+  "CS48O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 43656188,
+   "montoResidual": 43656188
+  },
+  "CS50O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 70381079,
+   "montoResidual": 70381079
+  },
+  "CS51O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 46778518,
+   "montoResidual": 46778518
+  },
+  "CS52O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 41201813,
+   "montoResidual": 41201813
+  },
+  "CS53O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 63418179,
+   "montoResidual": 63418179
+  },
+  "CUAP": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 23434050685,
+   "montoResidual": 23434050685
+  },
+  "CWC6O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 22000000,
+   "montoResidual": 14667400
+  },
+  "CWCAO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 8264901,
+   "montoResidual": 8264901
+  },
+  "D10Y7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1239469799,
+   "montoResidual": 1239469799
+  },
+  "D12M7": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "D15E7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 5387888701,
+   "montoResidual": 5387888701
+  },
+  "D29E7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 4875117882,
+   "montoResidual": 4875117882
+  },
+  "D30N6": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1887946506,
+   "montoResidual": 1887946506
+  },
+  "D30O6": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "D31M7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 941441992,
+   "montoResidual": 941441992
+  },
+  "DEC2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 19511083,
+   "montoResidual": 19511083
+  },
+  "DEC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 19824115944,
+   "montoResidual": 19824115944
+  },
+  "DEC4O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 11012458,
+   "montoResidual": 11012458
+  },
+  "DICP": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 10472484534,
+   "montoResidual": 7854363400.5
+  },
+  "DIP0": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 125510513,
+   "montoResidual": 94132884.75
+  },
+  "DNC3O": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "DNC5O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 70097400,
+   "montoResidual": 70097400
+  },
+  "DNC7O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 300000000,
+   "montoResidual": 300000000
+  },
+  "DNCAO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 750000000,
+   "montoResidual": 750000000
+  },
+  "DNCBO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 213462519,
+   "montoResidual": 213462519
+  },
+  "EAC2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 92406599,
+   "montoResidual": 98791394.6
+  },
+  "EAC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 21376563,
+   "montoResidual": 21376563
+  },
+  "EAC4O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 530000000,
+   "montoResidual": 530000000
+  },
+  "EMC1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 59556688,
+   "montoResidual": 59556688
+  },
+  "EOC1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 21316695,
+   "montoResidual": 21316695
+  },
+  "EOC2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 13458500,
+   "montoResidual": 13458500
+  },
+  "FO4AO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 20921198,
+   "montoResidual": 20921198
+  },
+  "FO4BO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 7068226,
+   "montoResidual": 7068226
+  },
+  "GD29": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2635028710,
+   "montoResidual": 1581017226
+  },
+  "GD30": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 13587430959,
+   "montoResidual": 8695955813.76
+  },
+  "GD35": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 20501717797,
+   "montoResidual": 20501717797
+  },
+  "GD38": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 11405065267,
+   "montoResidual": 11405065267
+  },
+  "GD41": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 10482111279,
+   "montoResidual": 10482111279
+  },
+  "GD46": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2091997124,
+   "montoResidual": 1902043785.14
+  },
+  "GE29": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 90389736,
+   "montoResidual": 54233841.6
+  },
+  "GE38": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 809336805,
+   "montoResidual": 809336805
+  },
+  "GE41": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1572601941,
+   "montoResidual": 1572601941
+  },
+  "GN36O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50000000,
+   "montoResidual": 45835000
+  },
+  "GN37O": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "GN38O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 73432000,
+   "montoResidual": 73432000
+  },
+  "GN39O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 30000000,
+   "montoResidual": 30000000
+  },
+  "GN42O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 15196669,
+   "montoResidual": 10136178.22
+  },
+  "GN43O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 20697951,
+   "montoResidual": 20697951
+  },
+  "GN47O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 48349695,
+   "montoResidual": 48349695
+  },
+  "GN48O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 27760264,
+   "montoResidual": 27760264
+  },
+  "GN49O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 400000000,
+   "montoResidual": 400000000
+  },
+  "GN50D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 70000000,
+   "montoResidual": 70000000
+  },
+  "GYC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 60000000,
+   "montoResidual": 45000000
+  },
+  "GYC4O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 22278429,
+   "montoResidual": 22278429
+  },
+  "GYC5O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 15000000,
+   "montoResidual": 15000000
+  },
+  "HBCBO": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "HBCDO": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "HBCEO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 25388592852,
+   "montoResidual": 25388592852
+  },
+  "HBCFO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 28717734,
+   "montoResidual": 28717734
+  },
+  "HBCGO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 25982821,
+   "montoResidual": 25982821
+  },
+  "HJCGO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 16405232,
+   "montoResidual": 16405232
+  },
+  "HJCHO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50000000,
+   "montoResidual": 50000000
+  },
+  "HJCIO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 68370203,
+   "montoResidual": 68370203
+  },
+  "HJCJO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 56168000,
+   "montoResidual": 56168000
+  },
+  "HJCKO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 80000000,
+   "montoResidual": 80000000
+  },
+  "HJCLO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 80000000,
+   "montoResidual": 80000000
+  },
+  "HJCMO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 35903000,
+   "montoResidual": 35903000
+  },
+  "HVS1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 18534790,
+   "montoResidual": 18534790
+  },
+  "ICC6O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 45080301,
+   "montoResidual": 45080301
+  },
+  "ICC9O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 42347370,
+   "montoResidual": 42347370
+  },
+  "IRCFO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 103292263,
+   "montoResidual": 49063824.95
+  },
+  "IRCJO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 21408926,
+   "montoResidual": 21408926
+  },
+  "IRCNO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 15799810,
+   "montoResidual": 15799810
+  },
+  "IRCOO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 51467822,
+   "montoResidual": 51467822
+  },
+  "IRCPO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 480454198,
+   "montoResidual": 480454198
+  },
+  "IRCQO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50000000,
+   "montoResidual": 50000000
+  },
+  "JNC6O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 30000000,
+   "montoResidual": 30000000
+  },
+  "JNC7O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 30000000,
+   "montoResidual": 30000000
+  },
+  "LDCGO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 31092846,
+   "montoResidual": 31092846
+  },
+  "LMS6O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 100000000,
+   "montoResidual": 100000000
+  },
+  "LMS7O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 137898136,
+   "montoResidual": 91950477.08
+  },
+  "LMS8O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 100000000,
+   "montoResidual": 50000000
+  },
+  "LOC5O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 82978795,
+   "montoResidual": 82978795
+  },
+  "LOC6O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 60000000,
+   "montoResidual": 60000000
+  },
+  "LOC7O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 150000000,
+   "montoResidual": 150000000
+  },
+  "LQC1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 400000000,
+   "montoResidual": 400000000
+  },
+  "LR7AO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1675000000,
+   "montoResidual": 1675000000
+  },
+  "LR7BO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 760750,
+   "montoResidual": 760750
+  },
+  "LR8AO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 11407055000,
+   "montoResidual": 11407055000
+  },
+  "LR8BO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 6054960,
+   "montoResidual": 6054960
+  },
+  "LR8CO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 633715,
+   "montoResidual": 633715
+  },
+  "LUC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 62536958,
+   "montoResidual": 49141541.6
+  },
+  "LUC5O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 49624241,
+   "montoResidual": 49624241
+  },
+  "M10Y7": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "M30A7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 3513768989073,
+   "montoResidual": 3513768989073
+  },
+  "MCC1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 29887257,
+   "montoResidual": 29887257
+  },
+  "MCC2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 30169157,
+   "montoResidual": 30169157
+  },
+  "MCC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 196759808,
+   "montoResidual": 196759808
+  },
+  "MGCEO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 81560574,
+   "montoResidual": 81560574
+  },
+  "MGCMO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 410000000,
+   "montoResidual": 410000000
+  },
+  "MGCNO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 83977835,
+   "montoResidual": 83977835
+  },
+  "MGCOO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 700000000,
+   "montoResidual": 700000000
+  },
+  "MGCQO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 104633623,
+   "montoResidual": 104633623
+  },
+  "MGCRO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 950000000,
+   "montoResidual": 950000000
+  },
+  "MGCTO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 200000000,
+   "montoResidual": 200000000
+  },
+  "MGCUO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 138387000,
+   "montoResidual": 138387000
+  },
+  "MGCVD": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 220215000,
+   "montoResidual": 220215000
+  },
+  "MIC3O": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "MIC4O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 26497257,
+   "montoResidual": 26497257
+  },
+  "MIC6O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 40000000,
+   "montoResidual": 40000000
+  },
+  "MSSBO": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "MSSFO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 33500000,
+   "montoResidual": 33500000
+  },
+  "MSSGO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 34876339,
+   "montoResidual": 34876339
+  },
+  "MTC2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 42000000,
+   "montoResidual": 42000000
+  },
+  "MTC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 25905958200,
+   "montoResidual": 25905958200
+  },
+  "NPCCO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 89067309,
+   "montoResidual": 89067309
+  },
+  "NPCDO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 130120007,
+   "montoResidual": 130120007
+  },
+  "NPCEO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 94283031,
+   "montoResidual": 94283031
+  },
+  "NPCFO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50000000,
+   "montoResidual": 50000000
+  },
+  "OLC2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 43324070,
+   "montoResidual": 43324070
+  },
+  "OLC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 110000000,
+   "montoResidual": 110000000
+  },
+  "OLC5O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 85000000,
+   "montoResidual": 85000000
+  },
+  "OLC6O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 115514950,
+   "montoResidual": 115514950
+  },
+  "OLC7O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 110000000,
+   "montoResidual": 110000000
+  },
+  "OT41O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 28306584,
+   "montoResidual": 28306584
+  },
+  "OT42O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 35231293,
+   "montoResidual": 35231293
+  },
+  "OTS2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 46839334,
+   "montoResidual": 46839334
+  },
+  "OTS3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 35529895,
+   "montoResidual": 35529895
+  },
+  "OTS6O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50000000,
+   "montoResidual": 50000000
+  },
+  "OTS7O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 80000000,
+   "montoResidual": 80000000
+  },
+  "OZC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 33578943,
+   "montoResidual": 33578943
+  },
+  "OZC6O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 23845000,
+   "montoResidual": 23845000
+  },
+  "OZC8O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 300000000,
+   "montoResidual": 300000000
+  },
+  "PAE0": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 560435091,
+   "montoResidual": 560435091
+  },
+  "PAP0": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 11245518,
+   "montoResidual": 11245518
+  },
+  "PARP": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2858331172,
+   "montoResidual": 2858331172
+  },
+  "PAY0": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 35014186,
+   "montoResidual": 35014186
+  },
+  "PAY5": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 805374,
+   "montoResidual": 805374
+  },
+  "PFC2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 54325110,
+   "montoResidual": 54325110
+  },
+  "PFC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 70000000,
+   "montoResidual": 70000000
+  },
+  "PFC4O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 90374810,
+   "montoResidual": 90374810
+  },
+  "PLC1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 74164370,
+   "montoResidual": 74164370
+  },
+  "PLC2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 123020337,
+   "montoResidual": 123020337
+  },
+  "PLC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 90722914,
+   "montoResidual": 90722914
+  },
+  "PLC4O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 650000000,
+   "montoResidual": 650000000
+  },
+  "PLC5O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 500000000,
+   "montoResidual": 500000000
+  },
+  "PLC6O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 167492889,
+   "montoResidual": 167492889
+  },
+  "PLC7O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 450000000,
+   "montoResidual": 450000000
+  },
+  "PN34O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 23055471,
+   "montoResidual": 23055471
+  },
+  "PN35O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 176944529,
+   "montoResidual": 176944529
+  },
+  "PN36O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 78100553,
+   "montoResidual": 78100553
+  },
+  "PN37O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 74172648,
+   "montoResidual": 74172648
+  },
+  "PN38O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 120000000,
+   "montoResidual": 120000000
+  },
+  "PN41O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 85939129,
+   "montoResidual": 85939129
+  },
+  "PN42O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 56135832,
+   "montoResidual": 56135832
+  },
+  "PN43O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 375000000,
+   "montoResidual": 375000000
+  },
+  "PNDCO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 300000000,
+   "montoResidual": 60000000
+  },
+  "PNECO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 260136729,
+   "montoResidual": 208109383.2
+  },
+  "PNICO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 80000000,
+   "montoResidual": 68000000
+  },
+  "PNJCO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 25097123,
+   "montoResidual": 25097123
+  },
+  "PNRCO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 120000000,
+   "montoResidual": 120000000
+  },
+  "PNXCO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 400000000,
+   "montoResidual": 400000000
+  },
+  "PNZCO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 75000000,
+   "montoResidual": 75000000
+  },
+  "PQCKO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 78000000,
+   "montoResidual": 52002600
+  },
+  "PQCOO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 60000000,
+   "montoResidual": 60000000
+  },
+  "PQCQX": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 34983945,
+   "montoResidual": 34983945
+  },
+  "PQCRO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 46018072,
+   "montoResidual": 46018072
+  },
+  "PQCSO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 65000000,
+   "montoResidual": 65000000
+  },
+  "PQCTO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 38916527,
+   "montoResidual": 38916527
+  },
+  "PR17": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 15122587459,
+   "montoResidual": 11946844092.61
+  },
+  "PUC2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 9158045,
+   "montoResidual": 9158045
+  },
+  "PZCEO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 5215101,
+   "montoResidual": 5215101
+  },
+  "PZCGO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 9587538,
+   "montoResidual": 9587538
+  },
+  "RAC7O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 48705263,
+   "montoResidual": 48705263
+  },
+  "RAC8O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 119566870,
+   "montoResidual": 119566870
+  },
+  "RC1CO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 350000000,
+   "montoResidual": 350000000
+  },
+  "RC3CO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 80000000000,
+   "montoResidual": 80000000000
+  },
+  "RC4CO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 79070450614,
+   "montoResidual": 79070450614
+  },
+  "RC5CO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50000000,
+   "montoResidual": 50000000
+  },
+  "RC6CO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 69767390000,
+   "montoResidual": 69767390000
+  },
+  "RC7CO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 43370436,
+   "montoResidual": 43370436
+  },
+  "RC8CO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 55408498875,
+   "montoResidual": 55408498875
+  },
+  "RCCRO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 68415046,
+   "montoResidual": 68415046
+  },
+  "ROKU": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "RUCDO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 400000000,
+   "montoResidual": 400000000
+  },
+  "RUCEO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 59743617,
+   "montoResidual": 59743617
+  },
+  "RVS1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 12000000000,
+   "montoResidual": 3000000000
+  },
+  "RZ9BO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1624637,
+   "montoResidual": 1624637
+  },
+  "RZAAO": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "RZABO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 3315602,
+   "montoResidual": 3315602
+  },
+  "RZBAO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 11261124,
+   "montoResidual": 9008899.2
+  },
+  "RZBBO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 5390966,
+   "montoResidual": 4312772.8
+  },
+  "RZBCO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 20214109,
+   "montoResidual": 16171287.2
+  },
+  "S13N6": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "S16F7": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "S16L7": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "S26F7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2078223635336,
+   "montoResidual": 2078223635336
+  },
+  "S29E7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 7008587599955,
+   "montoResidual": 7008587599955
+  },
+  "S30N6": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 11475812734372,
+   "montoResidual": 11475812734372
+  },
+  "S30O6": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "SBC1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 40000000,
+   "montoResidual": 23200000
+  },
+  "SBC2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 40979825,
+   "montoResidual": 33603456.5
+  },
+  "SBC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 26971883,
+   "montoResidual": 24544413.53
+  },
+  "SBC4O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 40894186,
+   "montoResidual": 40894186
+  },
+  "SIC1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 16935949,
+   "montoResidual": 16935949
+  },
+  "SIC2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50000000,
+   "montoResidual": 50000000
+  },
+  "SNAAO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1793430,
+   "montoResidual": 1793430
+  },
+  "SNABO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1128461,
+   "montoResidual": 1128461
+  },
+  "SNEAO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 51140828,
+   "montoResidual": 43469703.8
+  },
+  "SNEBO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 47759471,
+   "montoResidual": 40595550.35
+  },
+  "SNSBO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 5864584,
+   "montoResidual": 5864584
+  },
+  "SNSDO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2924676,
+   "montoResidual": 2924676
+  },
+  "STCFO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 11783694,
+   "montoResidual": 11783694
+  },
+  "STCGO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 9408800000,
+   "montoResidual": 9408800000
+  },
+  "STCHO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 9433842000,
+   "montoResidual": 9433842000
+  },
+  "SXC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 61241075513,
+   "montoResidual": 61241075513
+  },
+  "SXC5O": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "SXC6O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 44634850000,
+   "montoResidual": 44634850000
+  },
+  "SXC8O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 53790935000,
+   "montoResidual": 53790935000
+  },
+  "T15E7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 12490635193074,
+   "montoResidual": 12490635193074
+  },
+  "T30A7": {
+   "estado": "Montos no informados",
+   "http": 200,
+   "montoNominal": "",
+   "montoResidual": ""
+  },
+  "T30J7": {
+   "estado": "Montos no informados",
+   "http": 200,
+   "montoNominal": "",
+   "montoResidual": ""
+  },
+  "T31Y7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 10623323673817,
+   "montoResidual": 10623323673817
+  },
+  "T641O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 32684639,
+   "montoResidual": 32684639
+  },
+  "T661O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 81764468679,
+   "montoResidual": 81764468679
+  },
+  "T671O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 157273293571,
+   "montoResidual": 157273293571
+  },
+  "T672O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 115084571,
+   "montoResidual": 115084571
+  },
+  "T673O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 13849604,
+   "montoResidual": 13849604
+  },
+  "T682D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 68760964,
+   "montoResidual": 68760964
+  },
+  "TB27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 195723651395,
+   "montoResidual": 48930912848.75
+  },
+  "TLCDO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 97722400,
+   "montoResidual": 97722400
+  },
+  "TLCFO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 62390111,
+   "montoResidual": 62390111
+  },
+  "TLCJO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 74560247,
+   "montoResidual": 74560247
+  },
+  "TLCKO": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "TLCMX": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 817217000,
+   "montoResidual": 817217000
+  },
+  "TLCOO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 75247975,
+   "montoResidual": 75247975
+  },
+  "TLCPO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1000000000,
+   "montoResidual": 1000000000
+  },
+  "TLCQO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50489739,
+   "montoResidual": 50489739
+  },
+  "TLCTO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 600000000,
+   "montoResidual": 600000000
+  },
+  "TLCUO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 81329886,
+   "montoResidual": 81329886
+  },
+  "TLCVO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 35149670,
+   "montoResidual": 35149670
+  },
+  "TMF27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 5044399929612,
+   "montoResidual": 5044399929612
+  },
+  "TMF28": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1921225336340,
+   "montoResidual": 1921225336340
+  },
+  "TMG27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2362006779058,
+   "montoResidual": 2362006779058
+  },
+  "TMG28": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 6449526706484,
+   "montoResidual": 6449526706484
+  },
+  "TML27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 6300226256465,
+   "montoResidual": 6300226256465
+  },
+  "TMVE8": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 5241349009,
+   "montoResidual": 5241349009
+  },
+  "TSC4O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 500000000,
+   "montoResidual": 500000000
+  },
+  "TTC8O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 67430342,
+   "montoResidual": 67430342
+  },
+  "TTC9O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 80541942,
+   "montoResidual": 80541942
+  },
+  "TTCAO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 850000000,
+   "montoResidual": 850000000
+  },
+  "TTCBO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 114452024,
+   "montoResidual": 114452024
+  },
+  "TTCDO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 750000000,
+   "montoResidual": 750000000
+  },
+  "TTCEO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 100000000,
+   "montoResidual": 100000000
+  },
+  "TTD26": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 3500047751927,
+   "montoResidual": 3500047751927
+  },
+  "TX26": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "TX28": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 75904842660,
+   "montoResidual": 30361937064
+  },
+  "TX31": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 45561955771,
+   "montoResidual": 45561955771
+  },
+  "TXMD8": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 7470457708304,
+   "montoResidual": 7470457708304
+  },
+  "TXMD9": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 7974332887997,
+   "montoResidual": 7974332887997
+  },
+  "TXMJ0": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 3262015295472,
+   "montoResidual": 3262015295472
+  },
+  "TXMJ8": {
+   "estado": "Montos no informados",
+   "http": 200,
+   "montoNominal": "",
+   "montoResidual": ""
+  },
+  "TXMJ9": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 3921638581662,
+   "montoResidual": 3921638581662
+  },
+  "TY27P": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 554408964374,
+   "montoResidual": 138602241093.5
+  },
+  "TY30P": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1691807339451,
+   "montoResidual": 1691807339451
+  },
+  "TY34O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 14000000000,
+   "montoResidual": 4667600000
+  },
+  "TY36O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1361442,
+   "montoResidual": 907673.38
+  },
+  "TY38O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 6105128204,
+   "montoResidual": 6105128204
+  },
+  "TY39O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 15699800000,
+   "montoResidual": 15699800000
+  },
+  "TY40O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 8004060000,
+   "montoResidual": 8004060000
+  },
+  "TZV27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1070459693,
+   "montoResidual": 1070459693
+  },
+  "TZV28": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1094606838,
+   "montoResidual": 1094606838
+  },
+  "TZVD8": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 861366263,
+   "montoResidual": 861366263
+  },
+  "TZX27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2287244610036,
+   "montoResidual": 2287244610036
+  },
+  "TZX28": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 7009134893304,
+   "montoResidual": 7009134893304
+  },
+  "TZXA7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 370752342476,
+   "montoResidual": 370752342476
+  },
+  "TZXD6": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2641711897098,
+   "montoResidual": 2641711897098
+  },
+  "TZXD7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 9092457492943,
+   "montoResidual": 9092457492943
+  },
+  "TZXD8": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1741630205065,
+   "montoResidual": 1741630205065
+  },
+  "TZXM7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2479796601626,
+   "montoResidual": 2479796601626
+  },
+  "TZXM8": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 17968751970171,
+   "montoResidual": 17968751970171
+  },
+  "TZXM9": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 896972243101,
+   "montoResidual": 896972243101
+  },
+  "TZXO6": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "TZXO7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1323188262178,
+   "montoResidual": 1323188262178
+  },
+  "TZXS7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 3259203345646,
+   "montoResidual": 3259203345646
+  },
+  "TZXS8": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 8694357974301,
+   "montoResidual": 8694357974301
+  },
+  "TZXY7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 5021687592522,
+   "montoResidual": 5021687592522
+  },
+  "VBC1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 30000000,
+   "montoResidual": 30000000
+  },
+  "VBC4O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 20000000,
+   "montoResidual": 20000000
+  },
+  "VS1XO": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "VSCDO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 100769730,
+   "montoResidual": 75577297.5
+  },
+  "VSCIO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 39118007,
+   "montoResidual": 39118007
+  },
+  "VSCJO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 118542307,
+   "montoResidual": 118542307
+  },
+  "VSCKO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 16457693,
+   "montoResidual": 16457693
+  },
+  "VSCMO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 70000000,
+   "montoResidual": 70000000
+  },
+  "VSCPO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 46561789,
+   "montoResidual": 46561789
+  },
+  "VSCQO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 53195250,
+   "montoResidual": 53195250
+  },
+  "VSCRO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 150000000,
+   "montoResidual": 150000000
+  },
+  "VSCTO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 600000000,
+   "montoResidual": 600000000
+  },
+  "VSCUO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 92413570,
+   "montoResidual": 92413570
+  },
+  "VSCVO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 900000000,
+   "montoResidual": 900000000
+  },
+  "VSCXO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 900000000,
+   "montoResidual": 900000000
+  },
+  "VSCYO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 75000000,
+   "montoResidual": 75000000
+  },
+  "VSCZO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 75000000,
+   "montoResidual": 75000000
+  },
+  "VWCDO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 21142300000,
+   "montoResidual": 21142300000
+  },
+  "VWCFO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 3341676,
+   "montoResidual": 3341676
+  },
+  "VWCGX": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 41493700000,
+   "montoResidual": 41493700000
+  },
+  "WBS3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 46491206,
+   "montoResidual": 46491206
+  },
+  "X29E7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2196609621374,
+   "montoResidual": 2196609621374
+  },
+  "X30N6": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 5449040821147,
+   "montoResidual": 5449040821147
+  },
+  "XMC1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50000000,
+   "montoResidual": 50000000
+  },
+  "YCAMO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 324914000,
+   "montoResidual": 324914000
+  },
+  "YFCAO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 63870000,
+   "montoResidual": 63870000
+  },
+  "YFCFO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 18043469,
+   "montoResidual": 9021734.5
+  },
+  "YFCGO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 11287656,
+   "montoResidual": 11287656
+  },
+  "YFCIO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 10199945,
+   "montoResidual": 10199945
+  },
+  "YFCJO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 420000000,
+   "montoResidual": 420000000
+  },
+  "YFCKO": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "YFCLO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50981768,
+   "montoResidual": 50981768
+  },
+  "YFCMO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 53827026,
+   "montoResidual": 53827026
+  },
+  "YFCOO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 45021217,
+   "montoResidual": 45021217
+  },
+  "YFCPO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50000000,
+   "montoResidual": 50000000
+  },
+  "YM34O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1650000000,
+   "montoResidual": 1650000000
+  },
+  "YM37O": {
+   "estado": "Sin datos",
+   "http": 200
+  },
+  "YM38O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 250000000,
+   "montoResidual": 250000000
+  },
+  "YM39O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 224801688,
+   "montoResidual": 224801688
+  },
+  "YM40O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 51383412,
+   "montoResidual": 51383412
+  },
+  "YM41O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 95527164,
+   "montoResidual": 95527164
+  },
+  "YM42O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 355922807,
+   "montoResidual": 355922807
+  },
+  "YM43O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 365869105,
+   "montoResidual": 365869105
+  },
+  "YM44O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1200000000,
+   "montoResidual": 1200000000
+  },
+  "YMC1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 398972000,
+   "montoResidual": 398972000
+  },
+  "YMCIO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 500224554,
+   "montoResidual": 641005276.24
+  },
+  "YMCJO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 575649021,
+   "montoResidual": 575649021
+  },
+  "YMCPO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 37518057,
+   "montoResidual": 37518057
+  },
+  "YMCRO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 400000000,
+   "montoResidual": 400000000
+  },
+  "YMCXO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1040649400,
+   "montoResidual": 1040649400
+  },
+  "YMCYO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 125000000,
+   "montoResidual": 125000000
+  },
+  "YMCZO": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 25000000,
+   "montoResidual": 25000000
+  },
+  "YPC4O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 14818000,
+   "montoResidual": 14818000
+  },
+  "ZPC1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 6873000000,
+   "montoResidual": 6873000000
+  },
+  "ZPC2O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 7000000,
+   "montoResidual": 7000000
+  },
+  "ZPC3O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 21786372,
+   "montoResidual": 21786372
+  },
+  "ZPC4O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 9594062,
+   "montoResidual": 9594062
+  },
+  "ZPC5O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 20000000,
+   "montoResidual": 20000000
+  },
+  "ZPC6O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 15000000,
+   "montoResidual": 15000000
+  },
+  "ZZC1O": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 70000000,
+   "montoResidual": 70000000
+  }
+ },
+ "fuente": "https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/bnown/fichatecnica/especies/general"
+}

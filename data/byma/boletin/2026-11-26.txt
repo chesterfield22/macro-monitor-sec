@@ -1,0 +1,259 @@
+Boletín Diario BCBA 26/11/2026 — BYMA Open Data, id 505140 (https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/sba/download/505140). Páginas con "Adecuación de montos listados" y la siguiente, texto de pdftotext -layout.
+
+=== página 1 ===
+                                                                                                                                             LA BOLSA
+                                                                                                                                                                         Boletín Diario
+
+ jueves 26 de noviembre de 2026                                                                                                                                         Año CXX - N° 17.839
+
+
+
+
+                  Este Boletín se emite por la Bolsa de Comercio de Buenos Aires por cuenta y orden Bolsas y Mercados Argentinos S.A.,
+     como Entidad Calificada según Resolución Nº 18.629 de la CNV y en ejercicio de las facultades delegadas conforme al art. 32, inc. g) de la Ley 26.831
+
+                                                                                                INDICE
+   RESUMEN Y PRECIOS DE CIERRE - PROMEDIO PONDERADO                                                       ANEXO I
+• Resumen Diario............................................................................. 2           (PPT Prioridad-Precio-Tiempo e información Complementaria)
+• Operaciones contado..............................................................3/11
+• Opciones. ..................................................................................... 12      OPERACIONES DE VALORES DE RENTA VARIABLE
+                                                                                                       • Acciones Indice MSCI BYMA Argentina............................... 67/87
+• Tasa de pases y cauciones......................................................... 12
+                                                                                                       • Acciones Panel General........................................................ 87/97
+                                                                                                       • Certificado de Valores de Renta Variable. ...............................97
+• INFORMACIONES SOBRE SOCIEDADES ANONIMAS                                                              • Cedears.................................................................................97/155
+• Artículo 23 del Reglamento de Listado y/o Capítulo XXI                                               • Fondos Cerrados de Inversion Cuotapartes..........................155
+   de las Normas de la CNV...................................................... 13/23
+• Artículo 62/63 del Reglamento Listado.............................. 23/25                               OPERACIONES DE VALORES DE RENTA FIJA
+• Pago de Dividendo. ..................................................................... 25          • Valores Públicos. ...............................................................156/452
+• Resolución de Asamblea. ........................................................... 26               • Obligaciones Negociables. ...............................................452/478
+                                                                                                       • Certificado de Participación.....................................................478
+• Nómina de Directorio. ................................................................ 27
+                                                                                                       • Títulos de Deuda. ......................................................................478
+                                                                                                       • Futuro Dólar Estadounidense..................................................478
+   OBLIGACIONES NEGOCIABLES
+• Incorporación al Panel Especial................................................. 27                     OPCIONES
+• Aprobación de Prórroga....................................................... 27/28                  • Operaciones de Opciones................................................479/501
+• Suscripción............................................................................. 28/40       • Operaciones de Pases y Cauciones.................................502/536
+• Resultado de Colocación...................................................... 40/41                  • Sociedades que se encuentran en “Negociaciones
+• Pago de Intereses y/o Amortización................................... 42/47                             Especiales”. ................................................................................536
+                                                                                                       • Préstamos de Títulos. ...............................................................537
+   PYME....................................................................................... 47/48
+                                                                                                          ANEXO II
+                                                                                                          Negociación Bilateral SENEBI e Información complementaria.
+   CEDEARS....................................................................................... 48
+• Cancelación de Listado............................................................... 48                SECUENCIA DE PRECIOS DE COMPRAS Y VENTAS
+                                                                                                          REGISTRADAS EN SENEBI .(Segmento de Negociacion Bilateral)
+   TITULOS PUBLICOS
+• Adecuación de Montos Listados. ........................................ 48/49                        • Títulos Públicos. ................................................................ 538/546
+                                                                                                       • Obligaciones Negociables................................................ 546/550
+• Suscripción................................................................................... 49
+                                                                                                       • Titulos de Deuda....................................................................... 550
+• Pago de Intereses y/o Amortización................................... 49/51
+                                                                                                       • Certificados de Participación................................................... 550
+                                                                                                       • Fondos Comunes de Inversión
+   FIDEICOMISOS FINANCIEROS                                                                               Valor de Libros de su Cuota Parte unitaria................... 551/585
+• Autorización de Listado........................................................ 51/52
+• Suscripción............................................................................. 52/55          Se incluyen en la presente edición:
+• Resultado de Colocación...................................................... 55/56
+• Pago de Intereses y/o Amortización................................... 56/60                          • Balances Esquematizados de Sociedades Listadas.
+
+                                                                                                       • Síntesis Información Contable Ingresada, Situación
+   FONDOS COMUNES DE INVERSION................................. 60/63
+                                                                                                          Reglamentaria y Calendario de Vencimientos.
+
+   ASAMBLEAS A REALIZARSE................................................ 64/65                           ADENDAS DE PROSPECTOS:
+
+• EDICTOS....................................................................................... 66    • F.F. BST LEASING PyMES - Serie I
+
+=== página 2 ===
+                                                                                                                                                                                LA BOLSA
+                                                                                                                                                                                               Resumen Diario
+
+    jueves 26 de noviembre de 2026                                                                                                                                                               Año CXX - N° 17.839
+
+    RESUMEN BURSATIL                                                                                                                                 EVOLUCION DEL MSCI MERVAL
+
+                INDICE MSCI BYMA ARGENTINA- GENERAL
+               Actual		                                         Anterior		                               Variación %
+﻿
+              81.997,300                                          79.149,980                                        0,036
+          ﻿
+                                              INDICE MSCI MERVAL
+
+               Actual		                                         Anterior		                               Variación %
+
+              84.357,490                                          81.643,140                                        0,033
+          ﻿
+                                                                                                                                                     ESPECIES CON MAYOR NEGOCIACION
+                                                              ESPECIES
+                                                                                                                                                     ESPECIE        VTO.            ULTIMO         TOTAL OPERADO
+          Alza 613                                                 Baja 292                                  Sin cambio 46
+                                                                                                                                                     SN6X           24               129,829        820.646.873.687,770
+                                                                                                                                                     D15E7          24           158.600,000        364.643.841.394,300
+    CONTADO                                            VALOR NOMINAL                                   VALOR NEGOCIADO                               D29E7          24           159.480,000        248.793.519.758,700
+                                                                                                                                                     DN6X           24           160.570,000        221.804.282.211,420
+Total General. ......................................14.401.519.517.652,800........... 41.908.336.659.205,600                                        AL30           24            82.150,000        208.383.715.118,100
+Total Mercado Garantizado (PPT).....10.054.615.771.158,800........... 15.696.343.229.726,300
+                                                                                                                                                     PRINCIPALES ALZAS
+Total Contado. .......................................7.115.716.839.560,770........... 32.347.627.729.081,700
+Títulos Públicos. ....................................2.768.687.155.803,000..............5.962.930.200.012,960                                       ESPECIE		                   PRECIO                 VARIACION %
+Renta Variable. ...................................................60.743.490,770...................74.218.193.474,881
+                                                                                                                                                         RENT3                     5.130,000                   16,190
+Acciones. .............................................................26.731.386,770...................32.831.595.541,920                               NATU3                     1.558,000                   15,660
+Cedears..................................................................3.558.537,000...................39.660.230.536,400                              CQQQ                      6.900,000                   11,920
+Cupones Acciones............................................................... 0,000............................................0,000                   ROSE                        134,000                   11,200
+Cupones de Acciones a Plazo............................................ 0,000............................................0,000                           XPD                           4,260                   10,640
+
+Total Renta Fija......................................7.115.656.096.070,000........... 32.273.409.535.606,900
+                                                                                                                                                     PRINCIPALES BAJAS
+Oblig. Negociables. ............................................65.193.773,000...................98.485.906.112,110
+Opciones. ................................................................. 456.677,000..................... 3.520.894.401,100                       ESPECIE		                   PRECIO                 VARIACION %
+Cauciones...............................................7.285.549.355.039,000..............9.444.126.309.572,800
+                                                                                                                                                         BNY                     120.000,000                    -6,970
+Futuros. ................................................................................ 7,000.......................... 12.162.500,000
+                                                                                                                                                         BBDCD                         3,390                    -5,830
+Futuros Indice...................................................................... 0,000............................................0,000              LRCXC                         3,515                    -5,120
+Futuros Moneda.................................................................. 7,000.......................... 12.162.500,000                          HOG                      19.310,000                    -4,970
+Prestamos. ........................................................252.866.369,000.................113.049.563.651,390                                   MERVC                         2,710                    -4,910
+Plazo...................................................................................... 0,000............................................0,000
+                                                                                                                                                     BANCO DE LA NACION ARGENTINA
+Plazo por Lotes PPT. ........................................................... 0,000............................................0,000
+Renta Fija Plazo PPT............................................................ 0,000............................................0,000              COTIZACIONES DE DIVISAS EN EL MERCADO LIBRE
+SENEBI. ...................................................4.346.903.746.494,000........... 26.211.993.429.481,900                                   DE CAMBIOS AL CIERRE DE LAS OPERACIONES
+SENEBI Renta Fija. .................................4.346.903.746.494,000........... 26.211.993.429.481,900                                          DEL DIA DE LA FECHA.
+SENEBI Títulos Públicos........................4.327.533.310.424,000........... 25.653.780.044.138,700
+SENEBI Títulos Públicos Ctdo. Inm.. ...1.867.779.375.331,000........... 12.262.540.397.438,900                                                       DIVISAS                       TIPO                  TIPO
+                                                                                                                                                                             COMPRADOR              VENDEDOR
+SENEBI Títulos Públicos 24Hs..............2.459.753.935.093,000........... 13.391.239.646.699,800                                                                                     $                     $
+SENEBI Oblig. Negociables........................ 19.370.436.070,000.................558.213.385.343,210                                             Dolar U.S.A                1.592,5000            1.601,5000
+SENEBI Oblig. Negociables Ctdo. Inm.. ......7.268.172.836,000.................230.594.333.248,100                                                    Libra Esterlina            2.086,4935            2.103,0898
+                                                                                                                                                     Euro                       1.745,2208            1.759,0876
+SENEBI Oblig. Negociables 24Hs.............. 12.102.263.234,000.................327.619.052.095,110                                                  Franco Suizos *          190.778,1188          192.115,4619
+                                                                                                                                                     YENES *                      999,1167            1.006,5200
+﻿                                                                                                                                                    Dolares Canadienses *    111.746,0682          112.545,4103
+Cantidad de operaciones en rueda del día de la fecha: 766.401                                                                                        Coronas Danesas *         23.331,6076           23.621,3972
+                                                                                                                                                     Coronas Noruegas *        16.278,7322           16.526,6347
+(incluye 30.778 por Opciones)                                                                                                                        Coronas Suecas *          15.553,2392           15.800,6269
+﻿                                                                                                                                                    Yuan *                    23.402,4287          245.725,5014
+                                                                                                                                                     Dolar Australiano          1.054,0758            1.063,2359
+
+                                                                                                                                                                             COTIZACIÓN DOLAR BILLETE
+                                                                                                                                                                                         $                      $
+                                                                                                                                                     Dolar U.S.A.                 1.575,00               1.625,00
+                                                                                                                                                     (*) Cotización cada 100 unidades		
+
+
+                                                                                                                          VOLVER AL INICIO
+
+=== página 48 ===
+                                  Boletín Diario de la BCBA, jueves 26 de noviembre de 2026                                    48
+
+dad”), me dirijo a Uds. a efectos de informar que, con relación     CANCELACION DE LISTADO
+a las Obligaciones Negociables PYME Garantizadas Serie II por
+un valor nominal de $2.800.000.000 (Pesos dos mil ochocientos
+millones), emitidas por la Sociedad el día 28 de noviembre de
+2024, se informa que la Sociedad no realizará el pago corres-
+pondiente al octavo servicio de intereses y tercera cuota de
+                                                                                          AVISO
+amortización (equivalente al 33% del capital) prevista para el                      BANCO COMAFI S.A.
+28 de noviembre de 2026.                                             CERTIFICADOS DE DEPÓSITO ARGENTINOS (CEDEARS)
+                                                                            (No Patrocinados) ROKU INC. (ROKU)
+Conforme lo descripto en el prospecto de emisión de fecha 20                     CANCELACIÓN DE LISTADO
+de noviembre de 2024, dicho pago será afrontado por Banco
+                                                                  Banco Comafi S.A., mediante nota suministrada y difundida a
+Comafi S.A. Banco de la Provincia de Buenos Aires, Banco          través de los sistemas informativos de este Mercado, solicitó
+de Servicios y Transacciones S.A.U., Banco Hipotecario            la baja del Programa de CEDEARs de ROKU INC. (ROKU), como
+S.A. y Banco Supervielle S.A., en su carácter de entidades de     con-secuencia de la adquisición de dicha compañía por parte de
+garantía.                                                         Fox Corporation.
+
+                                                                  En consecuencia, esta Bolsa de Comercio, en ejercicio de las ac-
+Sin otro particular, saludo a ustedes atentamente.                tividades delegadas, de conformidad al art. 32 inc. b) de la Ley
+                                                                  26.831, ha resuelto dejar sin efecto la autorización oportuna-
+                   Eduardo Alberto Borri                          mente acor-dada al mencionado programa de Cedears.
+                         Presidente
+                    Radiadores Prats S.A                          Buenos Aires, 26 de noviembre de 2026.
+
+
+Nota de la Bolsa: La información precedentemente transcripta
+ingreso el 26.11.26a las 17.39hs.
+                                                                    TITULOS PUBLICOS
+
+                                                                    ADECUACION DE MONTOS LISTADOS
+  CEDEARS
+
+                    BANCO COMAFI S.A.
+                                                                                         AVISO
+                       Buenos Aires, 26 de noviembre de 2026      ADECUACIÓN DE MONTOS LISTADOS DE TÍTULOS PÚBLICOS
+                                                                               Emisor: Gobierno Nacional
+Bolsa de Comercio de Buenos Aires
+Gerencia Técnica y de Valores Negociables                         En virtud de lo solicitado por el Ministerio de Economía de la
+                                                                  Nación, esta Bolsa de Comercio, en ejercicio de las actividades
+                                                                  delegadas de conformidad al art. 32 inc. b) de la Ley 26.831,
+Comisión Nacional de Valores                                      ha resuelto establecer, los montos listados de los instrumentos
+Gerencia de Emisoras                                              que a continuación se detallan, quedando el valor nominal de
+                                                                  los mismos según se indica:
+Público Inversor
+                                                                          Denominación                  V/nominal listado
+De nuestra consideración:
+                                                                  LETRA DEL TESORO NACION- $ 11.475.812.734.372.-.
+                                                                  AL CAPITALIZABLE EN PESOS
+Banco Comafi S.A., en carácter de emisor de programa de           CON VENCIMIENTO 30 DE
+JD.COM (JD)-ISIN ARBCOM4601Y8-CÓD. 8505, informa a los            NOVIEMBRE DE 2026. (S30N6)
+tenedores que el depositario del programa de ADR JD.COM -
+                                                                  BONO DEL TESORO NACIONAL $ 2.641.711.897.098.-.
+ISIN US47215P1066, Deutsche Bank, en su anuncio publicado         EN PESOS CERO CUPÓN CON
+el día 25 de noviembre de 2026, y de acuerdo con los términos     AJUSTE POR CER VENCIMIEN-
+y condiciones que rige el programa de ADRs, ha procedido a        TO 15 DE DICIEMBRE DE 2026.
+instruir a The Depository Trust Company (DTC) el débito del       (TZXD6)
+cargo por servicio anual de Depositario de USD 0,02 por ADR en    BONO DEL TESORO NACIO- $ 3.500.047.751.927.-.
+tenencia al 22 de enero de 2027.                                  NAL EN PESOS A TASA DUAL
+                                                                  CON VENCIMIENTO 15 DE DIC-
+                                                                  IEMBRE DE 2026. (TTD26)
+En virtud de lo mencionado, se trasladará el costo a aquellos
+tenedores con tenencia de CEDEARS JD.COM (JD)-ISIN                LETRA DEL TESORO NACION- U$S 5.387.888.701.-.
+ARBCOM4601Y8-CÓD. 8505 al 22 de enero de 2027.                    AL VINCULADA AL DÓLAR ES-
+                                                                  TADOUNIDENSE CERO CUPÓN
+                                                                  CON VENCIMIENTO 15 DE EN-
+Sin otro particular, saludamos a Uds. muy atentamente.            ERO DE 2027. (D15E7)
+                                                                  LETRA DEL TESORO NACION- U$S 4.875.117.882-.
+                      Banco Comafi S.A.
+                                                                  AL VINCULADA AL DÓLAR ES-
+                                                                  TADOUNIDENSE CERO CUPÓN
+Nota de la Bolsa: La información precedentemente transcripta      CON VENCIMIENTO 29 DE EN-
+ingresó el 26.11.26 a las 12:51 hs.                               ERO DE 2027. (D29E7)
+
+                                                     VOLVER AL INICIO
+
+=== página 49 ===
+                                Boletín Diario de la BCBA, jueves 26 de noviembre de 2026                              49
+
+BONO DEL TESORO NACION- $ 23.328.323.399.710.-
+AL CAPITALIZABLE EN PESOS
+CONVENCIMIENTO 30 DE JU-
+NIO DE 2027 (T30J7)
+
+Buenos Aires, 26 de noviembre de 2026.
+
+
+
+  SUSCRIPCION
+
+                 PROVINCIA DEL CHUBUT
+
+
+
+
+                                                               PAGO DE INTERESES Y/O AMORTIZACION
+
+                                                                             PROVINCIA DE RÍO NEGRO
+                                                               “1976-2026 A 50 años del golpe cívico militar, NUNCA MÁS”
+
+                                                                                        Nota
+
+                                                             Número: NO-2026-01570039-GDERNE-SSFDP#ME
+
+                                                                                                        VIEDMA, RIO NEGRO
+                                                                                            Jueves 26 de Noviembre de 2026
+
+                                                VOLVER AL INICIO

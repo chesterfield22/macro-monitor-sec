@@ -1,0 +1,19 @@
+{
+ "boletines_con_falla": [],
+ "boletines_leidos": [
+  "2026-11-27",
+  "2026-11-26",
+  "2026-11-25",
+  "2026-11-24"
+ ],
+ "byma_ok": true,
+ "corrida": "2026-11-28T16:10:25-03:00",
+ "fichas_ok": 407,
+ "fichas_pedidas": 440,
+ "inicio_http": 200,
+ "tickers_nuevos": [
+  "BCRA",
+  "ROKU"
+ ],
+ "ultima_ok": "2026-11-28T16:10:25-03:00"
+}
