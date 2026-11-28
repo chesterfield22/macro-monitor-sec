@@ -35,8 +35,9 @@ mae = json.dumps([{'emisor': 'MINISTERIO DE ECONOMÍA', 'titulo': 'LETRA ... (S1
 ok('tickers del Tesoro en A3', sorted(bajar.tickers_tesoro_mae(mae)), ['D29E7', 'D30N6', 'S16F7'])
 ok('A3 con formato inesperado', bajar.tickers_tesoro_mae('no es json'), set())
 ok('tickers del aviso', bajar.tickers_de_texto(AVISO), {'S30N6'})
+ok('sin siglas ni CEDEARs', bajar.tickers_de_texto('ROKU INC. (ROKU) ... (BCRA) ... (TZX28)'), {'TZX28'})
 
 if FALLAS:
     print('FALLAN %d:\n%s' % (len(FALLAS), '\n'.join(FALLAS)))
     sys.exit(1)
-print('OK (11 casos)')
+print('OK (12 casos)')

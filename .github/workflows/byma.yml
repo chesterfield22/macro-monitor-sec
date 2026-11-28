@@ -8,6 +8,9 @@ on:
     - cron: '7 15 * * 1-5'    # 12:07 Buenos Aires
     - cron: '47 22 * * 1-5'   # 19:47 Buenos Aires: antes del control de novedades de las 20
   workflow_dispatch: {}       # botón "Run workflow" para correrlo a mano
+  push:                       # corre también cuando cambia el código de la copia
+    branches: [main]
+    paths: ['byma/bajar.py', '.github/workflows/byma.yml']
 
 permissions:
   contents: write
@@ -19,7 +22,7 @@ concurrency:
 jobs:
   bajar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

@@ -18,7 +18,7 @@ fichas técnicas. El workflow "Datos BYMA para Montos (espejo)" (`.github/workfl
 19:47 de Buenos Aires) los copia sin transformar:
 
 - `data/byma/boletin/AAAA-MM-DD.txt`: páginas del boletín con "Adecuación de montos listados" (y la siguiente), texto de
-  `pdftotext -layout`; el encabezado dice el id de BYMA y la URL de descarga. `boletin/index.json`: estado de cada día.
+  `pdftotext` en orden de lectura; el encabezado dice el id de BYMA y la URL de descarga. `boletin/index.json`: estado de cada día.
 - `data/byma/fichas.json`: montoNominal y montoResidual de cada especie de `byma/tickers.txt` (se agregan solos los títulos
   nuevos del Tesoro que aparecen en las licitaciones de A3 o en los avisos del boletín).
 - `data/byma/estado.json`: si BYMA respondió desde GitHub y cuándo fue la última corrida buena.

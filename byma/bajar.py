@@ -13,10 +13,11 @@ Fuente: BYMA Open Data (https://open.bymadata.com.ar), los mismos servicios que 
   Títulos nuevos del Tesoro: licitaciones del Ministerio de Economía en A3 (api.marketdata.mae.com.ar).
 
 Salida (data/byma/):
-  boletin/AAAA-MM-DD.txt  texto (pdftotext -layout) de las páginas del boletín con "ADECUACIÓN DE MONTOS LISTADOS" y la
+  boletin/AAAA-MM-DD.txt  texto (pdftotext, orden de lectura) de las páginas del boletín con "ADECUACIÓN DE MONTOS LISTADOS" y la
                           página siguiente (un aviso puede seguir en otra página). Vacío si ese día no hubo adecuaciones.
   boletin/index.json      {fecha: {estado, id, paginas, avisos, bytes_pdf, actualizado, error}}
-                          estado: OK | SIN BOLETIN (índice vacío pasados DIAS_SIN_BOLETIN días) | PENDIENTE | FALLA
+                          estado: OK | SIN BOLETIN (HTTP 200 con índice vacío pasados DIAS_SIN_BOLETIN días: feriado)
+                                  | PENDIENTE | FALLA (cualquier otra respuesta: se reintenta en la próxima corrida)
   fichas.json             {corrida, fichas: {TICKER: {estado, montoNominal, montoResidual, http}}}
   estado.json             {corrida, byma_ok, detalle, boletines_leidos, fichas_ok, fichas_pedidas, tickers_nuevos}
 Si BYMA no responde, se conserva lo anterior y estado.json lo dice (Montos avisa por mail).
@@ -45,9 +46,11 @@ API = BASE + '/vanoms-be-core/rest/api/bymadata/free/'
 URL_FICHA = API + 'bnown/fichatecnica/especies/general'
 URL_MAE = 'https://api.marketdata.mae.com.ar/api/mercado/licitacionesporestado/Todos?oTitulo='
 ART = timezone(timedelta(hours=-3))
-DIAS_HABILES = 20          # ventana de boletines que se revisan hacia atrás
+DIAS_HABILES = 25          # ventana de boletines que se revisan hacia atrás
 DIAS_SIN_BOLETIN = 3       # índice vacío pasados N días corridos → no hubo boletín (feriado)
-MAX_DESCARGAS = 8          # PDF por corrida (≈25–35 MB cada uno)
+MAX_DESCARGAS = 6          # PDF por corrida (≈25–35 MB cada uno; la primera corrida tardó ≈5 min por PDF)
+MODO_TEXTO = 'raw'          # pdftotext en orden de lectura (el boletín es a 3 columnas: -layout mezcla columnas)
+PAUSA = 1.5                # segundos entre pedidos de índice (BYMA devolvió HTTP 400 en pedidos seguidos)
 HILOS = 8
 UA = 'Mozilla/5.0 (MacroMonitor-Montos; copia de datos publicos de BYMA)'
 
@@ -69,7 +72,7 @@ def paginas_adecuacion(texto):
         n = re.sub(r'\s+', ' ', normalizar(p))
         if 'ADECUACION DE MONTOS LISTADOS' in n:
             elegidas.update([i, i + 1])
-            avisos += len(re.findall(r'AVISO\s+(?:DE\s+)?ADECUACION\s+DE\s+MONTOS\s+LISTADOS', n))
+            avisos += len(re.findall(r'ADECUACION DE MONTOS LISTADOS DE (?:TITULOS|VALORES)', n))
     partes = ['=== página %d ===\n%s' % (i + 1, paginas[i]) for i in sorted(elegidas) if i < len(paginas)]
     return '\n'.join(partes), len(partes), avisos
 
@@ -101,9 +104,13 @@ def tickers_tesoro_mae(texto_json):
     return out
 
 
+NO_TICKERS = {'BCRA', 'BYMA', 'BCBA', 'CNV', 'MAE', 'CER', 'TAMAR', 'USD', 'ARS', 'CEDEAR', 'CEDEARS'}
+
+
 def tickers_de_texto(texto):
-    """Tickers entre paréntesis de los avisos de adecuación (para sumar a la lista de fichas)."""
-    return set(re.findall(r'\(([A-Z0-9]{4,6})\)', normalizar(texto)))
+    """Tickers entre paréntesis de los avisos de adecuación (para sumar a la lista de fichas). Solo códigos con al menos
+    un dígito (los títulos públicos y las ONs los tienen; así no entran siglas ni CEDEARs como ROKU)."""
+    return set(t for t in re.findall(r'\(([A-Z0-9]{4,6})\)', normalizar(texto)) if re.search(r'\d', t) and t not in NO_TICKERS)
 
 
 # ----------------------------------------------------------------------------- red
@@ -170,41 +177,61 @@ def guardar_json(ruta, obj):
 
 def boletines(s, ahora):
     indice = leer_json(os.path.join(DIR_BOL, 'index.json'), {})
+    # corrección: la primera versión marcó "SIN BOLETIN" respuestas HTTP 400 (eran fallas, se reintentan)
+    for k, v in indice.items():
+        if v.get('estado') == 'SIN BOLETIN' and 'HTTP 200' not in str(v.get('error', '')):
+            v.update({'estado': 'FALLA', 'error': 'reclasificado: ' + str(v.get('error', ''))})
     leidos, descargas = [], 0
     for d in reversed(dias_habiles(ahora.date(), DIAS_HABILES)):      # del más nuevo al más viejo: lo reciente primero
         iso = d.isoformat()
         e = indice.get(iso, {})
-        if e.get('estado') in ('OK', 'SIN BOLETIN'):
+        # "SIN BOLETIN" solo vale si BYMA respondió 200 con el índice vacío (antes se marcaba también con HTTP 400);
+        # un OK con páginas extraídas en otro modo de texto se vuelve a procesar
+        if e.get('estado') == 'SIN BOLETIN' and 'HTTP 200' in str(e.get('error', '')):
+            continue
+        if e.get('estado') == 'OK' and (e.get('modo') == MODO_TEXTO or not e.get('paginas')):
             continue
         if descargas >= MAX_DESCARGAS:
             break
         reg = {'actualizado': ahora.isoformat(timespec='seconds')}
         try:
+            time.sleep(PAUSA)
             cod, txt = s.pedir(API + 'bnown/newsletters', {'date': d.strftime('%d/%m/%Y'), 'page_number': 1, 'page_size': 50,
                                                           'Content-Type': 'application/json'})
-            datos = (json.loads(txt).get('data') or []) if cod == 200 else []
+            if cod != 200:
+                reg.update({'estado': 'FALLA', 'error': 'índice: HTTP %s %s' % (cod, re.sub(r'\s+', ' ', txt or '')[:200])})
+                indice[iso] = reg
+                log('%s: índice HTTP %s' % (iso, cod))
+                continue
+            datos = json.loads(txt).get('data') or []
             if not datos:
                 reg['estado'] = 'SIN BOLETIN' if (ahora.date() - d).days > DIAS_SIN_BOLETIN else 'PENDIENTE'
-                reg['error'] = 'índice vacío (HTTP %s)' % cod
+                reg['error'] = 'índice vacío (HTTP 200)'
                 indice[iso] = reg
+                log('%s: índice vacío' % iso)
                 continue
             ident = datos[0].get('descargaBoletin')
             descargas += 1
+            usado = [k for k, v in indice.items() if k != iso and v.get('id') == ident]
+            t0 = time.time()
             cod, pdf = s.pedir(API + 'sba/download/%s' % ident, timeout=300, crudo=True)
+            log('%s: PDF id %s, %s bytes en %.0f s' % (iso, ident, len(pdf), time.time() - t0))
             if cod != 200 or not pdf.startswith(b'%PDF'):
                 raise RuntimeError('descarga HTTP %s sin PDF' % cod)
             with tempfile.NamedTemporaryFile(suffix='.pdf') as tmp:
                 tmp.write(pdf)
                 tmp.flush()
-                texto = subprocess.run(['pdftotext', '-layout', '-enc', 'UTF-8', tmp.name, '-'], check=True,
+                texto = subprocess.run(['pdftotext', '-enc', 'UTF-8', tmp.name, '-'], check=True,
                                        capture_output=True, timeout=300).stdout.decode('utf-8', 'replace')
             parte, npag, navisos = paginas_adecuacion(texto)
             os.makedirs(DIR_BOL, exist_ok=True)
             with open(os.path.join(DIR_BOL, iso + '.txt'), 'w', encoding='utf-8') as f:
                 f.write('Boletín Diario BCBA %s — BYMA Open Data, id %s (%s/sba/download/%s). Páginas con "Adecuación de montos '
-                        'listados" y la siguiente, texto de pdftotext -layout.\n\n%s' % (d.strftime('%d/%m/%Y'), ident, API.rstrip('/'),
-                                                                                       ident, parte))
-            reg.update({'estado': 'OK', 'id': ident, 'paginas': npag, 'avisos': navisos, 'bytes_pdf': len(pdf)})
+                        'listados" y la siguiente, texto de pdftotext (orden de lectura).\n\n%s' % (d.strftime('%d/%m/%Y'), ident, API.rstrip('/'),
+                                                                                                    ident, parte))
+            reg.update({'estado': 'OK', 'id': ident, 'paginas': npag, 'avisos': navisos, 'bytes_pdf': len(pdf), 'modo': MODO_TEXTO})
+            if usado:
+                reg['aviso'] = 'mismo id de BYMA que ' + ', '.join(usado)
             leidos.append(iso)
         except Exception as e:   # noqa: BLE001
             reg.update({'estado': 'FALLA', 'error': str(e)[:300]})
@@ -246,9 +273,13 @@ def lista_tickers(s, indice):
     return base + agregados, agregados
 
 
+def log(t):
+    print(datetime.now(ART).strftime('%H:%M:%S'), t, flush=True)
+
+
 def ficha(s, tk):
     try:
-        cod, txt = s.pedir(URL_FICHA, {'symbol': tk, 'Content-Type': 'application/json'}, timeout=60, intentos=2)
+        cod, txt = s.pedir(URL_FICHA, {'symbol': tk, 'Content-Type': 'application/json'}, timeout=20, intentos=2)
         if cod != 200:
             return {'estado': 'Error HTTP', 'http': cod}
         d = json.loads(txt).get('data') or []
@@ -277,10 +308,13 @@ def main():
         guardar_json(os.path.join(SALIDA, 'estado.json'), estado)
         print(estado['detalle'])
         return 0
+    log('inicio')
     leidos, indice = boletines(s, ahora)
+    log('boletines: %d leídos' % len(leidos))
     tickers, agregados = lista_tickers(s, indice)
     with ThreadPoolExecutor(HILOS) as ex:
         res = dict(zip(tickers, ex.map(lambda t: ficha(s, t), tickers)))
+    log('fichas: %d pedidas' % len(tickers))
     ok = sum(1 for v in res.values() if v['estado'] == 'OK')
     if ok:          # si todas fallaron, se conserva la copia anterior
         guardar_json(os.path.join(SALIDA, 'fichas.json'), {'corrida': estado['corrida'], 'fuente': URL_FICHA, 'fichas': res})
