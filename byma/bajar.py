@@ -18,6 +18,8 @@ Salida (data/byma/):
   boletin/index.json      {fecha: {estado, id, paginas, avisos, bytes_pdf, actualizado, error}}
                           estado: OK | SIN BOLETIN (HTTP 200 con índice vacío pasados DIAS_SIN_BOLETIN días: feriado)
                                   | PENDIENTE | FALLA (cualquier otra respuesta: se reintenta en la próxima corrida)
+                          | NO DISPONIBLE (BYMA rechazó el índice en INTENTOS_NO_DISP corridas y la fecha tiene más de
+                            DIAS_NO_DISP días: ya no se reintenta; Montos lo informa como boletín no leído)
   fichas.json             {corrida, fichas: {TICKER: {estado, montoNominal, montoResidual, http}}}
   estado.json             {corrida, byma_ok, detalle, boletines_leidos, fichas_ok, fichas_pedidas, tickers_nuevos}
 Si BYMA no responde, se conserva lo anterior y estado.json lo dice (Montos avisa por mail).
@@ -51,6 +53,8 @@ DIAS_SIN_BOLETIN = 3       # índice vacío pasados N días corridos → no hubo
 MAX_DESCARGAS = 6          # PDF por corrida (≈25–35 MB cada uno; la primera corrida tardó ≈5 min por PDF)
 MODO_TEXTO = 'raw'          # pdftotext en orden de lectura (el boletín es a 3 columnas: -layout mezcla columnas)
 PAUSA = 1.5                # segundos entre pedidos de índice (BYMA devolvió HTTP 400 en pedidos seguidos)
+INTENTOS_NO_DISP = 6       # índice rechazado (HTTP 4xx) en N corridas y con más de DIAS_NO_DISP días → NO DISPONIBLE
+DIAS_NO_DISP = 7           # (el 28/11/2026 BYMA respondió 400 para todas las fechas anteriores al 23/11)
 HILOS = 8
 UA = 'Mozilla/5.0 (MacroMonitor-Montos; copia de datos publicos de BYMA)'
 
@@ -191,6 +195,8 @@ def boletines(s, ahora):
             continue
         if e.get('estado') == 'OK' and (e.get('modo') == MODO_TEXTO or not e.get('paginas')):
             continue
+        if e.get('estado') == 'NO DISPONIBLE':
+            continue
         if descargas >= MAX_DESCARGAS:
             break
         reg = {'actualizado': ahora.isoformat(timespec='seconds')}
@@ -199,7 +205,10 @@ def boletines(s, ahora):
             cod, txt = s.pedir(API + 'bnown/newsletters', {'date': d.strftime('%d/%m/%Y'), 'page_number': 1, 'page_size': 50,
                                                           'Content-Type': 'application/json'})
             if cod != 200:
-                reg.update({'estado': 'FALLA', 'error': 'índice: HTTP %s %s' % (cod, re.sub(r'\s+', ' ', txt or '')[:200])})
+                n = int(e.get('intentos', 0)) + 1
+                agotado = 400 <= cod < 500 and n >= INTENTOS_NO_DISP and (ahora.date() - d).days > DIAS_NO_DISP
+                reg.update({'estado': 'NO DISPONIBLE' if agotado else 'FALLA', 'intentos': n,
+                            'error': 'índice: HTTP %s %s' % (cod, re.sub(r'\s+', ' ', txt or '')[:200])})
                 indice[iso] = reg
                 log('%s: índice HTTP %s' % (iso, cod))
                 continue
