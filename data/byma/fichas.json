@@ -1,5 +1,5 @@
 {
- "corrida": "2026-11-28T21:01:17-03:00",
+ "corrida": "2026-11-30T20:39:03-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -373,7 +373,7 @@
    "estado": "OK",
    "http": 200,
    "montoNominal": 144323518,
-   "montoResidual": 144323518
+   "montoResidual": 0
   },
   "BYCXO": {
    "estado": "OK",
@@ -613,7 +613,7 @@
    "estado": "OK",
    "http": 200,
    "montoNominal": 1887946506,
-   "montoResidual": 1887946506
+   "montoResidual": 0
   },
   "D30O6": {
    "estado": "Sin datos",
@@ -1014,8 +1014,10 @@
    "montoResidual": 91950477.08
   },
   "LMS8O": {
-   "estado": "Error HTTP",
-   "http": 503
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 100000000,
+   "montoResidual": 50000000
   },
   "LOC5O": {
    "estado": "OK",
@@ -1264,8 +1266,10 @@
    "montoResidual": 110000000
   },
   "OT41O": {
-   "estado": "Error HTTP",
-   "http": 503
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 28306584,
+   "montoResidual": 28306584
   },
   "OT42O": {
    "estado": "OK",
@@ -1656,8 +1660,10 @@
    "montoResidual": 9008899.2
   },
   "RZBBO": {
-   "estado": "Error HTTP",
-   "http": 503
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 5390966,
+   "montoResidual": 4312772.8
   },
   "RZBCO": {
    "estado": "OK",
@@ -1693,7 +1699,7 @@
    "estado": "OK",
    "http": 200,
    "montoNominal": 11475812734372,
-   "montoResidual": 11475812734372
+   "montoResidual": 0
   },
   "S30O6": {
    "estado": "Sin datos",
@@ -1845,7 +1851,7 @@
    "estado": "OK",
    "http": 200,
    "montoNominal": 81764468679,
-   "montoResidual": 81764468679
+   "montoResidual": 0
   },
   "T671O": {
    "estado": "OK",
@@ -2347,7 +2353,7 @@
    "estado": "OK",
    "http": 200,
    "montoNominal": 5449040821147,
-   "montoResidual": 5449040821147
+   "montoResidual": 0
   },
   "XMC1O": {
    "estado": "OK",
@@ -2380,8 +2386,10 @@
    "montoResidual": 11287656
   },
   "YFCIO": {
-   "estado": "Error HTTP",
-   "http": 503
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 10199945,
+   "montoResidual": 10199945
   },
   "YFCJO": {
    "estado": "OK",
@@ -2470,8 +2478,10 @@
    "montoResidual": 1200000000
   },
   "YMC1O": {
-   "estado": "Error HTTP",
-   "http": 503
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 398972000,
+   "montoResidual": 398972000
   },
   "YMCIO": {
    "estado": "OK",
