@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-01T02:45:04-03:00",
+ "corrida": "2026-12-01T08:14:17-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -370,10 +370,8 @@
    "montoResidual": 325000000
   },
   "BYCWO": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 144323518,
-   "montoResidual": 0
+   "estado": "Sin datos",
+   "http": 200
   },
   "BYCXO": {
    "estado": "OK",
@@ -1538,8 +1536,8 @@
   "PR17": {
    "estado": "OK",
    "http": 200,
-   "montoNominal": 15122587459,
-   "montoResidual": 11946844092.61
+   "montoNominal": 16424535005,
+   "montoResidual": 12975382653.95
   },
   "PUC2O": {
    "estado": "OK",
@@ -1848,10 +1846,8 @@
    "montoResidual": 32684639
   },
   "T661O": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 81764468679,
-   "montoResidual": 0
+   "estado": "Sin datos",
+   "http": 200
   },
   "T671O": {
    "estado": "OK",
