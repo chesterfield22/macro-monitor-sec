@@ -1,0 +1,574 @@
+Boletín Diario BCBA 30/11/2026 — BYMA Open Data, id 505358 (https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/sba/download/505358). Páginas con "Adecuación de montos listados" y la siguiente, texto de pdftotext (orden de lectura).
+
+=== página 1 ===
+LA BOLSA
+
+Boletín Diario
+
+lunes 30 de noviembre de 2026
+
+Año CXX - N° 17.841
+
+Este Boletín se emite por la Bolsa de Comercio de Buenos Aires por cuenta y orden Bolsas y Mercados Argentinos S.A.,
+como Entidad Calificada según Resolución Nº 18.629 de la CNV y en ejercicio de las facultades delegadas conforme al art. 32, inc. g) de la Ley 26.831
+
+INDICE
+RESUMEN Y PRECIOS DE CIERRE - PROMEDIO PONDERADO
+
+OPERACIONES DE VALORES DE RENTA FIJA
+
+• Resumen Diario............................................................................. 2
+• Operaciones contado..............................................................3/11
+• Opciones....................................................................................... 12
+• Tasa de pases y cauciones......................................................... 12
+
+• Valores Públicos. ...............................................................303/720
+• Obligaciones Negociables. ...............................................720/752
+• Certificado de Participación.....................................................752
+• Títulos de Deuda. ......................................................................752
+
+INFORMACIONES SOBRE
+SOCIEDADES ANONIMAS
+• Artículo 23 del Reglamento de Listado y/o Capítulo XXI
+de las Normas de la CNV...................................................... 13/25
+• Artículo 62/63 del Reglamento Listado.................................... 25
+
+• Operaciones de Opciones................................................753/772
+• Operaciones de Pases y Cauciones.................................773/817
+• Sociedades que se encuentran en “Negociaciones
+
+OBLIGACIONES NEGOCIABLES
+
+• Incorporación al Panel Especial................................................. 26
+• Suscripción............................................................................. 27/57
+• Resultado de Colocación...................................................... 57/59
+• Certificados de Garantía Definitivos................................... 59/60
+• Pago de Intereses y/o Amortización................................... 60/65
+PYME
+
+• Pago de Intereses y/o Amortización................................... 66/67
+TITULOS PUBLICOS
+
+• Autorización de Listado.............................................................. 67
+• Adecuación de Montos Listados. .............................................. 67
+• Suscripción............................................................................. 67/71
+• Resultado de Colocación............................................................ 72
+• Pago de Intereses y/o Amortización................................... 72/73
+FIDEICOMISOS FINANCIEROS
+• Cancelación de Listado............................................................... 74
+FONDOS COMUNES DE INVERSION
+• Suscripción............................................................................. 74/80
+RESOLUCIONES DE LA CNV................................................ 80/84
+
+OPCIONES
+
+Especiales”. ................................................................................817
+
+• Préstamos de Títulos. ...............................................................818
+ANEXO II
+Negociación Bilateral SENEBI e Información complementaria.
+
+SECUENCIA DE PRECIOS DE COMPRAS Y VENTAS
+REGISTRADAS EN SENEBI .(Segmento de Negociacion Bilateral)
+
+• Títulos Públicos. ................................................................819/831
+• Obligaciones Negociables................................................831/836
+• Títulos de Deuda.......................................................................836
+• Certificados de Participación...................................................836
+• Fondos Comunes Cerrados de Inversión
+Valor de Libros de su Cuota Parte unitaria...................837/871
+
+Se incluyen en la presente edición:
+
+• Balances Esquematizados de Sociedades Listadas.
+• Síntesis Información Contable Ingresada, Situación
+Reglamentaria y Calendario de Vencimientos.
+PROSPECTOS DE:
+
+• LABORATORIO VARIFARMA S.A. - O.N. Serie I Bajo Impacto
+
+• Asambleas a realizarse de Sociedades
+
+• MERCADO PAGO SERVICIOS DE PROCESAMIENTO S.R.L. -
+
+• EDICTOS. ...................................................................................... 87
+
+• ALLARIA PORTLAND LLAVE FONDO COMUN DE INVERION
+
+Admitidas a Cotizar .............................................................. 85/86
+
+ANEXO I
+(PPT Prioridad-Precio-Tiempo e información Complementaria)
+OPERACIONES DE VALORES DE RENTA VARIABLE
+
+• Acciones Indice MSCI BYMA Argentina.............................88/122
+• Acciones Panel General....................................................122/139
+• Certificado de Valores de Renta Variable. .....................139/140
+• Cedears...............................................................................140/302
+• Fondos Cerrados de Inversion Cuotapartes..........................302
+
+O.N. Clase 9
+
+CERRADO INMOBILIARIO - Primer Tramo
+
+• F.C.I. CERRADO INMOBILIARIO JADE
+ADENDAS DE PROSPECTOS:
+
+• PAMPA ENERGIA S.A. - O.N. Prospecto de Emisor Frecuente
+• F.F. VOII 5 - Adenda al Suplemento de Prospecto y al
+Contrato de Fideicomiso Financiero
+
+
+=== página 2 ===
+LA BOLSA
+
+Resumen Diario
+Año CXX - N° 17.841
+
+lunes 30 de noviembre de 2026
+
+EVOLUCION DEL MSCI MERVAL
+
+RESUMEN BURSATIL
+INDICE MSCI BYMA ARGENTINA- GENERAL
+﻿
+
+Actual		
+
+Anterior		
+
+82.974,350
+
+81.492,730
+
+Variación %
+0,018
+
+INDICE MSCI MERVAL
+Actual		
+
+Anterior		
+
+		
+		
+85.708,190
+﻿
+
+83.902,790
+
+0,022
+
+ESPECIES CON MAYOR NEGOCIACION
+
+ESPECIES
+
+Alza 848
+CONTADO
+
+Variación %
+
+Baja 712
+VALOR NOMINAL
+
+Sin cambio 136
+VALOR NEGOCIADO
+
+Total General. ......................................18.759.246.286.135,200........... 52.006.241.470.613,900
+Total Mercado Garantizado (PPT).....13.110.664.558.313,300........... 19.936.746.585.858,100
+Total Contado. .....................................11.125.823.643.071,300........... 42.174.190.706.499,900
+Títulos Públicos. ....................................5.477.012.623.777,000..............9.642.097.267.670,280
+Renta Variable. .................................................149.777.588,250.................337.141.665.103,471
+Acciones. .............................................................97.646.008,250...................91.538.732.744,920
+Cedears................................................................30.215.954,000.................241.156.421.104,560
+Cupones Acciones............................................................... 0,000............................................0,000
+Cupones de Acciones a Plazo............................................ 0,000............................................0,000
+Total Renta Fija....................................11.125.673.865.483,000........... 41.837.049.041.397,600
+Oblig. Negociables. ............................................79.513.884,000.................125.456.888.971,142
+Opciones................................................................... 534.665,000..................... 3.209.366.251,900
+Cauciones...............................................7.632.440.391.911,000..............9.723.386.705.160,740
+Futuros. ................................................................................ 0,000............................................0,000
+Futuros Indice...................................................................... 0,000............................................0,000
+Futuros Moneda.................................................................. 0,000............................................0,000
+Prestamos. ........................................................981.716.488,000.................105.454.692.699,820
+Plazo...................................................................................... 0,000............................................0,000
+Plazo por Lotes PPT............................................................. 0,000............................................0,000
+Renta Fija Plazo PPT............................................................ 0,000............................................0,000
+SENEBI. ...................................................5.648.581.727.822,000........... 32.069.494.884.753,500
+SENEBI Renta Fija...................................5.648.581.727.822,000........... 32.069.494.884.753,500
+SENEBI Títulos Públicos........................5.610.844.598.005,000........... 31.453.214.192.911,900
+SENEBI Títulos Públicos Ctdo. Inm.. ...2.789.259.228.231,000........... 15.861.296.772.336,000
+
+ESPECIE
+
+VTO.
+
+TXD7X
+TXD7X
+TML7X
+TML7X
+AL30
+
+24
+Inm.
+Inm.
+24
+Inm.
+
+SENEBI Oblig. Negociables Ctdo. Inm.. ... 15.731.593.874,000.................283.263.437.149,720
+SENEBI Oblig. Negociables 24Hs.............. 22.005.535.943,000.................333.017.254.691,960
+Cantidad de operaciones en rueda del día de la fecha: 1.213.354
+(incluye 29.008 por Opciones)
+﻿
+
+293,450
+292,029
+114,925
+114,873
+81.500,000
+
+TOTAL OPERADO
+440.057.924.977,450
+410.428.999.999,030
+357.203.432.835,170
+351.192.945.363,390
+302.441.497.270,898
+
+PRINCIPALES ALZAS
+ESPECIE		
+
+PRECIO
+
+VARIACION %
+
+0,022
+5,490
+8.920,000
+36,640
+0,126
+
+COMED
+SKHYD
+SKHY
+COME
+BHIPD
+
+29,410
+24,890
+22,690
+20,360
+17,750
+
+PRINCIPALES BAJAS
+ESPECIE		
+NG
+URBN
+METRC
+CLSC
+BBDCD
+
+PRECIO
+
+VARIACION %
+
+34.360,000
+64.525,000
+1,105
+10,530
+2,885
+
+-8,170
+-7,820
+-19,920
+-12,900
+-10,680
+
+BANCO DE LA NACION ARGENTINA
+COTIZACIONES DE DIVISAS EN EL MERCADO LIBRE
+DE CAMBIOS AL CIERRE DE LAS OPERACIONES
+DEL DIA DE LA FECHA.
+DIVISAS
+
+TIPO
+COMPRADOR
+$
+
+TIPO
+VENDEDOR
+$
+
+Dolar U.S.A
+Libra Esterlina
+Euro
+Franco Suizos *
+YENES *
+Dolares Canadienses *
+Coronas Danesas *
+Coronas Noruegas *
+Coronas Suecas *
+Yuan *
+Dolar Australiano
+
+1.601,0000
+2.086,1030
+1.740,6072
+190.110,4978
+1.002,2473
+112.090,6777
+23.269,1487
+16.234,8336
+15.506,2385
+235.598,7868
+1.056,4999
+
+1.610,0000
+2.102,6600
+1.754,4170
+191.437,7149
+1.009,6462
+112.889,3881
+23.558,5052
+16.482,6403
+15.753,4865
+247.378,7262
+1.065,6590
+
+SENEBI Títulos Públicos 24Hs..............2.821.585.369.774,000........... 15.591.917.420.575,900
+SENEBI Oblig. Negociables........................ 37.737.129.817,000.................616.280.691.841,680
+
+ULTIMO
+
+Dolar U.S.A.
+
+COTIZACIÓN DOLAR BILLETE
+$
+1.580,00
+
+(*) Cotización cada 100 unidades		
+
+VOLVER AL INICIO
+
+$
+1.630,00
+
+
+=== página 67 ===
+Boletín Diario de la BCBA, lunes 30 de noviembre de 2026
+
+67
+
+ADECUACION DE MONTOS LISTADOS
+
+AVISO
+ADECUACIÓN DE MONTOS LISTADOS DE TÍTULOS PÚBLICOS
+BONOS DE CONSOLIDACIÓN DÉCIMA SERIE (PR17)
+Emisor: Gobierno Nacional
+En razón, de la información suministrada por el Ministerio de
+Economía de la Nación respecto al monto en circulación de
+los BONOS DE CONSOLIDACIÓN DÉCIMA SERIE (PR17), esta
+Bolsa de Comercio, en ejercicio de las actividades delegadas
+de conformidad al art. 32 inc. b) de la Ley 26.831, ha resuelto establecer el monto listado del precitado instrumento en $
+16.424.535.005.-.
+Buenos Aires, 30 de noviembre de 2026.
+
+SUSCRIPCION
+AVISO DE SUSCRIPCIÓN
+
+TITULOS PUBLICOS
+
+PROVINCIA DE RÍO NEGRO
+Letras del Tesoro Serie II de la Provincia de Río Negro,
+garantizadas con la cesión de recursos provenientes
+del Régimen de Coparticipación Federal de Impuestos
+correspondientes a la Provincia, denominadas y pagaderas
+en Pesos y a ser integradas en Pesos y/o en especie a una
+tasa de interés variable, con vencimiento el 3 de diciembre
+de 2027, por hasta un valor nominal de pesos treinta
+mil millones ($30.000.000.000) ampliable hasta el monto
+máximo en circulación autorizado del Programa;
+
+AUTORIZACION DE LISTADO
+
+AUTORIZACIÓN DE LISTADO
+LETRAS DEL TESORO
+Emisor: Provincia del Chubut
+De conformidad con lo solicitado por la Provincia del Chubut,
+esta Bolsa de Comercio, en ejercicio de las actividades delegadas, de conformidad al art. 32, inc. b) de la ley 26.831, ha resuelto autorizar el listado de los valores que se detallan a continuación, emitidos bajo el Programa de Emisión de Letras del Tesoro
+de la Provincia del Chubut.
+Emisión dispuesta por: Resoluciones Nros. 392/26 y 401/26 del
+Ministerio de Economía de la Provincia del Chubut.
+LETRAS DEL TESORO DE LA PROVINCIA DEL CHUBUT SERIE CXXV
+EN PESOS A 140 DÍAS VENCIMIENTO 19.04.2027
+Código de Especie
+Pesos: BUA27
+Dólar Mep: BUA7D
+Dólar Cable: BUA7C
+Monto: v$n 26.772.623.969.-.
+Fecha de emisión: 30 de noviembre de 2026.
+Intereses: Se pagarán intereses a la tasa TAMAR Privada más
+un margen fijo del 5,50% nominal anual. Fechas de pago: el 4 de
+enero de 2027, el 8 de febrero de 2027, el 15 de marzo de 2027
+y el 19 de abril de 2027.
+Amortización: Íntegra al vencimiento.
+Garantía: Recursos provenientes del Régimen de Coparticipación Federal de Impuestos.
+Buenos Aires, 30 de noviembre de 2026.
+
+Emitidas en el marco del “Programa de Emisión de Letras
+de Tesorería para el año 2026”, creado por el Decreto
+denominado N° DECTO-2026-11-E-GDERNE-RNE de fecha
+8 de enero de 2026, por un valor nominal en circulación
+autorizado de hasta pesos ciento veinte mil millones (V/N
+$120.000.000.000) o su equivalente en otras monedas.
+Por medio de este aviso de suscripción (el “Aviso de Suscripción”) se comunica al público inversor en general que la Provincia de Río Negro (la “Provincia” o la “Emisora”) ofrece en
+suscripción las Letras del Tesoro Serie II de la Provincia de Río
+Negro, garantizadas con la cesión de recursos provenientes del
+Régimen de Coparticipación Federal de Impuestos correspondientes a la Provincia, denominadas y pagaderas en Pesos y a
+ser integradas en Pesos y/o en especie, a una tasa de interés variable, con vencimiento el 3 de diciembre de 2027 por hasta un
+valor nominal de pesos treinta mil millones ($30.000.000.000)
+ampliable hasta el monto máximo en circulación autorizado del
+programa (las “Letras del Tesoro Serie II”) a ser emitidas por la
+Provincia bajo su “Programa de Emisión de Letras de Tesorería
+para el año 2026” (el “Programa”) en el marco de lo dispuesto
+por la Ley H Nº 3.186 según modificación de la Ley Nº 5.096,
+la Ley Nº 5.824, el Decreto Nº 1.661/18 y el Decreto N° DECTO2026-11-E-GDERNE-RNE de fecha 8 de enero de 2026, la Nota
+NO-2026-47092681-APN-SH_MEC de fecha 11 de mayo de 2026
+de la Secretaría de Hacienda del Ministerio de Economía de la
+Nación y la Resolución N° 887/2026 de fecha 27 de noviembre
+de 2026 del Ministerio de Hacienda de la Provincia de Río Negro.
+TÉRMINOS Y CONDICIONES DE LAS LETRAS DEL TESORO SERIE II
+Monto a emitirse: Hasta V/N pesos treinta mil millones
+($30.000.000.000), ampliable hasta el monto máximo en circulación autorizado del Programa.
+Moneda de Denominación y Pago: Las Letras del Tesoro Serie
+II estarán denominadas y serán pagaderas en Pesos.
+Suscripción e Integración: Pesos y/o en especie mediante la
+
+VOLVER AL INICIO
+
+
+=== página 68 ===
+Boletín Diario de la BCBA, lunes 30 de noviembre de 2026
+Especie Elegible.
+Denominación Mínima: Valor nominal un peso (V/N $1).
+Unidad Mínima de Negociación: Valor nominal un peso (V/N
+$1) y múltiplos de pesos uno (V/N $1) por encima de dicho monto.
+Monto Mínimo de Suscripción: Valor nominal mil pesos (V/N $
+1.000) y múltiplos de pesos uno (V/N $1).
+Precio de Emisión: A la par.
+Fecha de Difusión: Desde el 30 de noviembre de 2026 a las
+10.00 horas hasta la Fecha de Licitación
+Fecha de Licitación: El 1 de diciembre de 2026 de 10.00 a 16.00
+horas. La Provincia, junto con el Colocador y los Sub-Colocadores, podrá dar por terminado y dejar sin efecto, suspender y/o
+prorrogar el período de licitación en cualquier momento, con al
+menos 1 (una) hora de anticipación a su finalización.
+Fecha de Integración en Especie: El 2 de diciembre de 2026,
+o aquella otra fecha que se publique en el Aviso de Resultados.
+Los inversores que integren las Letras del Tesoro Serie II con
+la Especie Elegible (conforme se define más adelante) deberán
+efectuar la integración en o antes de las 14:00 horas.
+Fecha de Emisión y Liquidación: El 3 de diciembre de 2026.
+Fecha de Vencimiento: El 3 de diciembre de 2027.
+Amortización: Íntegra al vencimiento. En caso de que la Fecha
+de Vencimiento no fuera un día hábil, el pago se realizará el día
+hábil inmediato posterior, teniendo la misma validez y alcance
+que si el pago se hubiere realizado en la fecha originariamente
+prevista.
+Tipo de instrumento: Letra con cupón de interés.
+Tasa de Interés: Las Letras del Tesoro Serie II devengarán intereses a una tasa de interés variable anual que resulte de la
+suma de la Tasa de Referencia más un Margen Aplicable conforme se define a continuación. Dicha tasa será calculada por el
+Agente de Cálculo:
+Tasa de Referencia: Se determinará como el promedio aritmético simple de la Tasa TAMAR Privada, entendida como la
+Tasa Mayorista Argentina para depósitos a plazo fijo de más de
+$1.000.000.000 (Pesos mil millones) por períodos de entre treinta (30) y treinta y cinco (35) días de plazo en bancos privados
+de Argentina, publicada por el Banco Central de la República
+Argentina (BCRA), o aquella que en el futuro la sustituya, calculada considerando las tasas promedio diarias publicadas por el
+BCRA durante el período comprendido desde los diez (10) días
+hábiles anteriores (inclusive) al inicio del período de devengamiento de intereses y hasta los diez (10) días hábiles anteriores
+a la finalización (exclusive) de cada Período de Devengamiento
+de Intereses. El promedio se tomará con un redondeo de cuatro
+(4) decimales.
+Margen Aplicable: es la cantidad de puntos básicos (expresada
+como porcentaje nominal anual truncado a 2 decimales) adicional a la Tasa de Referencia. El mismo será determinado en el último día del Período de Licitación y antes de la Fecha de Emisión
+y Liquidación e informado mediante el Aviso de Resultados. En
+caso de que existan varias Ofertas de Suscripción en el nivel del
+margen de corte que en total supere el valor nominal pendiente
+de adjudicar, se adjudicará a prorrata. El margen de corte podrá
+ser negativo.
+Cálculo de intereses: Los intereses serán calculados sobre la
+base de los días efectivamente transcurridos durante el Período de Devengamiento de Intereses correspondiente sobre una
+base de trescientos sesenta y cinco (365) días. El período de devengamiento de intereses significa cada período comprendido
+entre una Fecha de Pago de Intereses (conforme se define más
+adelante) y la Fecha de Pago de Intereses inmediata siguiente,
+excluyendo el primer día e incluyendo el último día (cada uno,
+un “Período de Devengamiento de Intereses”). El primer Período de Devengamiento de Intereses es el comprendido entre la
+Fecha de Emisión y Liquidación y la primera Fecha de Pago de
+Intereses, excluyendo el primer día e incluyendo el último día. El
+último Período de Devengamiento de Intereses es el comprendido entre la Fecha de Pago de Intereses inmediata anterior a
+la Fecha de Vencimiento, y la Fecha de Vencimiento, excluyendo
+el primer día e incluyendo el último día. En caso de la Fecha de
+Vencimiento no fuera un día hábil, el cálculo de los intereses se
+realizará hasta la fecha del efectivo pago.
+Fecha de pago de intereses: Los intereses de las Letras del Te-
+
+68
+
+soro Serie II se pagarán de forma trimestral, a partir de la Fecha
+de Emisión y Liquidación, en las siguientes fechas: 3 de marzo
+de 2027, 3 de junio de 2027, 3 de septiembre de 2027 y en la
+Fecha de Vencimiento, es decir el 3 de diciembre de 2027, o en
+aquellas otras fechas que se informen oportunamente en el Aviso de Resultados (cada una, una “Fecha de Pago de Intereses”).
+Cuando la fecha de pago de intereses no fuera un día hábil, el
+pago se realizará el día hábil inmediato posterior y tendrá la
+misma validez que si hubiera sido efectuado en la fecha en la
+cual vencía el respectivo pago.
+Forma de Pago de los Servicios: Los pagos se realizarán mediante la transferencia de los importes correspondientes a Caja
+de Valores S.A. por los medios que esta última determine, para
+su acreditación en las respectivas cuentas de los tenedores de
+Letras del Tesoro Serie II con derecho al cobro. Si la fecha de
+vencimiento y/o cualquier fecha de pago no fuera un día hábil, el pago se realizará el día hábil inmediatamente posterior,
+teniendo la misma validez y alcance que si el pago se hubiere
+realizado en la fecha originariamente prevista. Se considerará
+“día inhábil” cualquier día en el cual los bancos de la ciudad de
+Viedma y de la Ciudad Autónoma de Buenos Aires no estuvieren
+abiertos para operar.
+Garantía: Las Letras del Tesoro Serie II contarán con garantía
+de cesión de Recursos provenientes del Régimen de Coparticipación Federal de Impuestos correspondientes a la Provincia,
+de acuerdo a lo establecido en los Artículos 1º, 2º y 3º del Acuerdo Nación – Provincias sobre Relación Financiera y Bases de un
+Régimen de Coparticipación Federal de Impuestos o aquel que
+en el futuro lo sustituyere.
+Mecanismo de Colocación: Licitación Pública abierta, a través
+de A3 Mercados S.A. mediante la presentación de órdenes de
+suscripción ante el Colocador y/o los Sub-Colocadores.
+Régimen de Adjudicación: Subasta tipo holandesa de margen
+de corte a ser determinado en función de las ofertas del Tramo
+Competitivo.
+Especie Elegible: A continuación, se detalla la “Especie Elegible”:
+• Letras del Tesoro Serie I bajo el Programa 2025, con vencimiento el 3 de diciembre de 2026: ISIN: AR0876435451; Código
+de Caja de Valores: 42975; Código de A3: BGD26;
+Los tenedores de la Especie Elegible que suscriban las Letras
+del Tesoro Serie II serán excluidos del pago al vencimiento el
+3 de diciembre de 2026 y recibirán, en la Fecha de Emisión y
+Liquidación, Letras del Tesoro Serie II considerando las letras
+que integren de la Especie Elegible en dicha fecha y la Relación
+de Canje (conforme se define más adelante).
+Para la integración en especie el Agente de Liquidación recibirá
+la Especie Elegible efectivamente recibidas del público inversor
+en la Fecha de Integración en Especie en o antes de las 14:00
+horas en la cuenta Depositante N° 1130, Comitente N° 3770181
+de titularidad del Agente de Liquidación.
+Los intereses impagos y devengados por la Especie Elegible no
+serán abonados por la Provincia (o por su cuenta y orden) en
+forma directa, sino que serán comprendidos en la Relación de
+Canje (conforme se define más adelante).
+Relación de Canje: A los efectos de la Integración en Especie
+de las Letras del Tesoro Serie II efectivamente adjudicadas
+por cada $1 de valor nominal de la Especie Elegible recibirán $
+1,0740 de valor nominal de las Letras del Tesoro Serie II.
+Los servicios de intereses devengados y no pagados de la Especie Elegible entregadas en canje serán incluidos en la Relación
+de Canje de las Letras del Tesoro Serie II.
+En caso de que el valor nominal de las Letras del Tesoro Serie
+II a serle adjudicado en base a la Relación de Canje correspondiente a la Especie Elegible, no coincida con un número entero,
+los decimales de las Letras del Tesoro Serie II serán redondeados hacia la unidad menor inmediatamente anterior.
+Listado y Negociación: Las Letras del Tesoro Serie II se negociarán en A3 Mercados S.A. (A3) y podrán ser listadas en Bolsas
+y Mercados Argentinos S.A. (BYMA) y/o en cualquier otro mercado autorizado en la República Argentina.
+
+VOLVER AL INICIO
+
