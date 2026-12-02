@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-01T08:14:17-03:00",
+ "corrida": "2026-12-02T05:13:31-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -608,10 +608,8 @@
    "montoResidual": 4875117882
   },
   "D30N6": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 1887946506,
-   "montoResidual": 0
+   "estado": "Sin datos",
+   "http": 200
   },
   "D30O6": {
    "estado": "Sin datos",
@@ -1694,10 +1692,8 @@
    "montoResidual": 7008587599955
   },
   "S30N6": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 11475812734372,
-   "montoResidual": 0
+   "estado": "Sin datos",
+   "http": 200
   },
   "S30O6": {
    "estado": "Sin datos",
@@ -2346,10 +2342,8 @@
    "montoResidual": 2196609621374
   },
   "X30N6": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 5449040821147,
-   "montoResidual": 0
+   "estado": "Sin datos",
+   "http": 200
   },
   "XMC1O": {
    "estado": "OK",
