@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-02T14:53:05-03:00",
+ "corrida": "2026-12-03T09:50:47-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -2522,10 +2522,8 @@
    "montoResidual": 14818000
   },
   "ZPC1O": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 6873000000,
-   "montoResidual": 0
+   "estado": "Sin datos",
+   "http": 200
   },
   "ZPC2O": {
    "estado": "OK",
