@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-04T08:18:06-03:00",
+ "corrida": "2026-12-04T16:24:44-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -268,10 +268,8 @@
    "montoResidual": 5013156
   },
   "BPCUO": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 27307959,
-   "montoResidual": 27307959
+   "estado": "Sin datos",
+   "http": 200
   },
   "BPCVO": {
    "estado": "OK",
