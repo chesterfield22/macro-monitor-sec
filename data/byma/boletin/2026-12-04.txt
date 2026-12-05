@@ -1,0 +1,505 @@
+Boletín Diario BCBA 04/12/2026 — BYMA Open Data, id 505846 (https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/sba/download/505846). Páginas con "Adecuación de montos listados" y la siguiente, texto de pdftotext (orden de lectura).
+
+=== página 1 ===
+LA BOLSA
+
+Boletín Diario
+
+viernes 4 de diciembre de 2026
+
+Año CXX - N° 17.845
+
+Este Boletín se emite por la Bolsa de Comercio de Buenos Aires por cuenta y orden Bolsas y Mercados Argentinos S.A.,
+como Entidad Calificada según Resolución Nº 18.629 de la CNV y en ejercicio de las facultades delegadas conforme al art. 32, inc. g) de la Ley 26.831
+
+INDICE
+RESUMEN Y PRECIOS DE CIERRE - PROMEDIO PONDERADO
+
+• Resumen Diario............................................................................. 2
+• Operaciones contado..............................................................3/11
+• Opciones. ..................................................................................... 12
+• Tasa de pases y cauciones......................................................... 12
+• INFORMACIONES SOBRE SOCIEDADES ANONIMAS
+• Artículo 23 del Reglamento de Listado y/o Capítulo XXI
+
+de las Normas de la CNV...................................................... 13/35
+
+• Artículo 62/63 del Reglamento Listado.............................. 35/36
+• Interrupción de Negociación. .................................................... 36
+• Levantamiento de Interrupción. ............................................... 37
+• Pago de Dividendo. ..................................................................... 37
+• Código de Gobierno Societario. ................................................ 38
+OBLIGACIONES NEGOCIABLES
+
+• Autorización de Listado.............................................................. 38
+• Incoporación al Panel Especial............................................ 38/39
+• Suscripción............................................................................. 39/76
+• Resultado de Colocación...................................................... 77/82
+• Certificados de Garantia....................................................... 83/87
+• Resolución de Asamblea. ..................................................... 87/88
+• Pago de Intereses y/o Amortización................................... 89/93
+PYME
+
+• Pago de Intereses y/o Amortización................................... 93/94
+TITULOS PUBLICOS
+• Adecuación de Montos Listados. .............................................. 95
+• Pago de Intereses y/o Amortización................................... 95/97
+FIDEICOMISOS FINANCIEROS
+• Suscripción........................................................................... 97/103
+• Resultado de Colocación.......................................................... 103
+• Pago de Intereses y/o Amortización....................................... 104
+FONDOS COMUNES DE INVERSION
+• Incoporación al Panel Especial................................................ 104
+• Suscripción......................................................................... 104/105
+• Resultado de Colocación.................................................. 105/107
+INFORMACIONES DE BYMA S.A.
+
+• Comunicado N°19.047 de BYMA S.A.. .................................... 107
+ASAMBLEAS A REALIZARSE............................................ 108/109
+EDICTOS. .................................................................................... 110
+ANEXO I
+(PPT Prioridad-Precio-Tiempo e información Complementaria)
+OPERACIONES DE VALORES DE RENTA VARIABLE
+• Acciones Indice MSCI BYMA Argentina...........................111/148
+• Acciones Panel General....................................................148/161
+• Certificado de Valores de Renta Variable. .....................161/162
+
+• Cedears...............................................................................162/330
+• Fondos Cerrados de Inversion Cuotapartes..........................330
+OPERACIONES DE VALORES DE RENTA FIJA
+
+• Valores Públicos. ...............................................................331/626
+• Obligaciones Negociables. ...............................................626/653
+• Certificado de Participación.....................................................653
+• Títulos de Deuda. ......................................................................653
+OPCIONES
+
+• Operaciones de Opciones................................................654/676
+• Operaciones de Pases y Cauciones.................................677/727
+• Sociedades que se encuentran en “Negociaciones
+Especiales”. ................................................................................727
+
+• Préstamos de Títulos. ...............................................................728
+•
+ANEXO II
+Negociación Bilateral SENEBI e Información complementaria.
+
+SECUENCIA DE PRECIOS DE COMPRAS Y VENTAS
+REGISTRADAS EN SENEBI .(Segmento de Negociacion Bilateral)
+
+• Títulos Públicos. ................................................................729/739
+• Obligaciones Negociables................................................739/743
+• Títulos de Deuda.......................................................................743
+• Certificados de Participación...................................................743
+• Fondos Comunes Cerrados de Inversión
+Valor de Libros de su Cuota Parte unitaria...................744/778
+
+Se incluyen en la presente edición:
+
+• Balances Esquematizados de Sociedades Listadas.
+• Síntesis Información Contable Ingresada, Situación
+Reglamentaria y Calendario de Vencimientos.
+PROSPECTOS DE:
+
+• CREDICUOTAS CONSUMO S.A. - O.N. Series XXV y XXVI
+• HREÑUK S.A. - O.N. Serie I
+• OLEODUCTOS DEL VALLE S.A. - O.N. Clase 8
+• CFN S.R.L. - O.N. Serie XI
+• F.F. CONSUBOND 204
+• LEMIRO PABLO PIETROBONI S.A. - O.N. Serie I Bajo
+Impacto
+
+• ARCOR S.A.I.C. - O.N. Clase N° 9
+ADENDAS DE PROSPECTOS:
+
+• SION S.A. - O.N. PyME Serie 1
+
+
+=== página 2 ===
+LA BOLSA
+
+Resumen Diario
+Año CXX - N° 17.845
+
+viernes 4 de diciembre de 2026
+
+EVOLUCION DEL MSCI MERVAL
+
+RESUMEN BURSATIL
+INDICE MSCI BYMA ARGENTINA- GENERAL
+Actual		
+﻿
+
+81.048,280
+		
+
+Anterior		
+79.241,150
+
+Variación %
+0,023
+
+INDICE MSCI MERVAL
+
+Actual		
+
+Anterior		
+
+		
+83.318,270
+
+81.288,410
+
+Variación %
+0,025
+
+ESPECIES CON MAYOR NEGOCIACION
+
+ESPECIES
+Alza 741
+CONTADO
+
+Baja 849
+VALOR NOMINAL
+
+Sin cambio 123
+VALOR NEGOCIADO
+
+Total General. ......................................18.353.963.370.269,700........... 29.730.348.531.650,900
+Total Mercado Garantizado (PPT).....13.846.164.443.602,700........... 20.170.994.802.251,800
+Total Contado. .....................................11.604.456.087.147,700........... 20.636.670.057.085,900
+Títulos Públicos. ....................................7.096.503.301.640,000........... 10.598.177.393.939,500
+Renta Variable. ...................................................82.902.334,720.................366.323.729.642,434
+Acciones. .............................................................44.843.328,720...................78.968.240.973,350
+Cedears................................................................32.957.992,000.................269.650.034.513,882
+Cupones Acciones............................................................... 0,000............................................0,000
+Cupones de Acciones a Plazo............................................ 0,000............................................0,000
+Total Renta Fija....................................11.604.373.184.813,000........... 20.270.346.327.443,800
+Oblig. Negociables. ............................................70.956.506,000.................112.815.204.105,630
+Opciones. ................................................................. 578.193,000..................... 4.287.349.084,230
+Cauciones...............................................6.747.787.722.520,000..............8.992.172.875.954,880
+Futuros. ................................................................................ 0,000............................................0,000
+Futuros Indice...................................................................... 0,000............................................0,000
+Futuros Moneda.................................................................. 0,000............................................0,000
+Prestamos. .....................................................1.718.982.409,000...................97.218.249.525,430
+Plazo...................................................................................... 0,000............................................0,000
+Plazo por Lotes PPT. ........................................................... 0,000............................................0,000
+Renta Fija Plazo PPT............................................................ 0,000............................................0,000
+SENEBI. ...................................................4.507.799.946.667,000..............9.561.124.762.681,970
+SENEBI Renta Fija. .................................4.507.798.926.667,000..............9.559.353.729.399,170
+SENEBI Títulos Públicos........................4.481.223.078.160,000..............9.054.849.169.102,870
+SENEBI Títulos Públicos Ctdo. Inm.. ...2.425.729.237.100,000..............5.019.031.679.090,630
+
+ESPECIE
+
+VTO.
+
+ULTIMO
+
+TOTAL OPERADO
+
+TML7X
+TML7X
+MY7X
+MY7X
+MA7X
+
+24
+Inm.
+24
+Inm.
+24
+
+114,903
+114,500
+100,804
+100,450
+101,388
+
+409.171.148.961,480
+403.226.571.341,900
+382.157.017.374,480
+374.214.400.000,930
+318.551.518.314,040
+
+PRINCIPALES ALZAS
+ESPECIE		
+COMEC
+JMIA
+JMIAD
+DOCU
+SCCOD
+
+SENEBI Oblig. Negociables Ctdo. Inm.. ... 10.226.188.691,000.................229.609.358.645,960
+SENEBI Oblig. Negociables 24Hs.............. 16.349.659.816,000.................274.895.201.650,350
+Cantidad de operaciones en rueda del día de la fecha: 994.736
+(incluye 36.629 por Opciones)
+﻿
+
+VARIACION %
+
+0,022
+7.600,000
+4,550
+7.005,000
+82,000
+
+22,220
+18,840
+17,570
+16,940
+15,160
+
+PRINCIPALES BAJAS
+ESPECIE		
+ORCLC
+NTRAC
+SUPVC
+OKLO
+OKLOD
+
+PRECIO
+
+VARIACION %
+
+32,470
+5,950
+0,913
+1.220,000
+0,751
+
+-22,890
+-21,910
+-15,060
+-14,980
+-13,770
+
+BANCO DE LA NACION ARGENTINA
+COTIZACIONES DE DIVISAS EN EL MERCADO LIBRE
+DE CAMBIOS AL CIERRE DE LAS OPERACIONES
+DEL DIA DE LA FECHA.
+DIVISAS
+
+TIPO
+COMPRADOR
+$
+
+TIPO
+VENDEDOR
+$
+
+Dolar U.S.A
+Libra Esterlina
+Euro
+Franco Suizos *
+YENES *
+Dolares Canadienses *
+Coronas Danesas *
+Coronas Noruegas *
+Coronas Suecas *
+Yuan *
+Dolar Australiano
+
+1.612,0000
+2.093,1820
+1.743,5392
+189.125,2348
+1.002,7266
+113.313,2810
+23.308,4295
+16.221,0369
+15.499,4207
+236.721,9071
+1.059,2452
+
+1.621,0000
+2.109,7315
+1.757,3261
+190.438,7019
+1.010,0977
+114.115,8612
+23.598,0551
+16.469,0345
+15.746,9088
+248.558,0024
+1.068,4011
+
+SENEBI Títulos Públicos 24Hs..............2.055.493.841.060,000..............4.035.817.490.012,200
+SENEBI Oblig. Negociables........................ 26.575.848.507,000.................504.504.560.296,310
+
+PRECIO
+
+Dolar U.S.A.
+
+COTIZACIÓN DOLAR BILLETE
+$
+1.595,00
+
+(*) Cotización cada 100 unidades		
+
+VOLVER AL INICIO
+
+$
+1.645,00
+
+
+=== página 95 ===
+Boletín Diario de la BCBA, viernes 4 de diciembre de 2026
+
+TITULOS PUBLICOS
+ADECUACION DE MONTOS LISTADOS
+
+AVISO
+ADECUACIÓN DE MONTOS LISTADOS
+DE TÍTULOS PÚBLICOS
+Emisor: Gobierno Nacional
+En virtud de lo solicitado por el Ministerio de Economía de la
+Nación, esta Bolsa de Comercio, en ejercicio de las actividades
+delegadas de conformidad al art. 32 inc. b) de la Ley 26.831, ha
+resuelto establecer los montos listados de los instrumentos que
+a continuación se detallan, quedando el valor nominal de los
+mismos según se indica:
+Denominación
+
+V/nominal listado
+
+BONO DEL TESORO NACIONAL CAPI- $ 12.505.797.851.683.-.
+TALIZABLE EN PESOS CON VENCIMIENTO 15 DE ENERO DE 2027 (T15E7)
+LETRA DEL TESORO NACIONAL CAPI- $ 2.101.431.165.392.-.
+TALIZABLE EN PESOS CON VENCIMIENTO 26 DE FEBRERO DE 2027 (S26F7)
+BONO DEL TESORO NACIONAL CAP- $ 12.137.832.137.272.-.
+ITALIZABLE EN PESOS VENCIMIENTO
+CON 30 DE ABRIL DE 2027 (T30A7)
+
+Buenos Aires, 4 de diciembre de 2026.
+
+PAGO DE INTERESES Y/O AMORTIZACION
+
+PROVINCIA DE TUCUMÁN
+
+VOLVER AL INICIO
+
+95
+
+
+=== página 96 ===
+96
+
+Boletín Diario de la BCBA, viernes 4 de diciembre de 2026
+Donde: Tm = 2,14% y TAMAR TEM = 2,66259143768306%
+Siendo entonces el Valor de Pago al Vencimiento (VPV) =
+$1,807821 c/$VNO 1
+Sin otro particular saluda atte.
+Adriana Beatriz Altieri
+Directora
+Dirección de Administración de la Deuda Pública
+Ministerio de Economía
+
+GOBIERNO DE LA PROVINCIA DE BUENOS AIRES
+2026 - “Año de los Derechos Humanos por la Memoria, la
+Verdad y la Justicia. A 50 años de la última Dictadura cívico
+militar”
+Nota
+REPÚBLICA ARGENTINA - PODER EJECUTIVO NACIONAL
+Año de la Grandeza Argentina
+
+Número: NO-2026-43567179-GDEBA-DADPMECONGP
+LA PLATA, BUENOS AIRES
+Viernes 4 de Diciembre de 2026
+
+Nota
+
+Referencia: Aviso BCBA - Pago del 19° servicio de interés –
+Bonos de Conversión - Provincia de Buenos Aires.
+
+Número: NO-2026-117277497-APN-DADP#MEC
+CIUDAD DE BUENOS AIRES
+Viernes 4 de Diciembre de 2026
+
+A: Roberto CHIARAMONI - Gerente Técnica y de VN- (BCBA,
+Sarmiento Nº 299 (2º piso), CABA),
+
+Referencia: BONCAP DUAL 2026
+
+Con Copia A:
+
+Con Copia A:
+
+De mi mayor consideración:
+
+De mi mayor consideración:
+
+Me dirijo a usted con relación al pago del servicio financiero a
+vencer de los bonos de referencia. Al respecto, se informan a
+continuación los detalles solicitados:
+1) Fecha Efectiva de Pago: la fecha en que estos servicios serán puestos a disposición de los titulares será el día 15 de diciembre de 2026.
+
+Me dirijo a Uds. a fin de informar el valor del cupón de
+amortización del “Bono del Tesoro Nacional en pesos a tasa
+dual con vencimiento 15 de diciembre de 2026”.
+BONCAP DUAL 2026 - Código ISIN: AR0021930364 - Código
+CVSA: 9323
+
+2) Número de Servicio de Interés: el servicio a efectivizarse
+
+Fecha de emisión: 29/01/2025
+
+el día 15 de diciembre de 2026 corresponde al decimonoveno
+(19º) servicio de interés devengado en el período 15.09.26 al
+15.12.26.
+
+Período del servicio: 29/01/2025 – 15/12/2026
+
+3) Tasa de Interés: la tasa de interés del periodo para el deven-
+
+gamiento de los intereses será la tasa interés del 5,6128129%
+(Tasa de interés anual 22,5129310%).
+
+Fecha de vencimiento: 15/12/2026
+
+4) Porcentaje y Monto de Renta y Amortización por cada
+
+Tasa de interés efectiva mensual fija: 2,14%
+
+ARS 1 de Valor Nominal Original:
+
+Tasa de interés efectiva mensual variable (TAMAR TEM):
+2,66259143768306%
+
+Cupón
+
+Fecha
+
+19
+
+15.12.26
+
+Mínima denominación: VN $ 1
+Conforme lo dispuesto por el Punto IV del artículo 1° de la Resolución SF y SH N° 4/2025 (RESFC-2025-4-APN-SH-MEC) en la
+fecha de vencimiento se abonará el máximo entre:
+
+Renta
+
+Amortización
+
+En Porcentaje
+
+4,2096097%
+
+-
+
+Monto
+
+0,042096097
+
+-
+
+5) Denominación mínima y unidad mínima de negociación:
+
+valor nominal pesos uno (ARS 1) y múltiplos enteros de valor
+nominal pesos uno (VN ARS 1) por sobre tal monto.
+
+6) Valores Técnicos después del pago por unidad de denominación mínima en valor residual:
+
+VOLVER AL INICIO
+
