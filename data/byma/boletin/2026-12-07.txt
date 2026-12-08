@@ -1,0 +1,531 @@
+Boletín Diario BCBA 07/12/2026 — BYMA Open Data, id 505889 (https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/sba/download/505889). Páginas con "Adecuación de montos listados" y la siguiente, texto de pdftotext (orden de lectura).
+
+=== página 1 ===
+LA BOLSA
+
+Boletín Diario
+
+lunes 7 de diciembre de 2026
+
+Año CXX - N° 17.846
+
+Este Boletín se emite por la Bolsa de Comercio de Buenos Aires por cuenta y orden Bolsas y Mercados Argentinos S.A.,
+como Entidad Calificada según Resolución Nº 18.629 de la CNV y en ejercicio de las facultades delegadas conforme al art. 32, inc. g) de la Ley 26.831
+
+INDICE
+RESUMEN Y PRECIOS DE CIERRE - PROMEDIO PONDERADO
+
+CAMARAS GREMIALES Y MERCADOS..................................... 74
+
+• Resumen Diario............................................................................. 2
+• Operaciones contado................................................................3/8
+• Opciones. ....................................................................................... 8
+
+ANEXO I
+
+• INFORMACIONES SOBRE SOCIEDADES ANONIMAS
+• Artículo 23 del Reglamento de Listado y/o Capítulo XXI
+
+OPERACIONES DE VALORES DE RENTA VARIABLE
+
+de las Normas de la CNV.........................................................9/13
+OBLIGACIONES NEGOCIABLES
+
+• Autorización de Listado.............................................................. 14
+• Negociación con Advertencias Especiales. .............................. 14
+• Incorporación al Panel Especial................................................. 14
+• Suscripción............................................................................. 14/53
+• Resultado de Colocación...................................................... 53/54
+• Certificados de Garantía Definitivos................................... 54/55
+• Nómina de Directorio. .......................................................... 55/56
+• Pago de Intereses y/o Amortización................................... 56/57
+PYME
+
+(PPT Prioridad-Precio-Tiempo e información Complementaria)
+
+• Acciones Indice MSCI BYMA Argentina............................... 75/83
+• Acciones Panel General........................................................ 83/85
+• Certificado de Valores de Renta Variable. ......................... 85/86
+• Cedears.................................................................................86/150
+OPERACIONES DE VALORES DE RENTA FIJA
+
+• Valores Públicos. ...............................................................151/171
+• Obligaciones Negociables. ...............................................171/177
+• Certificado de Participación.....................................................177
+• Títulos de Deuda. ......................................................................177
+OPCIONES
+
+• Operaciones de Opciones................................................178/187
+
+• Pago de Intereses y/o Amortización......................................... 57
+ANEXO II
+CEDEARS
+
+• Pago de Dividendo. ............................................................... 58/62
+TITULOS PUBLICOS
+
+• Autorización de Negociación............................................... 62/63
+• Adecuación de Montos Listados. .............................................. 63
+• Pago de Intereses y/o Amortización......................................... 63
+FIDEICOMISOS FINANCIEROS
+
+• Aprobación de Ampliación de Monto....................................... 64
+• Suscripción............................................................................. 64/66
+• Pago de Intereses y/o Amortización................................... 67/68
+FONDOS COMUNES DE INVERSION.
+
+• Suscripción............................................................................. 68/71
+INFORMACIONES DE BYMA S.A.
+
+• Asambleas a realizarse de Sociedades
+Admitidas a Cotizar .............................................................. 72/73
+
+• EDICTOS. ...................................................................................... 74
+
+Negociación Bilateral SENEBI e Información complementaria.
+SECUENCIA DE PRECIOS DE COMPRAS Y VENTAS
+REGISTRADAS EN SENEBI .(Segmento de Negociacion Bilateral)
+
+• Títulos Públicos. ........................................................................188
+• Obligaciones Negociables........................................................188
+• Fondos Comunes Cerrados de Inversión
+Valor de Libros de su Cuota Parte unitaria...................189/223
+Se incluyen en la presente edición:
+
+• Síntesis Información Contable Ingresada, Situación
+Reglamentaria y Calendario de Vencimientos.
+PROSPECTOS DE:
+
+• OLCA S.A. - O.N. Serie I Bajo Impacto
+• F.C.I.C. INMOBILIARIO “BM FIBRAS RENTA CORPORATIVA”
+
+
+=== página 2 ===
+LA BOLSA
+
+Resumen Diario
+Año CXX - N° 17.846
+
+lunes 7 de diciembre de 2026
+
+EVOLUCION DEL MSCI MERVAL
+
+RESUMEN BURSATIL
+INDICE MSCI BYMA ARGENTINA- GENERAL
+Actual		
+
+Anterior		
+
+Variación %
+
+﻿
+79.626,160
+
+81.048,280
+
+-0,018
+
+INDICE MSCI MERVAL
+		
+
+Actual		
+
+		
+
+Anterior		
+
+81.855,860
+
+83.318,270
+
+Variación %
+-0,018
+
+﻿
+
+ESPECIES CON MAYOR NEGOCIACION
+
+ESPECIES
+Alza 253
+CONTADO
+
+Baja 580
+VALOR NOMINAL
+
+Sin cambio 23
+VALOR NEGOCIADO
+
+Total General. ............................................. 10.584.910.493,700.................178.417.746.708,291
+Total Mercado Garantizado (PPT)...............2.630.645.681,700.................153.961.589.318,041
+Total Contado. ............................................ 10.584.717.601,700.................177.240.441.596,492
+Títulos Públicos. ............................................2.606.140.955,000...................40.609.862.822,840
+Renta Variable. ...................................................21.695.581,700.................108.911.760.782,400
+Acciones. ...............................................................4.810.068,700..................... 8.963.612.279,300
+Cedears................................................................16.871.347,000...................99.919.187.332,750
+Total Renta Fija........................................... 10.563.022.020,000...................68.328.680.814,090
+Oblig. Negociables. ..............................................2.616.253,000..................... 3.262.660.601,000
+Opciones. ................................................................. 192.892,000..................... 1.177.305.111,800
+SENEBI. ...........................................................7.954.264.812,000...................24.456.157.390,250
+SENEBI Renta Fija. .........................................7.954.264.812,000...................24.456.157.390,250
+SENEBI Títulos Públicos................................7.954.224.812,000...................24.386.401.117,990
+SENEBI Títulos Públicos 24Hs......................7.954.224.812,000...................24.386.401.117,990
+SENEBI Oblig. Negociables....................................... 40.000,000.......................... 69.756.272,260
+SENEBI Oblig. Negociables 24Hs............................. 40.000,000.......................... 69.756.272,260
+Cantidad de operaciones en rueda del día de la fecha: 127.990
+(incluye 13.332 por Opciones)﻿
+
+ESPECIE
+
+VTO.
+
+MU
+AL30
+SNDK
+NVDA
+GD38
+
+24
+24
+24
+24
+24
+
+ULTIMO
+
+TOTAL OPERADO
+
+237.025,000
+84.310,000
+937,000
+9.540,000
+120.350,000
+
+30.195.084.175,000
+11.033.542.423,500
+9.973.864.366,000
+7.701.001.570,000
+2.969.134.421,500
+
+PRECIO
+
+VARIACION %
+
+PRINCIPALES ALZAS
+ESPECIE		
+ASTSC
+SHOPC
+JMIAD
+XROX
+NATU3
+
+1,745
+1,470
+5,150
+1.318,000
+1.394,000
+
+9,740
+9,290
+13,430
+11,970
+10,110
+
+PRINCIPALES BAJAS
+ESPECIE		
+SATLC
+IRENC
+KEELC
+SNDKC
+SNDK
+
+PRECIO
+
+VARIACION %
+
+2,300
+1,135
+6,850
+0,519
+930,000
+
+-19,430
+-19,210
+-16,960
+-14,210
+-12,090
+
+BANCO DE LA NACION ARGENTINA
+COTIZACIONES DE DIVISAS EN EL MERCADO LIBRE
+DE CAMBIOS AL CIERRE DE LAS OPERACIONES
+DEL DIA 04/12/2026
+
+DIFUSION DE INFORMACION Y PROSPECTOS
+Se recuerda a los emisores que el horario de recepción de los
+prospectos para su publicación en el mismo día se extiende
+hasta las 18.00 horas.
+Asimismo, la información enviada con posterioridad a las 18.00
+horas recibirá ingreso a partir del día hábil siguiente.
+
+DIVISAS
+
+TIPO
+COMPRADOR
+$
+
+TIPO
+VENDEDOR
+$
+
+Dolar U.S.A
+Libra Esterlina
+Euro
+Franco Suizos *
+YENES *
+Dolares Canadienses *
+Coronas Danesas *
+Coronas Noruegas *
+Coronas Suecas *
+Yuan *
+Dolar Australiano
+
+1.612,0000
+2.093,1820
+1.743,5392
+189.125,2348
+1.002,7266
+113.313,2810
+23.308,4295
+16.221,0369
+15.499,4207
+236.721,9071
+1.059,2452
+
+1.621,0000
+2.109,7315
+1.757,3261
+190.438,7019
+1.010,0977
+114.115,8612
+23.598,0551
+16.469,0345
+15.746,9088
+248.558,0024
+1.068,4011
+
+Dolar U.S.A.
+
+COTIZACIÓN DOLAR BILLETE
+$
+1.595,00
+
+(*) Cotización cada 100 unidades		
+
+VOLVER AL INICIO
+
+$
+1.645,00
+
+
+=== página 63 ===
+63
+
+Boletín Diario de la BCBA, lunes 7 de diciembre de 2026
+Monto nominal total: v$n. 93.051.990.000.-.
+
+Denominación
+
+Fecha de emisión: 19.11.2026.
+Intereses: Devengarán intereses a una tasa de interés variable
+resultante de sumar al margen fijo de 5.25% nominal anual el
+promedio aritmético simple de la Tasa de interés Tamar Bancos Privados publicada diariamente por el BCRA por el período
+comprendido entre los 10 días hábiles bancarios anteriores al
+inicio de cada período de interés y hasta los 10 días hábiles bancarios anteriores al vencimiento de cada servicio de interés. Los
+intereses se pagarán en forma trimestral los días 18 de febrero
+de 2027, 20 de mayo de 2027 y 26 de agosto de 2027.
+TÍTULOS PÚBLICOS – PROVINCIA DE BUENOS AIRES
+TÍTULOS DE DEUDA DE LA PROVINCIA DE BUENOS AIRES A CUPÓN
+DE INTERÉS VARIABLE CON VENCIMIENTO EL 18 DE NOVIEMBRE
+DE 2027
+Códigos de Especies:
+Pesos:
+PB2N7
+Dólar MEP:
+P2N7D
+Cable:
+P2N7C
+
+V/nomina
+l listado
+
+BONO DEL TESORO
+NACIONAL CAPITALIZABLE EN
+PESOS CON VENCIMIENTO 15
+DE ENERO DE 2027 (T15E7)
+
+$ 12.513.610.233.187.-.
+
+LETRA DEL TESORO
+NACIONAL CAPITALIZABLE EN
+PESOS CON VENCIMIENTO 26
+DE FEBRERO DE 2027 (S26F7)
+
+$ 2.113.388.204.956.-.
+
+BONO DEL TESORO
+NACIONAL CAPITALIZABLE EN
+PESOS CON VENCIMIENTO 30
+DE ABRIL DE 2027 (T30A7)
+
+$ 12.146.894.820.103.-.
+
+Buenos Aires, 7 de diciembre de 2026.
+
+PAGO DE INTERESES Y/O AMORTIZACION
+
+Monto nominal total: v$n. 68.261.159.777.-.
+
+REPÚBLICA ARGENTINA - PODER EJECUTIVO
+NACIONAL AÑO DE LA GRANDEZA ARGENTINA
+Nota
+
+Fecha de emisión: 19.11.2026.
+Intereses: Devengarán intereses a una tasa de interés variable
+resultante de sumar al margen fijo de 7.25% nominal anual el
+promedio aritmético simple de la Tasa de interés Tamar Bancos Privados publicada diariamente por el BCRA por el período
+comprendido entre los 10 días hábiles bancarios anteriores al
+inicio de cada período de interés y hasta los 10 días hábiles bancarios anteriores al vencimiento de cada servicio de interés. Los
+intereses se pagarán en forma trimestral los días 18 de febrero
+de 2027, 20 de mayo de 2027, 26 de agosto de 2027 y 18 de
+noviembre de 2027.
+CONDICIONES COMUNES
+Amortización: Íntegra al vencimiento. Buenos Aires, 7 de diciembre de 2026.
+
+Número: NO-2026-117444316-APN-DADP#MEC
+CIUDAD DE BUENOS AIRES
+Viernes 4 de Diciembre de 2026
+Referencia: BONCER $ 2026
+Con Copia A:
+De mi mayor consideración:
+Me dirijo a Uds. a fin de informar el valor del cupón de
+amortización del “Bono del Tesoro Nacional en pesos cero
+cupón con ajuste por CER vencimiento 15 de diciembre de
+2026”.
+BONCER $ 2026 – Código ISIN: AR0465304779 – Código CVSA:
+9249
+Fecha de Emisión: 15/03/2024
+
+ADECUACION DE MONTOS LISTADOS
+
+Período del servicio efectivo: 15/03/2024 – 15/12/2026
+Fecha de Vencimiento: 15/12/2026
+
+AVISO
+ADECUACIÓN DE MONTOS LISTADOS DE
+TÍTULOS PÚBLICOS
+
+Tasa de Interés: cero cupón (0)
+Mínima Denominación: VN $ 1
+CER a aplicar: 3,2404
+
+Emisor: Gobierno Nacional
+
+Cupón de Amortización c/ CER: $ 3,2404 c/ VN $ 1
+
+En virtud de lo solicitado por el Ministerio de Economía de la
+Nación, esta Bolsa de Comercio, en ejercicio de las actividades
+delegadas de conformidad al art. 32 inc. b) de la Ley 26.831, ha
+resuelto establecer los montos listados de los instrumentos que
+a continuación se detallan, quedando el valor nominal de los
+mismos según se indica:
+
+Sin otro particular saluda atte.
+Adriana Beatriz Altieri
+Directora
+Dirección de Administración de la Deuda Pública
+Ministerio de Economía
+
+VOLVER AL INICIO
+
+
+=== página 64 ===
+Boletín Diario de la BCBA, lunes 7 de diciembre de 2026
+
+64
+
+SUSCRIPCION
+
+FIDEICOMISOS FINANCIEROS
+APROBACION DE AMPLIACION DE MONTO
+
+AVISO
+INCORPORACIÓN AL PANEL ESPECIAL DE
+VALORES FIDUCIARIOS CON
+AUTORIZACIÓN AUTOMÁTICA POR SU MEDIANO
+IMPACTO AMPLIADO
+FIDEICOMISO FINANCIERO PROVINCIA LEASING VIII
+
+FIDEICOMISO FINANCIERO CONSUBOND SERIE 204
+V/N $ 22.024.216.499.OFERTA PÚBLICA DE VALORES NEGOCIABLES FIDUCIARIOS
+CON AUTORIZACIÓN AUTOMÁTICA POR SU MEDIANO
+IMPACTO AMPLIADO
+
+FIDUCIARIO: BANCO DE VALORES S.A.
+FIDUCIANTE: PROVINCIA LEASING S.A.
+Se incorporan al Panel Especial de Valores Fiduciarios con
+Autorización Automática por su Mediano Impacto Ampliado los
+siguientes valores fiduciarios:
+MONTOS Y MONEDA DE LA EMISIÓN:
+Valores de Deuda Fiduciaria Clase A por v/n $ 8.353.110.032,Valores de Deuda Fiduciaria Clase B por v/n $ 379.686.820,v/n $ 8.732.796.852,DENOMINACIÓN MÍNIMA DE NEGOCIACIÓN:
+$ 1,CÓDIGOS DE ESPECIE:
+Valores de Deuda Fiduciaria Clase A RV08R
+Valores de Deuda Fiduciaria Clase B RV08T
+BIENES FIDEICOMITIDOS:
+Créditos otorgados por el Fiduciante derivados de operaciones
+de financiación sobre bienes muebles.
+La totalidad de las condiciones generales de la presente
+emisión consta en el Suplemento de Prospecto enviado por
+la Emisora y difundido el 2.12.2026 en los medios informativos de este Mercado, de acuerdo con la delegación de actividades del artículo 32, inciso g) de la Ley N° 26.831.
+La emisión cuenta con Autorización Automática de Oferta
+Pública por su Mediano Impacto Ampliado.
+Se deja expresamente aclarado que Bolsas y Mercados Argentinos S.A. no ha verificado ni emitido juicio sobre la emisión, ni respecto de los datos contenidos en los documentos
+difundidos, ni sobre la veracidad de la información contable, financiera, económica o de cualquier otra naturaleza
+suministrada en los mismos.
+Buenos Aires, 7 de diciembre de 2026.
+
+AVISO DE SUSCRIPCION
+PROGRAMA GLOBAL DE VALORES FIDUCIARIOS
+CONSUBOND II
+Hasta U$S 100.000.000 (o su equivalente en otras monedas)
+
+(cuarta emisión bajo el Régimen de Oferta Pública de Valores Negociables Fiduciarios con Autorización Automática
+por su Mediano Impacto Ampliado realizada en el marco
+del Programa y quinta emisión de los Fideicomisos Financieros
+“Consubond” con la participación de Electrofueguina S.A.
+como Fiduciante y Agente de Cobro)
+VALORES DE DEUDA FIDUCIARIA CLASE A V/N $
+20.911.882.332.VALORES DE DEUDA FIDUCIARIA CLASE B V/N $
+1.112.334.167.Se comunica a los inversores calificados (conforme dicho término se define en el art. 2 de la Sección II, del Capítulo II del Título
+I de las Normas de la CNV) que Banco de Valores S.A. (“VALO”)
+como Fiduciario, Organizador y Agente Colocador Principal, StoneX Securities S.A. (“StoneX”) como Agente Colocador, Macro
+Securities S.A.U. (“Macro”) como Agente Colocador y Banco Ciudad de Buenos Aires (“Banco Ciudad”) como Agente Colocador
+(y éste último conjuntamente con Banco de Valores S.A., Macro, y StoneX, los “Agentes Colocadores”) junto con los agentes
+miembros de Bolsas y Mercados Argentinos S.A. (“BYMA”) y demás agentes habilitados (los “Agentes Intervinientes”), ofrecen
+en suscripción los valores de deuda fiduciaria descriptos en
+el presente (los “Valores de Deuda Fiduciaria”), los que serán
+emitidos por Banco de Valores S.A., actuando exclusivamente
+como fiduciario financiero del Fideicomiso Financiero CONSUBOND 204 y no a título personal, constituido conforme a la Ley
+24.441, su reglamentación y demás leyes y reglamentaciones
+aplicables en la República Argentina, y que cuenta con oferta
+pública automática bajo el Régimen de Oferta Pública de Valores Negociables Fiduciarios con Autorización Automática por
+su Mediano Impacto Ampliado efectuada en los términos de la
+Ley Nº 26.831 y la Sección XXI del Capítulo IV del Título V de las
+Normas (N.T. 2013 y mod.) de la Comisión Nacional de Valores
+(la “CNV” y las “Normas de la CNV”, respectivamente). La oferta pública del Programa ha sido autorizada por Resoluciones
+N° 16.449 del 10-11-10, N° 16.783 del 12-04-12, N° 17.367 del
+03-06-14, N°17.993 del 10-03-16, N° RESFC-2017-18945-APNDIR#CNV del 20-09-2017, N° RESFC-2019-20261-APN-DIR#CNV
+del 30-05-2019, Nº RESFC-2024-22712-APN-DIR#CNV de fecha
+22-05-2024 y actualización del Programa por incorporación de
+un nuevo fiduciante por Resolución N° RESFC-2026-23421-APNDIR#CNV de fecha 21-01-2026.
+
+VOLVER AL INICIO
+

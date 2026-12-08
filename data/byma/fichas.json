@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-05T00:51:57-03:00",
+ "corrida": "2026-12-07T20:59:45-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -1680,8 +1680,8 @@
   "S26F7": {
    "estado": "OK",
    "http": 200,
-   "montoNominal": 2078223635336,
-   "montoResidual": 2078223635336
+   "montoNominal": 2101431165392,
+   "montoResidual": 2101431165392
   },
   "S29E7": {
    "estado": "OK",
@@ -1701,7 +1701,7 @@
    "estado": "OK",
    "http": 200,
    "montoNominal": 40000000,
-   "montoResidual": 23200000
+   "montoResidual": 17600000
   },
   "SBC2O": {
    "estado": "OK",
@@ -1812,8 +1812,8 @@
   "T15E7": {
    "estado": "OK",
    "http": 200,
-   "montoNominal": 12490635193074,
-   "montoResidual": 12490635193074
+   "montoNominal": 12505797851683,
+   "montoResidual": 12505797851683
   },
   "T30A7": {
    "estado": "Montos no informados",
