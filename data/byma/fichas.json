@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-08T01:17:26-03:00",
+ "corrida": "2026-12-08T04:53:10-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -186,10 +186,8 @@
    "http": 200
   },
   "BF39O": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 50000000,
-   "montoResidual": 50000000
+   "estado": "Sin datos",
+   "http": 200
   },
   "BF40O": {
    "estado": "OK",
@@ -1494,10 +1492,8 @@
    "montoResidual": 75000000
   },
   "PQCKO": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 78000000,
-   "montoResidual": 52002600
+   "estado": "Sin datos",
+   "http": 200
   },
   "PQCOO": {
    "estado": "OK",
@@ -2232,10 +2228,8 @@
    "montoResidual": 75577297.5
   },
   "VSCIO": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 39118007,
-   "montoResidual": 39118007
+   "estado": "Sin datos",
+   "http": 200
   },
   "VSCJO": {
    "estado": "OK",
