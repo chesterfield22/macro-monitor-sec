@@ -211,5 +211,10 @@
   "id": 505889,
   "modo": "raw",
   "paginas": 4
+ },
+ "2026-12-08": {
+  "actualizado": "2026-12-08T01:17:26-03:00",
+  "error": "índice vacío (HTTP 200)",
+  "estado": "PENDIENTE"
  }
 }
