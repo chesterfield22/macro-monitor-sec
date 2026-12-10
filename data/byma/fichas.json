@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-09T04:11:14-03:00",
+ "corrida": "2026-12-09T22:05:04-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -477,7 +477,7 @@
    "estado": "OK",
    "http": 200,
    "montoNominal": 76863734,
-   "montoResidual": 51498701.78
+   "montoResidual": 43043691.04
   },
   "CP36O": {
    "estado": "OK",
@@ -1718,10 +1718,8 @@
    "montoResidual": 40894186
   },
   "SIC1O": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 16935949,
-   "montoResidual": 16935949
+   "estado": "Sin datos",
+   "http": 200
   },
   "SIC2O": {
    "estado": "OK",

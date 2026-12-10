@@ -4,12 +4,14 @@
   "2026-10-27",
   "2026-10-28"
  ],
- "boletines_leidos": [],
+ "boletines_leidos": [
+  "2026-12-09"
+ ],
  "byma_ok": true,
- "corrida": "2026-12-09T04:11:14-03:00",
- "fichas_ok": 397,
+ "corrida": "2026-12-09T22:05:04-03:00",
+ "fichas_ok": 396,
  "fichas_pedidas": 438,
  "inicio_http": 200,
  "tickers_nuevos": [],
- "ultima_ok": "2026-12-09T04:11:14-03:00"
+ "ultima_ok": "2026-12-09T22:05:04-03:00"
 }
