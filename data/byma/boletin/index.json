@@ -213,7 +213,7 @@
   "paginas": 4
  },
  "2026-12-08": {
-  "actualizado": "2026-12-09T22:05:04-03:00",
+  "actualizado": "2026-12-10T02:41:05-03:00",
   "error": "índice vacío (HTTP 200)",
   "estado": "PENDIENTE"
  },
@@ -225,5 +225,10 @@
   "id": 505969,
   "modo": "raw",
   "paginas": 0
+ },
+ "2026-12-10": {
+  "actualizado": "2026-12-10T02:41:05-03:00",
+  "error": "índice vacío (HTTP 200)",
+  "estado": "PENDIENTE"
  }
 }
