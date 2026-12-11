@@ -375,6 +375,19 @@ def subsoberanos(s, ahora):
     pedir = sorted(x for x in simbolos if x not in nacionales)
     with ThreadPoolExecutor(HILOS) as ex:
         res = dict(zip(pedir, ex.map(lambda t: ficha_completa(s, t), pedir)))
+    # reintentos de las fallas (la primera corrida tuvo 132 errores con 8 hilos): más lento, hasta 2 pasadas
+    for hilos in (2, 1):
+        otra = [x for x in pedir if res[x][0] not in ('OK', 'Sin datos')]
+        if not otra:
+            break
+        time.sleep(10)
+        log('subsoberanos: reintento de %d fichas con %d hilo(s)' % (len(otra), hilos))
+        with ThreadPoolExecutor(hilos) as ex:
+            res.update(dict(zip(otra, ex.map(lambda t: (time.sleep(0.3), ficha_completa(s, t))[1], otra))))
+    motivos = {}
+    for x in pedir:
+        if res[x][0] not in ('OK', 'Sin datos'):
+            motivos[res[x][0]] = motivos.get(res[x][0], 0) + 1
     fichas, nuevas, fallas = {}, 0, []
     ant = previo.get('fichas') or {}
     momento = ahora.isoformat(timespec='seconds')
@@ -394,7 +407,7 @@ def subsoberanos(s, ahora):
     guardar_json(ruta, {'corrida': momento, 'fuente': URL_FICHA, 'listados': cuentas, 'fichas': fichas,
                         'nacionales': sorted(nacionales)})
     return {'estado': 'OK', 'listados': cuentas, 'subsoberanas': len(fichas), 'consultadas_hoy': nuevas,
-            'fallas': len(fallas)}, fichas
+            'fallas': len(fallas), 'motivos_falla': motivos, 'sin_ficha': sorted(fallas)[:60]}, fichas
 
 
 def main():
