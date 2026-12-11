@@ -37,7 +37,14 @@ ok('A3 con formato inesperado', bajar.tickers_tesoro_mae('no es json'), set())
 ok('tickers del aviso', bajar.tickers_de_texto(AVISO), {'S30N6'})
 ok('sin siglas ni CEDEARs', bajar.tickers_de_texto('ROKU INC. (ROKU) ... (BCRA) ... (TZX28)'), {'TZX28'})
 
+ok('emisor nacional', bajar.es_nacional('Gobierno Nacional'), True)
+ok('BCRA con tilde', bajar.es_nacional('Banco Central de la República Argentina'), True)
+ok('provincia no es nacional', bajar.es_nacional('Provincia de Buenos Aires'), False)
+ok('CABA no es nacional', bajar.es_nacional('Ciudad Autónoma de Buenos Aires'), False)
+ok('montos de ficha completa', bajar.montos_ficha({'montoNominal': 600000000, 'montoResidual': 600000000})['estado'], 'OK')
+ok('ficha sin montos', bajar.montos_ficha({'montoNominal': '', 'montoResidual': ''})['estado'], 'Montos no informados')
+
 if FALLAS:
     print('FALLAN %d:\n%s' % (len(FALLAS), '\n'.join(FALLAS)))
     sys.exit(1)
-print('OK (12 casos)')
+print('OK (18 casos)')

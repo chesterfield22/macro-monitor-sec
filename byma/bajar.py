@@ -21,6 +21,12 @@ Salida (data/byma/):
                           | NO DISPONIBLE (BYMA rechazó el índice en INTENTOS_NO_DISP corridas y la fecha tiene más de
                             DIAS_NO_DISP días: ya no se reintenta; Montos lo informa como boletín no leído)
   fichas.json             {corrida, fichas: {TICKER: {estado, montoNominal, montoResidual, http}}}
+                          (incluye también todas las especies subsoberanas de subsoberanos.json, para el control diario)
+  subsoberanos.json       (11/12/2026) fichas técnicas COMPLETAS de las especies de provincias, CABA y municipios listadas en
+                          BYMA: {corrida, fuente, listados: {ruta: cantidad}, fichas: {SIMBOLO: {listado, consultado, data}},
+                          nacionales: [símbolos del Tesoro y del BCRA, que no se vuelven a pedir]}. Universo: listados
+                          "public-bonds" y "lebacs" de BYMA Open Data (los mismos que lee Montos). Si un listado falla se
+                          conserva la copia anterior; si falla la ficha de un símbolo se conserva su ficha anterior.
   estado.json             {corrida, byma_ok, detalle, boletines_leidos, fichas_ok, fichas_pedidas, tickers_nuevos}
 Si BYMA no responde, se conserva lo anterior y estado.json lo dice (Montos avisa por mail).
 """
@@ -56,6 +62,9 @@ PAUSA = 1.5                # segundos entre pedidos de índice (BYMA devolvió H
 INTENTOS_NO_DISP = 6       # índice rechazado (HTTP 4xx) en N corridas y con más de DIAS_NO_DISP días → NO DISPONIBLE
 DIAS_NO_DISP = 7           # (el 28/11/2026 BYMA respondió 400 para todas las fechas anteriores al 23/11)
 HILOS = 8
+LISTADOS_SUB = ['public-bonds', 'lebacs']     # listados de BYMA con títulos públicos y letras (nacionales y subsoberanos)
+PAGINA = 50
+EMISORES_NACIONALES = ('GOBIERNO NACIONAL', 'BANCO CENTRAL DE LA REPUBLICA ARGENTINA')
 UA = 'Mozilla/5.0 (MacroMonitor-Montos; copia de datos publicos de BYMA)'
 
 
@@ -115,6 +124,18 @@ def tickers_de_texto(texto):
     """Tickers entre paréntesis de los avisos de adecuación (para sumar a la lista de fichas). Solo códigos con al menos
     un dígito (los títulos públicos y las ONs los tienen; así no entran siglas ni CEDEARs como ROKU)."""
     return set(t for t in re.findall(r'\(([A-Z0-9]{4,6})\)', normalizar(texto)) if re.search(r'\d', t) and t not in NO_TICKERS)
+
+
+def es_nacional(emisor):
+    """Emisor de la ficha BYMA → True si es el Tesoro Nacional o el BCRA (no son subsoberanos)."""
+    return normalizar(str(emisor or '')).strip() in EMISORES_NACIONALES
+
+
+def montos_ficha(data):
+    """Ficha completa (data[0] de BYMA) → entrada de fichas.json (mismo formato que ficha())."""
+    nom, res = data.get('montoNominal'), data.get('montoResidual')
+    ok = isinstance(nom, (int, float)) and isinstance(res, (int, float))
+    return {'estado': 'OK' if ok else 'Montos no informados', 'http': 200, 'montoNominal': nom, 'montoResidual': res}
 
 
 # ----------------------------------------------------------------------------- red
@@ -302,6 +323,80 @@ def ficha(s, tk):
         return {'estado': 'Falla de conexión', 'error': str(e)[:200]}
 
 
+def ficha_completa(s, tk):
+    """(estado, data) con la ficha técnica completa de BYMA."""
+    try:
+        cod, txt = s.pedir(URL_FICHA, {'symbol': tk, 'Content-Type': 'application/json'}, timeout=20, intentos=2)
+        if cod != 200:
+            return 'Error HTTP %s' % cod, None
+        d = json.loads(txt).get('data') or []
+        return ('OK', d[0]) if d else ('Sin datos', None)
+    except Exception as e:   # noqa: BLE001
+        return 'Falla de conexión: %s' % str(e)[:100], None
+
+
+def listado(s, ruta):
+    """Todas las filas de un listado de BYMA Open Data (paginado). None si falla alguna página."""
+    filas, n, paginas = [], 1, 1
+    while n <= paginas:
+        cod, txt = s.pedir(API + ruta, {'excludeZeroPxAndQty': False, 'T2': False, 'T1': True, 'T0': False,
+                                        'page_number': n, 'page_size': PAGINA, 'Content-Type': 'application/json'}, timeout=60)
+        if cod != 200:
+            return None
+        j = json.loads(txt)
+        datos = j if isinstance(j, list) else (j.get('data') or [])
+        filas.extend(datos)
+        if n == 1 and isinstance(j, dict):
+            paginas = int((j.get('content') or {}).get('page_count') or 1)
+        n += 1
+    return filas
+
+
+def subsoberanos(s, ahora):
+    """Fichas completas de las especies subsoberanas listadas (provincias, CABA, municipios). Devuelve (resumen, fichas)."""
+    ruta = os.path.join(SALIDA, 'subsoberanos.json')
+    previo = leer_json(ruta, {})
+    nacionales = set(previo.get('nacionales') or [])
+    simbolos, cuentas = {}, {}
+    for r in LISTADOS_SUB:
+        try:
+            filas = listado(s, r)
+        except Exception as e:   # noqa: BLE001
+            filas = None
+            log('listado %s: %s' % (r, str(e)[:200]))
+        if filas is None:
+            log('listado %s: falló; se conserva la copia anterior' % r)
+            return {'estado': 'FALLA', 'detalle': 'listado ' + r}, previo.get('fichas') or {}
+        cuentas[r] = len(filas)
+        for it in filas:
+            sim = str(it.get('symbol') or '').strip().upper()
+            if sim:
+                simbolos.setdefault(sim, r)
+    pedir = sorted(x for x in simbolos if x not in nacionales)
+    with ThreadPoolExecutor(HILOS) as ex:
+        res = dict(zip(pedir, ex.map(lambda t: ficha_completa(s, t), pedir)))
+    fichas, nuevas, fallas = {}, 0, []
+    ant = previo.get('fichas') or {}
+    momento = ahora.isoformat(timespec='seconds')
+    for sim in pedir:
+        est, data = res[sim]
+        if est == 'OK' and data is not None:
+            if es_nacional(data.get('emisor')):
+                nacionales.add(sim)
+                continue
+            fichas[sim] = {'listado': simbolos[sim], 'consultado': momento, 'data': data}
+            nuevas += 1
+        elif sim in ant:
+            fichas[sim] = ant[sim]          # se conserva la ficha anterior (con su fecha de consulta)
+            fallas.append(sim)
+        elif est != 'Sin datos':
+            fallas.append(sim)
+    guardar_json(ruta, {'corrida': momento, 'fuente': URL_FICHA, 'listados': cuentas, 'fichas': fichas,
+                        'nacionales': sorted(nacionales)})
+    return {'estado': 'OK', 'listados': cuentas, 'subsoberanas': len(fichas), 'consultadas_hoy': nuevas,
+            'fallas': len(fallas)}, fichas
+
+
 def main():
     ahora = datetime.now(ART)
     os.makedirs(SALIDA, exist_ok=True)
@@ -324,6 +419,14 @@ def main():
     with ThreadPoolExecutor(HILOS) as ex:
         res = dict(zip(tickers, ex.map(lambda t: ficha(s, t), tickers)))
     log('fichas: %d pedidas' % len(tickers))
+    try:
+        estado['subsoberanos'], sub = subsoberanos(s, ahora)
+    except Exception as e:   # noqa: BLE001 — complementario: no frena la copia principal
+        estado['subsoberanos'], sub = {'estado': 'FALLA', 'detalle': str(e)[:300]}, {}
+    log('subsoberanos: %s' % json.dumps(estado['subsoberanos'], ensure_ascii=False))
+    for sim, v in sub.items():           # el control diario de Montos lee fichas.json
+        if sim not in res or res[sim].get('estado') != 'OK':
+            res[sim] = montos_ficha(v.get('data') or {})
     ok = sum(1 for v in res.values() if v['estado'] == 'OK')
     if ok:          # si todas fallaron, se conserva la copia anterior
         guardar_json(os.path.join(SALIDA, 'fichas.json'), {'corrida': estado['corrida'], 'fuente': URL_FICHA, 'fichas': res})
