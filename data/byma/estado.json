@@ -6,20 +6,22 @@
  ],
  "boletines_leidos": [],
  "byma_ok": true,
- "corrida": "2026-12-11T17:00:11-03:00",
- "fichas_ok": 556,
+ "corrida": "2026-12-11T17:05:44-03:00",
+ "fichas_ok": 631,
  "fichas_pedidas": 438,
  "inicio_http": 200,
  "subsoberanos": {
-  "consultadas_hoy": 186,
+  "consultadas_hoy": 248,
   "estado": "OK",
-  "fallas": 132,
+  "fallas": 0,
   "listados": {
    "lebacs": 167,
-   "public-bonds": 608
+   "public-bonds": 607
   },
-  "subsoberanas": 186
+  "motivos_falla": {},
+  "sin_ficha": [],
+  "subsoberanas": 248
  },
  "tickers_nuevos": [],
- "ultima_ok": "2026-12-11T17:00:11-03:00"
+ "ultima_ok": "2026-12-11T17:05:44-03:00"
 }

@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-11T17:00:11-03:00",
+ "corrida": "2026-12-11T17:05:44-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -20,12 +20,12 @@
    "montoResidual": 50000000
   },
   "AER1O": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "AER4O": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "AER5O": {
    "estado": "OK",
@@ -80,8 +80,10 @@
    "montoResidual": 58439748065
   },
   "AFCOO": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 13016076,
+   "montoResidual": 13016076
   },
   "AFCPO": {
    "estado": "OK",
@@ -161,6 +163,12 @@
    "montoNominal": 25603343708,
    "montoResidual": 25603343708
   },
+  "B2D6D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 25603343708,
+   "montoResidual": 25603343708
+  },
   "B2D6X": {
    "estado": "OK",
    "http": 200,
@@ -185,6 +193,12 @@
    "montoNominal": 16380036469,
    "montoResidual": 16380036469
   },
+  "B2M7D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 16380036469,
+   "montoResidual": 16380036469
+  },
   "BA37D": {
    "estado": "OK",
    "http": 200,
@@ -198,6 +212,18 @@
    "montoResidual": 5437570247.38
   },
   "BA7DD": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 6319816652,
+   "montoResidual": 5437570247.38
+  },
+  "BA7DX": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 6319816652,
+   "montoResidual": 5437570247.38
+  },
+  "BA7DY": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 6319816652,
@@ -231,6 +257,12 @@
    "montoNominal": 70000000000,
    "montoResidual": 70000000000
   },
+  "BAF7X": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 70000000000,
+   "montoResidual": 70000000000
+  },
   "BAM27": {
    "estado": "OK",
    "http": 200,
@@ -243,13 +275,31 @@
    "montoNominal": 80000000000,
    "montoResidual": 80000000000
   },
+  "BAM7X": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50551640000,
+   "montoResidual": 25275820000
+  },
   "BAO27": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 50000000000,
    "montoResidual": 50000000000
   },
+  "BAO7X": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50000000000,
+   "montoResidual": 50000000000
+  },
   "BAS27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50000000000,
+   "montoResidual": 50000000000
+  },
+  "BAS7C": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 50000000000,
@@ -267,11 +317,23 @@
    "montoNominal": 50000000000,
    "montoResidual": 50000000000
   },
+  "BB2D6": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 25603343708,
+   "montoResidual": 25603343708
+  },
   "BB37D": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 777634375,
    "montoResidual": 777634375
+  },
+  "BB37E": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 116325737,
+   "montoResidual": 116325737
   },
   "BB7DC": {
    "estado": "OK",
@@ -285,13 +347,37 @@
    "montoNominal": 777634375,
    "montoResidual": 777634375
   },
+  "BB7DX": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 777634375,
+   "montoResidual": 777634375
+  },
+  "BB7DY": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 777634375,
+   "montoResidual": 777634375
+  },
   "BB7DZ": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 777634375,
    "montoResidual": 777634375
   },
+  "BB7ED": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 116325737,
+   "montoResidual": 116325737
+  },
   "BBA27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 56127062063,
+   "montoResidual": 56127062063
+  },
+  "BBA7C": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 56127062063,
@@ -321,7 +407,55 @@
    "montoNominal": 56127062063,
    "montoResidual": 56127062063
   },
+  "BBD26": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 30652443872,
+   "montoResidual": 30652443872
+  },
+  "BBD6C": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 30652443872,
+   "montoResidual": 30652443872
+  },
+  "BBD6D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 30652443872,
+   "montoResidual": 30652443872
+  },
   "BBE27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1778858000,
+   "montoResidual": 1778858000
+  },
+  "BBE7C": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1778858000,
+   "montoResidual": 1778858000
+  },
+  "BBE7D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1778858000,
+   "montoResidual": 1778858000
+  },
+  "BBE7X": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1778858000,
+   "montoResidual": 1778858000
+  },
+  "BBE7Y": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1778858000,
+   "montoResidual": 1778858000
+  },
+  "BBE7Z": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 1778858000,
@@ -339,7 +473,37 @@
    "montoNominal": 13382566700,
    "montoResidual": 13382566700
   },
+  "BBY7D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 13382566700,
+   "montoResidual": 13382566700
+  },
+  "BC28C": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 30809943709,
+   "montoResidual": 30809943709
+  },
+  "BC28D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 30809943709,
+   "montoResidual": 30809943709
+  },
+  "BC28X": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 30809943709,
+   "montoResidual": 30809943709
+  },
   "BC28Y": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 30809943709,
+   "montoResidual": 30809943709
+  },
+  "BC28Z": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 30809943709,
@@ -357,7 +521,19 @@
    "montoNominal": 600000000,
    "montoResidual": 600000000
   },
+  "BC33X": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 600000000,
+   "montoResidual": 600000000
+  },
   "BC36C": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 500000000,
+   "montoResidual": 500000000
+  },
+  "BC36D": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 500000000,
@@ -382,6 +558,12 @@
    "montoResidual": 138837134
   },
   "BC7DC": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 153166165,
+   "montoResidual": 153166165
+  },
+  "BC7DD": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 153166165,
@@ -414,8 +596,8 @@
    "http": 200
   },
   "BF39O": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "BF40O": {
    "estado": "OK",
@@ -448,8 +630,10 @@
    "montoResidual": 83914298305
   },
   "BF47O": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 161298353596,
+   "montoResidual": 161298353596
   },
   "BF48O": {
    "estado": "OK",
@@ -491,6 +675,12 @@
    "montoNominal": 50104000000,
    "montoResidual": 50104000000
   },
+  "BGD7C": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50104000000,
+   "montoResidual": 50104000000
+  },
   "BGD7D": {
    "estado": "OK",
    "http": 200,
@@ -498,6 +688,18 @@
    "montoResidual": 50104000000
   },
   "BGD7X": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50104000000,
+   "montoResidual": 50104000000
+  },
+  "BGD7Y": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 50104000000,
+   "montoResidual": 50104000000
+  },
+  "BGD7Z": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 50104000000,
@@ -533,6 +735,12 @@
    "montoNominal": "",
    "montoResidual": ""
   },
+  "BL2F7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1077387786,
+   "montoResidual": 1077387786
+  },
   "BL3E7": {
    "estado": "OK",
    "http": 200,
@@ -551,11 +759,23 @@
    "montoNominal": 65050000000,
    "montoResidual": 65050000000
   },
+  "BLG27": {
+   "estado": "Montos no informados",
+   "http": 200,
+   "montoNominal": "",
+   "montoResidual": ""
+  },
   "BLL27": {
    "estado": "Montos no informados",
    "http": 200,
    "montoNominal": "",
    "montoResidual": ""
+  },
+  "BLM27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 257644579,
+   "montoResidual": 257644579
   },
   "BLY27": {
    "estado": "OK",
@@ -586,8 +806,10 @@
    "montoResidual": 32499122
   },
   "BPCXD": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 46625144,
+   "montoResidual": 46625144
   },
   "BPOA7": {
    "estado": "OK",
@@ -625,6 +847,12 @@
    "montoNominal": 1494011529,
    "montoResidual": 1494011529
   },
+  "BRA27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 6500000000,
+   "montoResidual": 6500000000
+  },
   "BRA7C": {
    "estado": "OK",
    "http": 200,
@@ -642,6 +870,12 @@
    "http": 200,
    "montoNominal": 16380036469,
    "montoResidual": 16380036469
+  },
+  "BUA27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 26772623969,
+   "montoResidual": 26772623969
   },
   "BUA7C": {
    "estado": "OK",
@@ -668,6 +902,12 @@
    "montoResidual": 40530000000
   },
   "BUE7D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 40530000000,
+   "montoResidual": 40530000000
+  },
+  "BUE7X": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 40530000000,
@@ -734,8 +974,10 @@
    "montoResidual": 10891553
   },
   "BVCTO": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 10239990000,
+   "montoResidual": 10239990000
   },
   "BVCUD": {
    "estado": "OK",
@@ -744,12 +986,16 @@
    "montoResidual": 8204906
   },
   "BVCWX": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 5316998,
+   "montoResidual": 5316998
   },
   "BVCXD": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 9064596,
+   "montoResidual": 9064596
   },
   "BY34O": {
    "estado": "OK",
@@ -803,6 +1049,12 @@
    "montoNominal": 66446676,
    "montoResidual": 66446676
   },
+  "C24DC": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 262682262,
+   "montoResidual": 116735997.23
+  },
   "C24DD": {
    "estado": "OK",
    "http": 200,
@@ -821,6 +1073,12 @@
    "montoNominal": 456226250,
    "montoResidual": 456226250
   },
+  "C27DX": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 456226250,
+   "montoResidual": 456226250
+  },
   "C27DY": {
    "estado": "OK",
    "http": 200,
@@ -832,6 +1090,12 @@
    "http": 200,
    "montoNominal": 456226250,
    "montoResidual": 456226250
+  },
+  "C2D7X": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 74873578027,
+   "montoResidual": 74873578027
   },
   "C3D7X": {
    "estado": "OK",
@@ -875,9 +1139,15 @@
    "montoNominal": 70905879,
    "montoResidual": 70905879
   },
+  "CH24D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 262682262,
+   "montoResidual": 116735997.23
+  },
   "CIC7O": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "CIC8O": {
    "estado": "OK",
@@ -937,6 +1207,12 @@
    "montoNominal": 725000000,
    "montoResidual": 725000000
   },
+  "CO32C": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 725000000,
+   "montoResidual": 725000000
+  },
   "CO32D": {
    "estado": "OK",
    "http": 200,
@@ -973,6 +1249,12 @@
    "montoNominal": 800000000,
    "montoResidual": 800000000
   },
+  "CO35Y": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 800000000,
+   "montoResidual": 800000000
+  },
   "CO35Z": {
    "estado": "OK",
    "http": 200,
@@ -985,6 +1267,12 @@
    "montoNominal": 110439761325,
    "montoResidual": 110439761325
   },
+  "COD7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 120000000000,
+   "montoResidual": 120000000000
+  },
   "COD7X": {
    "estado": "OK",
    "http": 200,
@@ -996,6 +1284,12 @@
    "http": 200,
    "montoNominal": 120000000000,
    "montoResidual": 120000000000
+  },
+  "COY27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 120000000000,
+   "montoResidual": 90000000000
   },
   "CP27O": {
    "estado": "OK",
@@ -1105,6 +1399,12 @@
    "montoNominal": 8264901,
    "montoResidual": 8264901
   },
+  "CY27X": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 120000000000,
+   "montoResidual": 90000000000
+  },
   "D10Y7": {
    "estado": "OK",
    "http": 200,
@@ -1130,8 +1430,8 @@
    "montoResidual": 4875117882
   },
   "D30N6": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "D30O6": {
    "estado": "Sin datos",
@@ -1142,6 +1442,12 @@
    "http": 200,
    "montoNominal": 941441992,
    "montoResidual": 941441992
+  },
+  "DCO24": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 111056713,
+   "montoResidual": 27764178.25
   },
   "DEC2O": {
    "estado": "OK",
@@ -1174,8 +1480,8 @@
    "montoResidual": 94132884.75
   },
   "DNC3O": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "DNC5O": {
    "estado": "OK",
@@ -1334,12 +1640,16 @@
    "montoResidual": 1902043785.14
   },
   "GE29": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 90389736,
+   "montoResidual": 54233841.6
   },
   "GE38": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 809336805,
+   "montoResidual": 809336805
   },
   "GE41": {
    "estado": "OK",
@@ -1429,6 +1739,12 @@
    "montoNominal": 15000000,
    "montoResidual": 15000000
   },
+  "GYD26": {
+   "estado": "Montos no informados",
+   "http": 200,
+   "montoNominal": "",
+   "montoResidual": ""
+  },
   "GYD6C": {
    "estado": "Montos no informados",
    "http": 200,
@@ -1442,12 +1758,12 @@
    "montoResidual": ""
   },
   "HBCBO": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "HBCDO": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "HBCEO": {
    "estado": "OK",
@@ -1593,6 +1909,18 @@
    "montoNominal": 213602236,
    "montoResidual": 23752568.64
   },
+  "JUS2D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 213602236,
+   "montoResidual": 23752568.64
+  },
+  "LBD26": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 729492582651,
+   "montoResidual": 729492582651
+  },
   "LBD6C": {
    "estado": "OK",
    "http": 200,
@@ -1617,6 +1945,12 @@
    "montoNominal": 729492582651,
    "montoResidual": 729492582651
   },
+  "LBD6Z": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 729492582651,
+   "montoResidual": 729492582651
+  },
   "LBE27": {
    "estado": "Montos no informados",
    "http": 200,
@@ -1635,7 +1969,19 @@
    "montoNominal": "",
    "montoResidual": ""
   },
+  "LBE7X": {
+   "estado": "Montos no informados",
+   "http": 200,
+   "montoNominal": "",
+   "montoResidual": ""
+  },
   "LBE7Y": {
+   "estado": "Montos no informados",
+   "http": 200,
+   "montoNominal": "",
+   "montoResidual": ""
+  },
+  "LBE7Z": {
    "estado": "Montos no informados",
    "http": 200,
    "montoNominal": "",
@@ -1806,8 +2152,10 @@
    "montoResidual": 138387000
   },
   "MGCVD": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 220215000,
+   "montoResidual": 220215000
   },
   "MIC3O": {
    "estado": "Sin datos",
@@ -1871,11 +2219,29 @@
    "montoNominal": 500000000,
    "montoResidual": 500000000
   },
+  "NDG4X": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 500000000,
+   "montoResidual": 500000000
+  },
   "NDG4Z": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 500000000,
    "montoResidual": 500000000
+  },
+  "NDT11": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 348692000,
+   "montoResidual": 136494367.59
+  },
+  "NDT1C": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 348692000,
+   "montoResidual": 136494367.59
   },
   "NDT1D": {
    "estado": "OK",
@@ -1890,6 +2256,18 @@
    "montoResidual": 203088726.23
   },
   "NDT5C": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 377164454,
+   "montoResidual": 203088726.23
+  },
+  "NDT5D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 377164454,
+   "montoResidual": 203088726.23
+  },
+  "NDT5X": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 377164454,
@@ -2057,7 +2435,19 @@
    "montoNominal": 291452393321,
    "montoResidual": 291452393321
   },
-  "PBA7D": {
+  "PBA7X": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 274689290151,
+   "montoResidual": 274689290151
+  },
+  "PBA7Y": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 274689290151,
+   "montoResidual": 274689290151
+  },
+  "PBA7Z": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 274689290151,
@@ -2328,8 +2718,8 @@
    "montoResidual": 75000000
   },
   "PQCKO": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "PQCOO": {
    "estado": "OK",
@@ -2524,8 +2914,8 @@
    "montoResidual": 1624637
   },
   "RZAAO": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "RZABO": {
    "estado": "OK",
@@ -2598,8 +2988,8 @@
    "montoResidual": 7008587599955
   },
   "S30N6": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "S30O6": {
    "estado": "Sin datos",
@@ -2772,8 +3162,10 @@
    "montoResidual": 11783694
   },
   "STCGO": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 9408800000,
+   "montoResidual": 9408800000
   },
   "STCHO": {
    "estado": "OK",
@@ -2788,8 +3180,8 @@
    "montoResidual": 61241075513
   },
   "SXC5O": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "SXC6O": {
    "estado": "OK",
@@ -2798,8 +3190,10 @@
    "montoResidual": 44634850000
   },
   "SXC8O": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 53790935000,
+   "montoResidual": 53790935000
   },
   "T15E7": {
    "estado": "OK",
@@ -2832,12 +3226,14 @@
    "montoResidual": 32684639
   },
   "T661O": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "T671O": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 157273293571,
+   "montoResidual": 157273293571
   },
   "T672O": {
    "estado": "OK",
@@ -2858,8 +3254,10 @@
    "montoResidual": 68760964
   },
   "TB27": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 195723651395,
+   "montoResidual": 48930912848.75
   },
   "TFU27": {
    "estado": "OK",
@@ -3034,8 +3432,8 @@
    "montoResidual": 67620000
   },
   "TX26": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "TX28": {
    "estado": "OK",
@@ -3092,8 +3490,10 @@
    "montoResidual": 1691807339451
   },
   "TY34O": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 14000000000,
+   "montoResidual": 4667600000
   },
   "TY36O": {
    "estado": "OK",
@@ -3102,8 +3502,10 @@
    "montoResidual": 907673.38
   },
   "TY38O": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 6105128204,
+   "montoResidual": 6105128204
   },
   "TY39O": {
    "estado": "OK",
@@ -3224,20 +3626,24 @@
    "montoResidual": 30000000
   },
   "VBC4O": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 20000000,
+   "montoResidual": 20000000
   },
   "VS1XO": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "VSCDO": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 100769730,
+   "montoResidual": 75577297.5
   },
   "VSCIO": {
-   "estado": "Error HTTP",
-   "http": 400
+   "estado": "Sin datos",
+   "http": 200
   },
   "VSCJO": {
    "estado": "OK",
