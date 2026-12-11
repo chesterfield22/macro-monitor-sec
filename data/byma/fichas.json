@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-11T00:47:57-03:00",
+ "corrida": "2026-12-11T04:35:39-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -104,10 +104,8 @@
    "montoResidual": 11216164
   },
   "AL29": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 1394901484,
-   "montoResidual": 836940890.4
+   "error": "The read operation timed out",
+   "estado": "Falla de conexión"
   },
   "AL30": {
    "estado": "OK",
