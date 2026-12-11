@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-10T07:51:27-03:00",
+ "corrida": "2026-12-11T00:47:57-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -20,16 +20,12 @@
    "montoResidual": 50000000
   },
   "AER1O": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 306000066,
-   "montoResidual": 4511864.18
+   "estado": "Sin datos",
+   "http": 200
   },
   "AER4O": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 62016667,
-   "montoResidual": 39988346.88
+   "estado": "Sin datos",
+   "http": 200
   },
   "AER5O": {
    "estado": "OK",
@@ -1036,16 +1032,12 @@
    "montoResidual": 400000000
   },
   "LR7AO": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 1675000000,
-   "montoResidual": 1675000000
+   "estado": "Sin datos",
+   "http": 200
   },
   "LR7BO": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 760750,
-   "montoResidual": 760750
+   "estado": "Sin datos",
+   "http": 200
   },
   "LR8AO": {
    "estado": "OK",
