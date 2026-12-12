@@ -1,8 +1,8 @@
 {
- "corrida": "2026-12-11T17:05:44-03:00",
+ "corrida": "2026-12-12T00:41:02-03:00",
  "fichas": {
   "B2D6C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0988798952",
     "default": "",
@@ -27,7 +27,7 @@
    "listado": "lebacs"
   },
   "B2D6D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0988798952",
     "default": "",
@@ -52,7 +52,7 @@
    "listado": "lebacs"
   },
   "B2D6X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0988798952",
     "default": "",
@@ -77,7 +77,7 @@
    "listado": "lebacs"
   },
   "B2D6Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0988798952",
     "default": "",
@@ -102,7 +102,7 @@
    "listado": "lebacs"
   },
   "B2D6Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0988798952",
     "default": "",
@@ -127,7 +127,7 @@
    "listado": "lebacs"
   },
   "B2M7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0607796569",
     "default": "",
@@ -152,7 +152,7 @@
    "listado": "lebacs"
   },
   "B2M7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0607796569",
     "default": "",
@@ -177,7 +177,7 @@
    "listado": "lebacs"
   },
   "BA37D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385150334",
     "default": "",
@@ -202,7 +202,7 @@
    "listado": "public-bonds"
   },
   "BA7DC": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385150334",
     "default": "",
@@ -227,7 +227,7 @@
    "listado": "public-bonds"
   },
   "BA7DD": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385150334",
     "default": "",
@@ -252,7 +252,7 @@
    "listado": "public-bonds"
   },
   "BA7DX": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385150334",
     "default": "",
@@ -277,7 +277,7 @@
    "listado": "public-bonds"
   },
   "BA7DY": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385150334",
     "default": "",
@@ -302,7 +302,7 @@
    "listado": "public-bonds"
   },
   "BA7DZ": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385150334",
     "default": "",
@@ -327,7 +327,7 @@
    "listado": "public-bonds"
   },
   "BAF27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0562543014",
     "default": "",
@@ -352,7 +352,7 @@
    "listado": "public-bonds"
   },
   "BAF7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0562543014",
     "default": "",
@@ -377,7 +377,7 @@
    "listado": "public-bonds"
   },
   "BAM27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0971566150",
     "default": "",
@@ -402,7 +402,7 @@
    "listado": "public-bonds"
   },
   "BAM28": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0880880874",
     "default": "",
@@ -427,7 +427,7 @@
    "listado": "public-bonds"
   },
   "BAM7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0971566150",
     "default": "",
@@ -452,7 +452,7 @@
    "listado": "public-bonds"
   },
   "BAO27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0966036656",
     "default": "",
@@ -477,7 +477,7 @@
    "listado": "public-bonds"
   },
   "BAO7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0966036656",
     "default": "",
@@ -502,7 +502,7 @@
    "listado": "public-bonds"
   },
   "BAS27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0285492838",
     "default": "",
@@ -527,7 +527,7 @@
    "listado": "lebacs"
   },
   "BAS7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0285492838",
     "default": "",
@@ -552,7 +552,7 @@
    "listado": "lebacs"
   },
   "BAS7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0285492838",
     "default": "",
@@ -577,7 +577,7 @@
    "listado": "lebacs"
   },
   "BAS7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0285492838",
     "default": "",
@@ -602,7 +602,7 @@
    "listado": "lebacs"
   },
   "BB2D6": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0988798952",
     "default": "",
@@ -627,7 +627,7 @@
    "listado": "lebacs"
   },
   "BB37D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385151738",
     "default": "",
@@ -652,7 +652,7 @@
    "listado": "public-bonds"
   },
   "BB37E": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385150177",
     "default": "",
@@ -677,7 +677,7 @@
    "listado": "public-bonds"
   },
   "BB7DC": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385151738",
     "default": "",
@@ -702,7 +702,7 @@
    "listado": "public-bonds"
   },
   "BB7DD": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385151738",
     "default": "",
@@ -727,7 +727,7 @@
    "listado": "public-bonds"
   },
   "BB7DX": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385151738",
     "default": "",
@@ -752,7 +752,7 @@
    "listado": "public-bonds"
   },
   "BB7DY": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385151738",
     "default": "",
@@ -777,7 +777,7 @@
    "listado": "public-bonds"
   },
   "BB7DZ": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385151738",
     "default": "",
@@ -802,7 +802,7 @@
    "listado": "public-bonds"
   },
   "BB7ED": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385150177",
     "default": "",
@@ -827,7 +827,7 @@
    "listado": "public-bonds"
   },
   "BBA27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0794124195",
     "default": "",
@@ -852,7 +852,7 @@
    "listado": "lebacs"
   },
   "BBA7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0794124195",
     "default": "",
@@ -877,7 +877,7 @@
    "listado": "lebacs"
   },
   "BBA7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0794124195",
     "default": "",
@@ -902,7 +902,7 @@
    "listado": "lebacs"
   },
   "BBA7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0794124195",
     "default": "",
@@ -927,7 +927,7 @@
    "listado": "lebacs"
   },
   "BBA7Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0794124195",
     "default": "",
@@ -952,7 +952,7 @@
    "listado": "lebacs"
   },
   "BBA7Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0794124195",
     "default": "",
@@ -977,7 +977,7 @@
    "listado": "lebacs"
   },
   "BBD26": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0231473957",
     "default": "",
@@ -1002,7 +1002,7 @@
    "listado": "lebacs"
   },
   "BBD6C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0231473957",
     "default": "",
@@ -1027,7 +1027,7 @@
    "listado": "lebacs"
   },
   "BBD6D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0231473957",
     "default": "",
@@ -1052,7 +1052,7 @@
    "listado": "lebacs"
   },
   "BBE27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0601372359",
     "default": "",
@@ -1077,7 +1077,7 @@
    "listado": "lebacs"
   },
   "BBE7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0601372359",
     "default": "",
@@ -1102,7 +1102,7 @@
    "listado": "lebacs"
   },
   "BBE7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0601372359",
     "default": "",
@@ -1127,7 +1127,7 @@
    "listado": "lebacs"
   },
   "BBE7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0601372359",
     "default": "",
@@ -1152,7 +1152,7 @@
    "listado": "lebacs"
   },
   "BBE7Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0601372359",
     "default": "",
@@ -1177,7 +1177,7 @@
    "listado": "lebacs"
   },
   "BBE7Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0601372359",
     "default": "",
@@ -1202,7 +1202,7 @@
    "listado": "lebacs"
   },
   "BBY27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0519152000",
     "default": "",
@@ -1227,7 +1227,7 @@
    "listado": "lebacs"
   },
   "BBY7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0519152000",
     "default": "",
@@ -1252,7 +1252,7 @@
    "listado": "lebacs"
   },
   "BBY7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0519152000",
     "default": "",
@@ -1277,7 +1277,7 @@
    "listado": "lebacs"
   },
   "BC28C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "ARCBAS3201J5",
     "default": "",
@@ -1302,7 +1302,7 @@
    "listado": "public-bonds"
   },
   "BC28D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "ARCBAS3201J5",
     "default": "",
@@ -1327,7 +1327,7 @@
    "listado": "public-bonds"
   },
   "BC28X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "ARCBAS3201J5",
     "default": "",
@@ -1352,7 +1352,7 @@
    "listado": "public-bonds"
   },
   "BC28Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "ARCBAS3201J5",
     "default": "",
@@ -1377,7 +1377,7 @@
    "listado": "public-bonds"
   },
   "BC28Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "ARCBAS3201J5",
     "default": "",
@@ -1402,7 +1402,7 @@
    "listado": "public-bonds"
   },
   "BC33C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS3237223311",
     "default": "",
@@ -1427,7 +1427,7 @@
    "listado": "public-bonds"
   },
   "BC33D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS3237223311",
     "default": "",
@@ -1452,7 +1452,7 @@
    "listado": "public-bonds"
   },
   "BC33X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS3237223311",
     "default": "",
@@ -1477,7 +1477,7 @@
    "listado": "public-bonds"
   },
   "BC36C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP1911JAE75",
     "default": "",
@@ -1502,7 +1502,7 @@
    "listado": "public-bonds"
   },
   "BC36D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP1911JAE75",
     "default": "",
@@ -1527,7 +1527,7 @@
    "listado": "public-bonds"
   },
   "BC36X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP1911JAE75",
     "default": "",
@@ -1552,7 +1552,7 @@
    "listado": "public-bonds"
   },
   "BC37D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385150847",
     "default": "",
@@ -1577,7 +1577,7 @@
    "listado": "public-bonds"
   },
   "BC37E": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385151142",
     "default": "",
@@ -1602,7 +1602,7 @@
    "listado": "public-bonds"
   },
   "BC7DC": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385150847",
     "default": "",
@@ -1627,7 +1627,7 @@
    "listado": "public-bonds"
   },
   "BC7DD": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS2385150847",
     "default": "",
@@ -1652,7 +1652,7 @@
    "listado": "public-bonds"
   },
   "BDC28": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "ARCBAS3201J5",
     "default": "",
@@ -1677,7 +1677,7 @@
    "listado": "public-bonds"
   },
   "BDC33": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS3237223311",
     "default": "",
@@ -1702,7 +1702,7 @@
    "listado": "public-bonds"
   },
   "BDC36": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP1911JAE75",
     "default": "",
@@ -1727,7 +1727,7 @@
    "listado": "public-bonds"
   },
   "BGD27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0941455559",
     "default": "",
@@ -1752,7 +1752,7 @@
    "listado": "lebacs"
   },
   "BGD7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0941455559",
     "default": "",
@@ -1777,7 +1777,7 @@
    "listado": "lebacs"
   },
   "BGD7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0941455559",
     "default": "",
@@ -1802,7 +1802,7 @@
    "listado": "lebacs"
   },
   "BGD7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0941455559",
     "default": "",
@@ -1827,7 +1827,7 @@
    "listado": "lebacs"
   },
   "BGD7Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0941455559",
     "default": "",
@@ -1852,7 +1852,7 @@
    "listado": "lebacs"
   },
   "BGD7Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0941455559",
     "default": "",
@@ -1877,7 +1877,7 @@
    "listado": "lebacs"
   },
   "BGS27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0958447481",
     "default": "",
@@ -1902,7 +1902,7 @@
    "listado": "lebacs"
   },
   "BGS7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0958447481",
     "default": "",
@@ -1927,7 +1927,7 @@
    "listado": "lebacs"
   },
   "BGS7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0958447481",
     "default": "",
@@ -1952,7 +1952,7 @@
    "listado": "lebacs"
   },
   "BGS7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0958447481",
     "default": "",
@@ -1977,7 +1977,7 @@
    "listado": "lebacs"
   },
   "BL2E7": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0216497872",
     "default": "",
@@ -2002,7 +2002,7 @@
    "listado": "lebacs"
   },
   "BL2F7": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0895549795",
     "default": "",
@@ -2027,7 +2027,7 @@
    "listado": "lebacs"
   },
   "BL3E7": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0656413561",
     "default": "",
@@ -2052,7 +2052,7 @@
    "listado": "lebacs"
   },
   "BLA27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0576372137",
     "default": "",
@@ -2077,7 +2077,7 @@
    "listado": "lebacs"
   },
   "BLE27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0850906717",
     "default": "",
@@ -2102,7 +2102,7 @@
    "listado": "public-bonds"
   },
   "BLG27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0649123301",
     "default": "",
@@ -2127,7 +2127,7 @@
    "listado": "lebacs"
   },
   "BLL27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0748527071",
     "default": "",
@@ -2152,7 +2152,7 @@
    "listado": "lebacs"
   },
   "BLM27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0214808237",
     "default": "",
@@ -2177,7 +2177,7 @@
    "listado": "lebacs"
   },
   "BLY27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0700004267",
     "default": "",
@@ -2202,7 +2202,7 @@
    "listado": "lebacs"
   },
   "BRA27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0810506698",
     "default": "",
@@ -2227,7 +2227,7 @@
    "listado": "lebacs"
   },
   "BRA7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0810506698",
     "default": "",
@@ -2252,7 +2252,7 @@
    "listado": "lebacs"
   },
   "BRA7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0810506698",
     "default": "",
@@ -2277,7 +2277,7 @@
    "listado": "lebacs"
   },
   "BU2M7": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0607796569",
     "default": "",
@@ -2302,7 +2302,7 @@
    "listado": "lebacs"
   },
   "BUA27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0322025427",
     "default": "",
@@ -2327,7 +2327,7 @@
    "listado": "lebacs"
   },
   "BUA7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0322025427",
     "default": "",
@@ -2352,7 +2352,7 @@
    "listado": "lebacs"
   },
   "BUA7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0322025427",
     "default": "",
@@ -2377,7 +2377,7 @@
    "listado": "lebacs"
   },
   "BUE27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0478861831",
     "default": "",
@@ -2402,7 +2402,7 @@
    "listado": "lebacs"
   },
   "BUE7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0478861831",
     "default": "",
@@ -2427,7 +2427,7 @@
    "listado": "lebacs"
   },
   "BUE7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0478861831",
     "default": "",
@@ -2452,7 +2452,7 @@
    "listado": "lebacs"
   },
   "BUE7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0478861831",
     "default": "",
@@ -2477,7 +2477,7 @@
    "listado": "lebacs"
   },
   "BUF27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0777312668",
     "default": "",
@@ -2502,7 +2502,7 @@
    "listado": "lebacs"
   },
   "BUF7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0777312668",
     "default": "",
@@ -2527,7 +2527,7 @@
    "listado": "lebacs"
   },
   "BUF7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0777312668",
     "default": "",
@@ -2552,7 +2552,7 @@
    "listado": "lebacs"
   },
   "BUF7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0777312668",
     "default": "",
@@ -2577,7 +2577,7 @@
    "listado": "lebacs"
   },
   "BUF7Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0777312668",
     "default": "",
@@ -2602,7 +2602,7 @@
    "listado": "lebacs"
   },
   "BUF7Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0777312668",
     "default": "",
@@ -2627,7 +2627,7 @@
    "listado": "lebacs"
   },
   "BUM27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0432120571",
     "default": "",
@@ -2652,7 +2652,7 @@
    "listado": "lebacs"
   },
   "BUM7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0432120571",
     "default": "",
@@ -2677,7 +2677,7 @@
    "listado": "lebacs"
   },
   "BUM7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0432120571",
     "default": "",
@@ -2702,7 +2702,7 @@
    "listado": "lebacs"
   },
   "C24DC": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP2389CAA10",
     "default": "",
@@ -2727,7 +2727,7 @@
    "listado": "public-bonds"
   },
   "C24DD": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP2389CAA10",
     "default": "",
@@ -2752,7 +2752,7 @@
    "listado": "public-bonds"
   },
   "C27DC": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AF45",
     "default": "",
@@ -2777,7 +2777,7 @@
    "listado": "public-bonds"
   },
   "C27DD": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AF45",
     "default": "",
@@ -2802,7 +2802,7 @@
    "listado": "public-bonds"
   },
   "C27DX": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AF45",
     "default": "",
@@ -2827,7 +2827,7 @@
    "listado": "public-bonds"
   },
   "C27DY": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AF45",
     "default": "",
@@ -2852,7 +2852,7 @@
    "listado": "public-bonds"
   },
   "C27DZ": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AF45",
     "default": "",
@@ -2877,7 +2877,7 @@
    "listado": "public-bonds"
   },
   "C2D7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0569903542",
     "default": "",
@@ -2902,7 +2902,7 @@
    "listado": "public-bonds"
   },
   "C3D7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0545352251",
     "default": "",
@@ -2927,7 +2927,7 @@
    "listado": "public-bonds"
   },
   "CH24D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP2389CAA10",
     "default": "",
@@ -2952,7 +2952,7 @@
    "listado": "public-bonds"
   },
   "CO24D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AE79",
     "default": "",
@@ -2977,7 +2977,7 @@
    "listado": "public-bonds"
   },
   "CO24X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AE79",
     "default": "",
@@ -3002,7 +3002,7 @@
    "listado": "public-bonds"
   },
   "CO27D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AF45",
     "default": "",
@@ -3027,7 +3027,7 @@
    "listado": "public-bonds"
   },
   "CO2D7": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0569903542",
     "default": "",
@@ -3052,7 +3052,7 @@
    "listado": "public-bonds"
   },
   "CO32": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AG28",
     "default": "",
@@ -3077,7 +3077,7 @@
    "listado": "public-bonds"
   },
   "CO32C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AG28",
     "default": "",
@@ -3102,7 +3102,7 @@
    "listado": "public-bonds"
   },
   "CO32D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AG28",
     "default": "",
@@ -3127,7 +3127,7 @@
    "listado": "public-bonds"
   },
   "CO32Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AG28",
     "default": "",
@@ -3152,7 +3152,7 @@
    "listado": "public-bonds"
   },
   "CO35": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AH01",
     "default": "",
@@ -3177,7 +3177,7 @@
    "listado": "public-bonds"
   },
   "CO35C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AH01",
     "default": "",
@@ -3202,7 +3202,7 @@
    "listado": "public-bonds"
   },
   "CO35D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AH01",
     "default": "",
@@ -3227,7 +3227,7 @@
    "listado": "public-bonds"
   },
   "CO35X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AH01",
     "default": "",
@@ -3252,7 +3252,7 @@
    "listado": "public-bonds"
   },
   "CO35Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AH01",
     "default": "",
@@ -3277,7 +3277,7 @@
    "listado": "public-bonds"
   },
   "CO35Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AH01",
     "default": "",
@@ -3302,7 +3302,7 @@
    "listado": "public-bonds"
   },
   "CO3D7": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0545352251",
     "default": "",
@@ -3327,7 +3327,7 @@
    "listado": "public-bonds"
   },
   "COD7": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0465108931",
     "default": "",
@@ -3352,7 +3352,7 @@
    "listado": "public-bonds"
   },
   "COD7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0465108931",
     "default": "",
@@ -3377,7 +3377,7 @@
    "listado": "public-bonds"
   },
   "COD7Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0465108931",
     "default": "",
@@ -3402,7 +3402,7 @@
    "listado": "public-bonds"
   },
   "COY27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0401732018",
     "default": "",
@@ -3427,7 +3427,7 @@
    "listado": "public-bonds"
   },
   "CY27X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0401732018",
     "default": "",
@@ -3452,7 +3452,7 @@
    "listado": "public-bonds"
   },
   "DCO24": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP79171AE79",
     "default": "",
@@ -3477,7 +3477,7 @@
    "listado": "public-bonds"
   },
   "EE27X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0987015754",
     "default": "",
@@ -3502,7 +3502,7 @@
    "listado": "public-bonds"
   },
   "EF25C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP37341AA50",
     "default": "",
@@ -3527,7 +3527,7 @@
    "listado": "public-bonds"
   },
   "EF25D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP37341AA50",
     "default": "",
@@ -3552,7 +3552,7 @@
    "listado": "public-bonds"
   },
   "EM33C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP37341AC17",
     "default": "",
@@ -3577,7 +3577,7 @@
    "listado": "public-bonds"
   },
   "EM33D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP37341AC17",
     "default": "",
@@ -3602,7 +3602,7 @@
    "listado": "public-bonds"
   },
   "ERE27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0987015754",
     "default": "",
@@ -3627,7 +3627,7 @@
    "listado": "public-bonds"
   },
   "ERF25": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP37341AA50",
     "default": "",
@@ -3652,7 +3652,7 @@
    "listado": "public-bonds"
   },
   "ERM33": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP37341AC17",
     "default": "",
@@ -3677,7 +3677,7 @@
    "listado": "public-bonds"
   },
   "GUY28": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0534058588",
     "default": "",
@@ -3702,7 +3702,7 @@
    "listado": "public-bonds"
   },
   "GYD26": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0224469228",
     "default": "",
@@ -3727,7 +3727,7 @@
    "listado": "lebacs"
   },
   "GYD6C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0224469228",
     "default": "",
@@ -3752,7 +3752,7 @@
    "listado": "lebacs"
   },
   "GYD6D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0224469228",
     "default": "",
@@ -3777,7 +3777,7 @@
    "listado": "lebacs"
   },
   "ISG29": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0612049277",
     "default": "",
@@ -3802,7 +3802,7 @@
    "listado": "public-bonds"
   },
   "JUS22": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS1686882298",
     "default": "",
@@ -3827,7 +3827,7 @@
    "listado": "public-bonds"
   },
   "JUS2C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS1686882298",
     "default": "",
@@ -3852,7 +3852,7 @@
    "listado": "public-bonds"
   },
   "JUS2D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "XS1686882298",
     "default": "",
@@ -3877,7 +3877,7 @@
    "listado": "public-bonds"
   },
   "LBD26": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0409884456",
     "default": "",
@@ -3902,7 +3902,7 @@
    "listado": "lebacs"
   },
   "LBD6C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0409884456",
     "default": "",
@@ -3927,7 +3927,7 @@
    "listado": "lebacs"
   },
   "LBD6D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0409884456",
     "default": "",
@@ -3952,7 +3952,7 @@
    "listado": "lebacs"
   },
   "LBD6X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0409884456",
     "default": "",
@@ -3977,7 +3977,7 @@
    "listado": "lebacs"
   },
   "LBD6Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0409884456",
     "default": "",
@@ -4002,7 +4002,7 @@
    "listado": "lebacs"
   },
   "LBD6Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0409884456",
     "default": "",
@@ -4027,7 +4027,7 @@
    "listado": "lebacs"
   },
   "LBE27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0595614634",
     "default": "",
@@ -4052,7 +4052,7 @@
    "listado": "lebacs"
   },
   "LBE7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0595614634",
     "default": "",
@@ -4077,7 +4077,7 @@
    "listado": "lebacs"
   },
   "LBE7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0595614634",
     "default": "",
@@ -4102,7 +4102,7 @@
    "listado": "lebacs"
   },
   "LBE7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0595614634",
     "default": "",
@@ -4127,7 +4127,7 @@
    "listado": "lebacs"
   },
   "LBE7Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0595614634",
     "default": "",
@@ -4152,7 +4152,7 @@
    "listado": "lebacs"
   },
   "LBE7Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0595614634",
     "default": "",
@@ -4177,7 +4177,7 @@
    "listado": "lebacs"
   },
   "NDG34": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP7169GAB51",
     "default": "",
@@ -4202,7 +4202,7 @@
    "listado": "public-bonds"
   },
   "NDG4C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP7169GAB51",
     "default": "",
@@ -4227,7 +4227,7 @@
    "listado": "public-bonds"
   },
   "NDG4D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP7169GAB51",
     "default": "",
@@ -4252,7 +4252,7 @@
    "listado": "public-bonds"
   },
   "NDG4X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP7169GAB51",
     "default": "",
@@ -4277,7 +4277,7 @@
    "listado": "public-bonds"
   },
   "NDG4Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP7169GAB51",
     "default": "",
@@ -4302,7 +4302,7 @@
    "listado": "public-bonds"
   },
   "NDT11": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP71695AC75",
     "default": "",
@@ -4327,7 +4327,7 @@
    "listado": "public-bonds"
   },
   "NDT1C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP71695AC75",
     "default": "",
@@ -4352,7 +4352,7 @@
    "listado": "public-bonds"
   },
   "NDT1D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP71695AC75",
     "default": "",
@@ -4377,7 +4377,7 @@
    "listado": "public-bonds"
   },
   "NDT25": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP7169GAA78",
     "default": "",
@@ -4402,7 +4402,7 @@
    "listado": "public-bonds"
   },
   "NDT5C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP7169GAA78",
     "default": "",
@@ -4427,7 +4427,7 @@
    "listado": "public-bonds"
   },
   "NDT5D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP7169GAA78",
     "default": "",
@@ -4452,7 +4452,7 @@
    "listado": "public-bonds"
   },
   "NDT5X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP7169GAA78",
     "default": "",
@@ -4477,7 +4477,7 @@
    "listado": "public-bonds"
   },
   "NDT5Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP7169GAA78",
     "default": "",
@@ -4502,7 +4502,7 @@
    "listado": "public-bonds"
   },
   "NDT5Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP7169GAA78",
     "default": "",
@@ -4527,7 +4527,7 @@
    "listado": "public-bonds"
   },
   "PBA27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0647160248",
     "default": "",
@@ -4552,7 +4552,7 @@
    "listado": "public-bonds"
   },
   "PBA28": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0983438406",
     "default": "",
@@ -4577,7 +4577,7 @@
    "listado": "public-bonds"
   },
   "PBA7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0647160248",
     "default": "",
@@ -4602,7 +4602,7 @@
    "listado": "public-bonds"
   },
   "PBA7Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0647160248",
     "default": "",
@@ -4627,7 +4627,7 @@
    "listado": "public-bonds"
   },
   "PBA7Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0647160248",
     "default": "",
@@ -4652,7 +4652,7 @@
    "listado": "public-bonds"
   },
   "PBA8X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0983438406",
     "default": "",
@@ -4677,7 +4677,7 @@
    "listado": "public-bonds"
   },
   "PBA8Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0983438406",
     "default": "",
@@ -4702,7 +4702,7 @@
    "listado": "public-bonds"
   },
   "PBM27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0728973071",
     "default": "",
@@ -4727,7 +4727,7 @@
    "listado": "public-bonds"
   },
   "PBM28": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0683752304",
     "default": "",
@@ -4752,7 +4752,7 @@
    "listado": "public-bonds"
   },
   "PBM7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0728973071",
     "default": "",
@@ -4777,7 +4777,7 @@
    "listado": "public-bonds"
   },
   "PM29C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP6480JAH07",
     "default": "",
@@ -4802,7 +4802,7 @@
    "listado": "public-bonds"
   },
   "PM29D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP6480JAH07",
     "default": "",
@@ -4827,7 +4827,7 @@
    "listado": "public-bonds"
   },
   "PM29X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP6480JAH07",
     "default": "",
@@ -4852,7 +4852,7 @@
    "listado": "public-bonds"
   },
   "PM29Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP6480JAH07",
     "default": "",
@@ -4877,7 +4877,7 @@
    "listado": "public-bonds"
   },
   "PM29Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP6480JAH07",
     "default": "",
@@ -4902,7 +4902,7 @@
    "listado": "public-bonds"
   },
   "PMA28": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0289288976",
     "default": "",
@@ -4927,7 +4927,7 @@
    "listado": "public-bonds"
   },
   "PMA8X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0289288976",
     "default": "",
@@ -4952,7 +4952,7 @@
    "listado": "public-bonds"
   },
   "PMA8Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0289288976",
     "default": "",
@@ -4977,7 +4977,7 @@
    "listado": "public-bonds"
   },
   "PMA8Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0289288976",
     "default": "",
@@ -5002,7 +5002,7 @@
    "listado": "public-bonds"
   },
   "PMD26": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0769321784",
     "default": "",
@@ -5027,7 +5027,7 @@
    "listado": "public-bonds"
   },
   "PMD6X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0769321784",
     "default": "",
@@ -5052,7 +5052,7 @@
    "listado": "public-bonds"
   },
   "PMM27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0970492929",
     "default": "",
@@ -5077,7 +5077,7 @@
    "listado": "public-bonds"
   },
   "PMM29": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP6480JAH07",
     "default": "",
@@ -5102,7 +5102,7 @@
    "listado": "public-bonds"
   },
   "PMM7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0970492929",
     "default": "",
@@ -5127,7 +5127,7 @@
    "listado": "public-bonds"
   },
   "PU26C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP25619AB67",
     "default": "",
@@ -5152,7 +5152,7 @@
    "listado": "public-bonds"
   },
   "PU26D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP25619AB67",
     "default": "",
@@ -5177,7 +5177,7 @@
    "listado": "public-bonds"
   },
   "PUA36": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP25619AC41",
     "default": "",
@@ -5202,7 +5202,7 @@
    "listado": "public-bonds"
   },
   "PUA6C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP25619AC41",
     "default": "",
@@ -5227,7 +5227,7 @@
    "listado": "public-bonds"
   },
   "PUA6D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP25619AC41",
     "default": "",
@@ -5252,7 +5252,7 @@
    "listado": "public-bonds"
   },
   "PUA6X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP25619AC41",
     "default": "",
@@ -5277,7 +5277,7 @@
    "listado": "public-bonds"
   },
   "PUA6Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP25619AC41",
     "default": "",
@@ -5302,7 +5302,7 @@
    "listado": "public-bonds"
   },
   "PUL26": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP25619AB67",
     "default": "",
@@ -5327,7 +5327,7 @@
    "listado": "public-bonds"
   },
   "RNG23": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "ARPRNG030397",
     "default": "",
@@ -5352,7 +5352,7 @@
    "listado": "public-bonds"
   },
   "S24DC": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP8388TAB00",
     "default": "",
@@ -5377,7 +5377,7 @@
    "listado": "public-bonds"
   },
   "S24DD": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP8388TAB00",
     "default": "",
@@ -5402,7 +5402,7 @@
    "listado": "public-bonds"
   },
   "S24DX": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP8388TAB00",
     "default": "",
@@ -5427,7 +5427,7 @@
    "listado": "public-bonds"
   },
   "SA24D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP8388TAB00",
     "default": "",
@@ -5452,7 +5452,7 @@
    "listado": "public-bonds"
   },
   "SFD34": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP84641AD49",
     "default": "",
@@ -5477,7 +5477,7 @@
    "listado": "public-bonds"
   },
   "SFD4C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP84641AD49",
     "default": "",
@@ -5502,7 +5502,7 @@
    "listado": "public-bonds"
   },
   "SFD4D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP84641AD49",
     "default": "",
@@ -5527,7 +5527,7 @@
    "listado": "public-bonds"
   },
   "SFD4X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP84641AD49",
     "default": "",
@@ -5552,7 +5552,7 @@
    "listado": "public-bonds"
   },
   "SFD4Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP84641AD49",
     "default": "",
@@ -5577,7 +5577,7 @@
    "listado": "public-bonds"
   },
   "SFD4Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP84641AD49",
     "default": "",
@@ -5602,7 +5602,7 @@
    "listado": "public-bonds"
   },
   "SFN27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0810026069",
     "default": "",
@@ -5627,7 +5627,7 @@
    "listado": "public-bonds"
   },
   "SFN7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0810026069",
     "default": "",
@@ -5652,7 +5652,7 @@
    "listado": "public-bonds"
   },
   "SJO35": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP84469AC23",
     "default": "",
@@ -5677,7 +5677,7 @@
    "listado": "public-bonds"
   },
   "SJO5C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP84469AC23",
     "default": "",
@@ -5702,7 +5702,7 @@
    "listado": "public-bonds"
   },
   "SJO5D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP84469AC23",
     "default": "",
@@ -5727,7 +5727,7 @@
    "listado": "public-bonds"
   },
   "SJO5X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP84469AC23",
     "default": "",
@@ -5752,7 +5752,7 @@
    "listado": "public-bonds"
   },
   "SJO5Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP84469AC23",
     "default": "",
@@ -5777,7 +5777,7 @@
    "listado": "public-bonds"
   },
   "SJO5Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP84469AC23",
     "default": "",
@@ -5802,7 +5802,7 @@
    "listado": "public-bonds"
   },
   "TFU27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP91528AA03",
     "default": "",
@@ -5827,7 +5827,7 @@
    "listado": "public-bonds"
   },
   "TU27C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP91528AA03",
     "default": "",
@@ -5852,7 +5852,7 @@
    "listado": "public-bonds"
   },
   "TU27D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP91528AA03",
     "default": "",
@@ -5877,7 +5877,7 @@
    "listado": "public-bonds"
   },
   "TU27X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "USP91528AA03",
     "default": "",
@@ -5902,7 +5902,7 @@
    "listado": "public-bonds"
   },
   "XBF27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0193896989",
     "default": "",
@@ -5927,7 +5927,7 @@
    "listado": "lebacs"
   },
   "XBF7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0193896989",
     "default": "",
@@ -5952,7 +5952,7 @@
    "listado": "lebacs"
   },
   "XBF7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0193896989",
     "default": "",
@@ -5977,7 +5977,7 @@
    "listado": "lebacs"
   },
   "XBF7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0193896989",
     "default": "",
@@ -6002,7 +6002,7 @@
    "listado": "lebacs"
   },
   "XBF7Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0193896989",
     "default": "",
@@ -6027,7 +6027,7 @@
    "listado": "lebacs"
   },
   "XBF7Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0193896989",
     "default": "",
@@ -6052,7 +6052,7 @@
    "listado": "lebacs"
   },
   "XBM27": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0306543239",
     "default": "",
@@ -6077,7 +6077,7 @@
    "listado": "lebacs"
   },
   "XBM7C": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0306543239",
     "default": "",
@@ -6102,7 +6102,7 @@
    "listado": "lebacs"
   },
   "XBM7D": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0306543239",
     "default": "",
@@ -6127,7 +6127,7 @@
    "listado": "lebacs"
   },
   "XBM7X": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0306543239",
     "default": "",
@@ -6152,7 +6152,7 @@
    "listado": "lebacs"
   },
   "XBM7Y": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0306543239",
     "default": "",
@@ -6177,7 +6177,7 @@
    "listado": "lebacs"
   },
   "XBM7Z": {
-   "consultado": "2026-12-11T17:05:44-03:00",
+   "consultado": "2026-12-12T00:41:02-03:00",
    "data": {
     "codigoIsin": "AR0306543239",
     "default": "",
@@ -6205,7 +6205,7 @@
  "fuente": "https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/bnown/fichatecnica/especies/general",
  "listados": {
   "lebacs": 167,
-  "public-bonds": 607
+  "public-bonds": 581
  },
  "nacionales": [
   "AE38",

@@ -213,9 +213,9 @@
   "paginas": 4
  },
  "2026-12-08": {
-  "actualizado": "2026-12-11T17:05:44-03:00",
+  "actualizado": "2026-12-12T00:41:02-03:00",
   "error": "índice vacío (HTTP 200)",
-  "estado": "PENDIENTE"
+  "estado": "SIN BOLETIN"
  },
  "2026-12-09": {
   "actualizado": "2026-12-09T22:05:04-03:00",
@@ -236,8 +236,12 @@
   "paginas": 0
  },
  "2026-12-11": {
-  "actualizado": "2026-12-11T17:05:44-03:00",
-  "error": "índice vacío (HTTP 200)",
-  "estado": "PENDIENTE"
+  "actualizado": "2026-12-12T00:41:02-03:00",
+  "avisos": 1,
+  "bytes_pdf": 27561107,
+  "estado": "OK",
+  "id": 506186,
+  "modo": "raw",
+  "paginas": 4
  }
 }
