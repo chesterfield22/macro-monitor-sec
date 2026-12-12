@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-12T04:39:55-03:00",
+ "corrida": "2026-12-12T08:59:34-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -1160,12 +1160,16 @@
    "montoResidual": 7068226
   },
   "GD29": {
-   "error": "The read operation timed out",
-   "estado": "Falla de conexión"
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2635028710,
+   "montoResidual": 1581017226
   },
   "GD30": {
-   "error": "The read operation timed out",
-   "estado": "Falla de conexión"
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 13587430959,
+   "montoResidual": 8695955813.76
   },
   "GD35": {
    "estado": "OK",
@@ -2592,8 +2596,10 @@
    "montoResidual": 138602241093.5
   },
   "TY30P": {
-   "error": "The read operation timed out",
-   "estado": "Falla de conexión"
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 1691807339451,
+   "montoResidual": 1691807339451
   },
   "TY34O": {
    "estado": "OK",

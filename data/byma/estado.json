@@ -6,8 +6,8 @@
  ],
  "boletines_leidos": [],
  "byma_ok": true,
- "corrida": "2026-12-12T04:39:55-03:00",
- "fichas_ok": 480,
+ "corrida": "2026-12-12T08:59:34-03:00",
+ "fichas_ok": 483,
  "fichas_pedidas": 438,
  "inicio_http": 200,
  "subsoberanos": {
@@ -23,5 +23,5 @@
   "subsoberanas": 100
  },
  "tickers_nuevos": [],
- "ultima_ok": "2026-12-12T04:39:55-03:00"
+ "ultima_ok": "2026-12-12T08:59:34-03:00"
 }
