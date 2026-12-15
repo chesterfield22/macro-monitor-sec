@@ -243,5 +243,19 @@
   "id": 506186,
   "modo": "raw",
   "paginas": 4
+ },
+ "2026-12-14": {
+  "actualizado": "2026-12-15T04:55:04-03:00",
+  "avisos": 1,
+  "bytes_pdf": 29579422,
+  "estado": "OK",
+  "id": 506307,
+  "modo": "raw",
+  "paginas": 4
+ },
+ "2026-12-15": {
+  "actualizado": "2026-12-15T04:55:04-03:00",
+  "error": "índice vacío (HTTP 200)",
+  "estado": "PENDIENTE"
  }
 }

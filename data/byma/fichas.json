@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-12T08:59:34-03:00",
+ "corrida": "2026-12-15T04:55:04-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -513,6 +513,18 @@
    "montoNominal": 1077387786,
    "montoResidual": 1077387786
   },
+  "BL2J7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 364960000,
+   "montoResidual": 364960000
+  },
+  "BL2M7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 14508584509,
+   "montoResidual": 14508584509
+  },
   "BL3E7": {
    "estado": "OK",
    "http": 200,
@@ -524,6 +536,12 @@
    "http": 200,
    "montoNominal": 1372468535,
    "montoResidual": 1372468535
+  },
+  "BLD27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 130000000,
+   "montoResidual": 130000000
   },
   "BLG27": {
    "estado": "Montos no informados",
@@ -1030,8 +1048,8 @@
   "D15E7": {
    "estado": "OK",
    "http": 200,
-   "montoNominal": 5387888701,
-   "montoResidual": 5387888701
+   "montoNominal": 5760939226,
+   "montoResidual": 5760939226
   },
   "D29E7": {
    "estado": "OK",
@@ -2670,8 +2688,8 @@
   "TZXD6": {
    "estado": "OK",
    "http": 200,
-   "montoNominal": 2641711897098,
-   "montoResidual": 2641711897098
+   "montoNominal": 2455059660384,
+   "montoResidual": 2455059660384
   },
   "TZXD7": {
    "estado": "OK",
