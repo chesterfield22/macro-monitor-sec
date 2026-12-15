@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-15T04:55:04-03:00",
+ "corrida": "2026-12-15T08:58:47-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -2762,8 +2762,8 @@
    "montoResidual": 20000000
   },
   "VS1XO": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "VSCDO": {
    "estado": "OK",
@@ -2848,8 +2848,8 @@
    "montoResidual": 75000000
   },
   "VWCDO": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "VWCFO": {
    "estado": "OK",
@@ -2994,8 +2994,8 @@
    "montoResidual": 420000000
   },
   "YFCKO": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "YFCLO": {
    "estado": "OK",
