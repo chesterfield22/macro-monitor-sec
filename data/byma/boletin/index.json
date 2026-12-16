@@ -263,9 +263,8 @@
   "paginas": 0
  },
  "2026-12-16": {
-  "actualizado": "2026-12-16T17:01:27-03:00",
-  "error": "índice: HTTP 400 ",
-  "estado": "FALLA",
-  "intentos": 1
+  "actualizado": "2026-12-16T19:36:55-03:00",
+  "error": "índice vacío (HTTP 200)",
+  "estado": "PENDIENTE"
  }
 }
