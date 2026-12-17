@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-16T19:36:55-03:00",
+ "corrida": "2026-12-16T23:50:41-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -1472,6 +1472,12 @@
   "D30N6": {
    "estado": "Sin datos",
    "http": 200
+  },
+  "D30N7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 0,
+   "montoResidual": 0
   },
   "D30O6": {
    "estado": "Sin datos",
@@ -2989,6 +2995,12 @@
    "estado": "Sin datos",
    "http": 200
   },
+  "S16A7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 0,
+   "montoResidual": 0
+  },
   "S16F7": {
    "estado": "OK",
    "http": 200,
@@ -3038,6 +3050,12 @@
   "S30O6": {
    "estado": "Sin datos",
    "http": 200
+  },
+  "S31G7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 0,
+   "montoResidual": 0
   },
   "SA24D": {
    "estado": "OK",

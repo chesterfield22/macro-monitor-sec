@@ -1,0 +1,569 @@
+Boletín Diario BCBA 16/12/2026 — BYMA Open Data, id 506500 (https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/sba/download/506500). Páginas con "Adecuación de montos listados" y la siguiente, texto de pdftotext (orden de lectura).
+
+=== página 1 ===
+LA BOLSA
+
+Boletín Diario
+
+miércoles 16 de diciembre de 2026
+
+Año CXX - N° 17.852
+
+Este Boletín se emite por la Bolsa de Comercio de Buenos Aires por cuenta y orden Bolsas y Mercados Argentinos S.A.,
+como Entidad Calificada según Resolución Nº 18.629 de la CNV y en ejercicio de las facultades delegadas conforme al art. 32, inc. g) de la Ley 26.831
+
+INDICE
+RESUMEN Y PRECIOS DE CIERRE - PROMEDIO PONDERADO
+
+• Resumen Diario............................................................................ 2
+• Operaciones contado............................................................. 3/11
+• Opciones......................................................................................12
+• Tasa de pases y cauciones. .......................................................12
+
+INFORMACIONES SOBRE
+SOCIEDADES ANONIMAS.........................................................13
+• Artículo 23 del Reglamento de Listado y/o Capítulo XXI
+de las Normas de la CNV. .................................................... 13/17
+• Reducción del Capital Social......................................................17
+• Pago de Dividendo................................................................ 17/19
+• Reporte de Sustentabilidad.......................................................19
+OBLIGACIONES NEGOCIABLES
+
+• Incorporación al Panel Especial. ......................................... 19/20
+• Suscripción. ........................................................................... 20/34
+• Resultado de Colocación...................................................... 35/39
+• Declaraciones Juradas ........................................................ 39/40
+• Reporte de Sustentabilidad.......................................................40
+• Pago de Intereses y/o Amortización................................... 41/44
+
+ANEXO I
+(PPT Prioridad-Precio-Tiempo e información Complementaria)
+OPERACIONES DE VALORES DE RENTA VARIABLE
+
+• Acciones Indice MSCI BYMA Argentina. ...........................97/143
+• Acciones Panel General................................................... 130/143
+• Certificado de Valores de Renta Variable. .................... 143/144
+• Cedears. ............................................................................ 144/272
+• Fondos Cerrados de Inversion Cuotapartes......................... 272
+OPERACIONES DE VALORES DE RENTA FIJA
+
+• Valores Públicos............................................................... 273/517
+• Obligaciones Negociables............................................... 517/547
+• Certificado de Participación.................................................... 547
+• Títulos de Deuda...................................................................... 547
+OPCIONES
+
+• Operaciones de Opciones. ............................................. 548/588
+• Operaciones de Pases y Cauciones............................... 589/628
+• Sociedades que se encuentran en “Negociaciones
+Especiales”................................................................................ 628
+
+• Préstamos de Títulos............................................................... 629
+
+PYME
+
+ANEXO II
+Negociación Bilateral SENEBI e Información complementaria.
+
+CEDEARS................................................................................ 44/45
+
+SECUENCIA DE PRECIOS DE COMPRAS Y VENTAS
+REGISTRADAS EN SENEBI .(Segmento de Negociacion Bilateral)
+
+• Pago de Intereses y/o Amortización.........................................44
+• Cancelación de Listado. .............................................................45
+• Pago de Dividendo................................................................ 45/55
+TITULOS PUBLICOS
+• Autorización de Listado. ...................................................... 55/56
+• Adecuación de Montos Listados...............................................56
+• Suscripción. ........................................................................... 57/65
+• Resultado de Colocación...................................................... 65/66
+• Pago de Intereses y/o Amortización.........................................66
+FIDEICOMISOS FINANCIEROS
+• Autorización de Listado. ...................................................... 66/67
+• Suscripción. ........................................................................... 67/83
+• Suspensión de Suscripción.................................................. 83/84
+• Resultado de Colocación...................................................... 84/85
+• Pago de Intereses y/o Amortización................................... 85/86
+FONDOS COMUNES DE INVERSION.......................................86
+
+• Autorización de Listado de Cuotapartes..................................87
+• Suscripción. ........................................................................... 87/89
+• Resultado de Colocación...................................................... 89/91
+• Rescate................................................................................... 91/94
+
+• Títulos Públicos.................................................................630/639
+• Obligaciones Negociables. ..............................................639/644
+• Titulos de Deuda. .....................................................................644
+• Certificados de Participación. .................................................644
+• Fondos Comunes de Inversión
+
+Valor de Libros de su Cuota Parte unitaria...................645/679
+Se incluyen en la presente edición:
+
+• Balances Esquematizados de Sociedades Listadas.
+• Síntesis Información Contable Ingresada, Situación
+Reglamentaria y Calendario de Vencimientos.
+PROSPECTOS DE:
+
+• BANCO VOII S.A. - O.N. Clase 1
+• F.F. RICARDO VENTURINO II DOLARES
+• F.F. FRAVEGA CUPONES II
+
+ASAMBLEAS A REALIZARSE......................................................95
+
+• F.F. CUOTAS CENCOSUD SERIE LXIV
+
+EDICTOS................................................................................. 95/96
+
+• SIGNAR ENERGY S.A.U. - O.N. Programa
+
+
+=== página 2 ===
+LA BOLSA
+
+Resumen Diario
+Año CXX - N° 17.852
+
+miércoles 16 de diciembre de 2026
+
+EVOLUCION DEL MSCI MERVAL
+
+RESUMEN BURSATIL
+INDICE MSCI BYMA ARGENTINA- GENERAL
+Actual		
+﻿
+
+84.797,890
+		
+		
+
+86.020,980
+
+Alza 608
+CONTADO
+
+Variación %
+-0,014
+
+INDICE MSCI MERVAL
+
+Actual		
+87.879,980
+﻿
+
+Anterior		
+
+Anterior		
+89.235,110
+
+Variación %
+-0,015
+
+ESPECIES CON MAYOR NEGOCIACION
+
+ESPECIES
+Baja 957
+VALOR NOMINAL
+
+Sin cambio 134
+VALOR NEGOCIADO
+
+Total General....................................... 15.956.138.746.255,000. ..........26.622.454.534.585,600
+Total Mercado Garantizado (PPT). .... 10.547.724.555.634,000. ..........16.357.146.055.836,700
+Total Contado........................................ 9.146.634.931.031,980. ..........17.364.690.947.175,100
+Títulos Públicos..................................... 3.735.968.909.459,000. ............ 6.693.058.627.783,460
+Renta Variable....................................................74.289.010,980. ............... 290.573.532.834,020
+Acciones..............................................................47.751.176,980. ................. 83.989.311.996,420
+Cedears...............................................................24.319.457,000. ............... 196.405.960.412,270
+Cupones Acciones. .............................................................0,000. ..........................................0,000
+Cupones de Acciones a Plazo. ..........................................0,000. ..........................................0,000
+Total Renta Fija...................................... 9.146.560.642.021,000. ..........17.074.117.414.340,800
+Oblig. Negociables........................................2.177.541.941,000. ............... 115.750.307.807,231
+Opciones.................................................................. 858.813,000. ................... 7.745.359.205,200
+Cauciones. ............................................. 6.808.493.327.043,000. ............ 9.169.232.384.665,460
+Futuros.................................................................................0,000. ..........................................0,000
+Futuros Indice. ....................................................................0,000. ..........................................0,000
+Futuros Moneda. ................................................................0,000. ..........................................0,000
+Prestamos. ....................................................1.009.629.367,000. ................. 80.785.843.540,830
+Plazo.....................................................................................0,000. ..........................................0,000
+Plazo por Lotes PPT............................................................0,000. ..........................................0,000
+Renta Fija Plazo PPT. ..........................................................0,000. ..........................................0,000
+SENEBI. .................................................. 5.408.414.190.621,000. ..........10.265.308.478.751,000
+SENEBI Renta Fija. ................................ 5.408.414.190.621,000. ..........10.265.308.478.751,000
+SENEBI Títulos Públicos. ...................... 5.389.802.501.894,000. ............ 9.713.619.173.778,310
+SENEBI Títulos Públicos Ctdo. Inm.. ... 2.673.575.173.447,000. ............ 4.680.938.276.830,320
+SENEBI Títulos Públicos 24Hs.. ........... 2.716.227.328.447,000. ............ 5.032.680.896.947,990
+SENEBI Oblig. Negociables. ...................... 18.611.688.727,000. ............... 551.689.304.972,640
+SENEBI Oblig. Negociables Ctdo. Inm........8.222.670.009,000. ............... 222.329.065.582,140
+SENEBI Oblig. Negociables 24Hs.. ........... 10.389.018.718,000. ............... 329.360.239.390,500
+Cantidad de operaciones en rueda del día de la fecha: 914.539
+(incluye 71.969 por Opciones)
+
+ESPECIE
+
+VTO.
+
+ULTIMO
+
+TOTAL OPERADO
+
+TML7X
+TML7X
+S31G7
+D2E7X
+AL30
+
+24
+Inm.
+24
+24
+Inm.
+
+115,332
+115,632
+101,550
+160.920,000
+85.500,000
+
+309.364.445.240,720
+298.097.691.789,770
+268.853.879.554,750
+248.325.481.179,600
+208.439.461.201,601
+
+PRINCIPALES ALZAS
+ESPECIE		
+
+PRECIO
+
+MOLI
+NTRAD
+ALAD
+CRWV
+SNDKD
+
+VARIACION %
+
+2.450,000
+6,850
+5,220
+3.020,000
+0,579
+
+14,480
+14,350
+13,970
+13,850
+13,080
+
+PRINCIPALES BAJAS
+ESPECIE		
+AIC
+COINC
+GPRKC
+MPC
+ARCOC
+
+PRECIO
+
+VARIACION %
+
+0,907
+3,155
+7,430
+3,220
+12,540
+
+-65,110
+-13,560
+-13,500
+-12,020
+-10,870
+
+BANCO DE LA NACION ARGENTINA
+COTIZACIONES DE DIVISAS EN EL MERCADO LIBRE
+DE CAMBIOS AL CIERRE DE LAS OPERACIONES
+DEL DIA DE LA FECHA.
+DIVISAS
+
+TIPO
+COMPRADOR
+$
+
+TIPO
+VENDEDOR
+$
+
+Dolar U.S.A
+Libra Esterlina
+Euro
+Franco Suizos *
+YENES *
+Dolares Canadienses *
+Coronas Danesas *
+Coronas Noruegas *
+Coronas Suecas *
+Yuan *
+Dolar Australiano
+
+1.609,0000
+2.048,5788
+1.714,5504
+183.958,6719
+991,2355
+111.017,5819
+22.913,2159
+15.795,2431
+15.033,3631
+23.439,7865
+1.024,4503
+
+1.618,0000
+2.064,8916
+1.728,1858
+185.239,1181
+998,5435
+111.807,3094
+23.200,1712
+16.040,1812
+15.277,2712
+246.117,7582
+1.033,4166
+
+Dolar U.S.A.
+
+COTIZACIÓN DOLAR BILLETE
+$
+1.595,00
+
+(*) Cotización cada 100 unidades		
+
+VOLVER AL INICIO
+
+$
+1.645,00
+
+
+=== página 56 ===
+56
+
+Boletín Diario de la BCBA, miércoles 16 de diciembre de 2026
+Pesos: XBS27
+Dólar Mep: XBS7D
+Dólar Cable: XBS7C
+
+LETRA DEL TESORO NACIONAL CAP- $ 1.863.839.071.877.-.
+ITALIZABLE EN PESOS
+CON VENCIMIENTO 31 DE AGOSTO
+DE 2027 (S31G7)
+
+Monto: v$n. 8.401.131.999.-.
+Intereses: Pagarán una tasa fija nominal anual del 8,50% pagadero al vencimiento.
+Ajuste de capital: El capital será ajustado por el Coeficiente de
+Estabilización de Referencia (CER) informado por el BCRA, correspondiente al período transcurrido entre los 10 días hábiles
+anteriores a la fecha de emisión y los 10 días hábiles anteriores
+a la fecha de vencimiento.
+CONDICIONES COMUNES:
+Emisión resuelta por: Resoluciones Nro. 88/2026 de la Subsecretaría de Finanzas del Ministerio de Economía y Nro. 204/2026
+de la Tesorería General Provincial.
+
+$ 5.858.333.980.772.-.
+
+BONO DEL TESORO NACIONAL EN
+PESOS CERO CUPÓN CON AJUSTE
+POR CER VENCIMIENTO 29 DE OCTUBRE DE 2027 (TZXO7)
+
+$ 3.617.478.045.747.-.
+
+$ 10.173.867.148.689.-.
+BONO DEL TESORO NACIONAL EN
+PESOS DUAL CER / TAMAR CON
+VENCIMIENTO 15 DE DICIEMBRE DE
+2028 (TXMD8)
+BONO DEL TESORO NACIONAL EN
+$ 5.187.450.676.708.-.
+PESOS DUAL CER / TAMAR CON
+VENCIMIENTO 29 DE JUNIO DE 2029
+(TXMJ9)
+
+Fecha de emisión: 17.12.2026.
+Amortización: Íntegra al vencimiento.
+Garantía: Las Letras están garantizadas con la afectación de los
+recursos provenientes del Régimen de Coparticipación Federal
+de Impuestos, sin notificación al Estado Nacional.
+
+2)
+
+BONO DEL TESORO NACIONAL EN
+PESOS CERO CUPÓN AJUSTABLE
+POR CER VENCIMIENTO 31 DE
+MAYO DE 2027 (TZXY7)
+
+Ampliar el monto listado de:
+
+LETRAS DEL TESORO DE LA PROVINCIA DE BUENOS AIRES EN
+PESOS A DESCUENTO CON VENCIMIENTO EL 21.01.27:
+Código de Especie: Pesos: LBE27
+Monto en circulación: v$n. 695.357.959.261.-.
+
+LETRA DEL TESORO NACIONAL
+VINCULADA AL DÓLAR ESTADOUNIDENSE CERO CUPÓN CON
+VENCIMIENTO 31 DE MARZO DE
+2027 (D31M7)
+
+u$s 1.197.095.575.-.
+
+LETRA DEL TESORO NACIONAL
+VINCULADA AL DOLAR ESTADOUNIDENSE CERO CUPON CON
+VENCIMIENTO 30 DE NOVIEMBRE
+DE 2027 (D30N7)
+
+u$s 208.078.353.-.
+
+Las condiciones y características de estos valores negociables
+fueron difundidas el 18.11.2026.
+Buenos Aires, 16 de diciembre de 2026.
+
+ADECUACION DE MONTOS LISTADOS
+
+BIBLIOTECA
+AVISO
+ADECUACIÓN DE MONTOS LISTADOS DE TÍTULOS PÚBLICOS
+Emisor: Gobierno Nacional
+En virtud de lo solicitado por el Ministerio de Economía de la
+Nación, esta Bolsa de Comercio, en ejercicio de las actividades
+delegadas de conformidad al art. 32 inc. b) de la Ley 26.831, ha
+resuelto establecer los montos listados de los instrumentos que
+a continuación se detallan, quedando el valor nominal de los
+mismos según se indica:
+
+Denominación
+LETRA DEL TESORO NACIONAL
+CAPITALIZABLE VENCIMIENTO EN
+PESOS CON 16 DE ABRIL DE 2027
+(S16A7)
+
+V/nominal listado
+$ 3.723.549.004.666.-.
+
+BOLSA DE COMERCIO DE BUENOS AIRES
+Es­pe­cia­li­za­da en ma­te­ria de Bol­sas, So­cie­da­des Anó­ni­mas,
+De­re­cho Co­mer­cial en ge­ne­ral, Eco­no­mía, Fi­nan­zas y dis­ci­
+pli­nas afi­nes.
+El Cen­tro Bi­blio­grá­fi­co re­ú­ne re­fe­ren­cias a obras y es pe­rió­
+di­cas pro­pias y las exis­ten­cias en las prin­ci­pa­les bi­blio­te­cas
+de ca­rác­ter si­mi­lar.
+La sec­ción Le­gis­la­ción re­co­pi­la los tex­tos de le­yes, de­cre­tos
+y re­so­lu­cio­nes ad­mi­nis­tra­ti­vas so­bre ma­te­rias per­ti­nen­tes.
+Ser­vi­cio de re­vis­tas y dia­rios
+HO­RA­RIO DE SERVICIO DE RE­VIS­TAS Y DIA­RIOS: 10 A 18 HS.
+
+VOLVER AL INICIO
+
+
+=== página 57 ===
+Boletín Diario de la BCBA, miércoles 16 de diciembre de 2026
+
+SUSCRIPCION
+AVISO DE SUSCRIPCIÓN
+PROVINCIA DE CÓRDOBA
+Emisión de Títulos de Deuda Pública
+TÍTULOS DE DEUDA CLASE 7, DENOMINADOS Y PAGADEROS
+EN PESOS, A SER SUSCRIPTOS E INTEGRADOS EN PESOS
+Y/O EN ESPECIE MEDIANTE LA ENTREGA DE LOS TÍTULOS
+DE DEUDA PÚBLICA CLASE 2, A TASA DE INTERÉS FIJA NOMINAL ANUAL A LICITAR, CUYO CAPITAL PENDIENTE DE
+PAGO SERÁ ACTUALIZADO CONFORME LA VARIACIÓN DEL
+COEFICIENTE DE ESTABILIZACIÓN DE REFERENCIA (“CER”),
+GARANTIZADOS CON RECURSOS PROVENIENTES DEL RÉGIMEN DE COPARTICIPACIÓN FEDERAL, CON VENCIMIENTO A
+LOS 24 MESES CONTADOS DESDE LA FECHA DE EMISIÓN Y
+LIQUIDACIÓN
+TÍTULOS DE DEUDA CLASE 8, DENOMINADOS Y PAGADEROS
+EN DÓLARES ESTADOUNIDENSES EN LA REPÚBLICA ARGENTINA, A SER SUSCRIPTOS E INTEGRADOS EN DÓLARES ESTADOUNIDENSES EN LA REPÚBLICA ARGENTINA, A TASA DE
+INTERÉS FIJA NOMINAL ANUAL A LICITAR, GARANTIZADOS
+CON RECURSOS PROVENIENTES DEL RÉGIMEN DE COPARTICIPACIÓN FEDERAL, CON VENCIMIENTO A LOS 36 MESES
+CONTADOS DESDE LA FECHA DE
+EMISIÓN Y LIQUIDACIÓN
+POR UN VALOR NOMINAL OFRECIDO EN CONJUNTO DE
+HASTA US$ 50.000.000 (DÓLARES ESTADOUNIDENSES
+CINCUENTA MILLONES) (O SU EQUIVALENTE EN OTRAS
+MONEDAS) (EL “MONTO TOTAL OFRECIDO”), AMPLIABLE
+HASTA EL MONTO MÁXIMO DEL PROGRAMA (O SU
+EQUIVALENTE EN OTRAS MONEDAS) (EL “MONTO MÁXIMO
+DE EMISIÓN”)
+A SER EMITIDOS BAJO EL PROGRAMA GLOBAL DE TÍTULOS
+PÚBLICOS DE LA PROVINCIA DE CÓRDOBA PARA EL AÑO
+2026 POR HASTA UN VALOR NOMINAL DE US$ 450.000.000
+(DÓLARES ESTADOUNIDENSES CUATROCIENTOS CINCUENTA
+MILLONES) (O SU EQUIVALENTE EN OTRAS MONEDAS Y/O
+UNIDADES DE VALOR O MEDIDA)
+La Provincia de Córdoba (la “Emisora” o la “Provincia”, indistintamente) ofrece en suscripción: (i) los Títulos de Deuda Clase
+7, denominados y pagaderos en pesos, a ser suscriptos e integrados: (a) en efectivo en pesos; y/o (b) en especie mediante
+la entrega de los títulos de deuda pública clase 2 (los “Títulos
+de Deuda Pública Clase 2”), a una tasa de interés fija a licitar,
+cuyo capital pendiente de pago será actualizado conforme la
+variación del Coeficiente de Estabilización de Referencia (“CER”),
+garantizados con recursos provenientes del Régimen de Coparticipación Federal, con vencimiento a los 24 (veinticuatro) meses
+contados desde la Fecha de Emisión y Liquidación (los “Títulos
+de Deuda Clase 7”); y (ii) los Títulos de Deuda Clase 8, denominados y pagaderos en Dólares Estadounidenses en la República
+Argentina, a ser suscriptos e integrados en Dólares Estadounidenses en la República Argentina, a una tasa de interés fija
+a licitar, garantizados con recursos provenientes del Régimen
+de Coparticipación Federal, con vencimiento a los 36 (treinta y
+seis) meses contados desde la Fecha de Emisión y Liquidación
+(los “Títulos de Deuda Clase 8” y junto con los Títulos de Deuda
+Clase 7, los “Títulos de Deuda” o los “Títulos”, indistintamente),
+a ser emitidos por la Emisora, por un valor nominal en conjunto
+de hasta US$ 50.000.000 (Dólares Estadounidenses cincuenta
+millones) (o su equivalente en otras monedas) (el “Monto Total
+
+57
+
+Ofrecido”), ampliable hasta el monto máximo del Programa (según se define más adelante) (o su equivalente en otras monedas) (el “Monto Máximo de Emisión”), en el marco del programa
+global de emisión de títulos de la Provincia de Córdoba para el
+año 2026 por hasta un valor nominal de US$ 450.000.000 (Dólares Estadounidenses cuatrocientos cincuenta millones) (o su
+equivalente en otras monedas y/o unidades de valor o medida)
+en cualquier momento en circulación (el “Programa”), en los términos establecidos en el prospecto del Programa de fecha 14
+de diciembre de 2026 (el “Prospecto”) y en el suplemento de
+prospecto de fecha 14 de diciembre de 2026 (el “Suplemento de
+Prospecto”), publicados en Bolsas y Mercados Argentinos S.A.
+(“BYMA”) a través del Boletín Diario de la Bolsa de Comercio de
+Buenos Aires (el “Boletín Diario” y la “BCBA”, respectivamente),
+en ejercicio de las facultades delegadas por BYMA a la BCBA en
+virtud de la Resolución de la Comisión Nacional de Valores Nº
+18.629, en el sitio web institucional de la Emisora (https://www.
+cba.gov.ar/) (el “Sitio Web de la Provincia”) y en el micrositio web
+de licitaciones de A3 Mercados S.A. (“A3 Mercados”) (https://
+a3mercados.com.ar/) (el “Micrositio Web de A3 Mercados”) (junto con BYMA, el Boletín Diario, el Sitio Web de la Provincia y el
+Micrositio Web de A3 Mercados, los “Sistemas Informativos”).
+La creación del Programa y la emisión de los Títulos de Deuda han sido autorizadas por la siguiente normativa: (i) Ley N°
+10.835 (artículos 71, 75 y 77) y Ley N° 11.088 de Presupuesto
+General de la Administración Pública Provincial (año 2026) (artículos 34 a 38); (ii) Decreto 38/2024 del Poder Ejecutivo de la Provincia; (iii) Decreto Nº 2.449/2023 (artículo 2°, incisos j) y k)); (iv)
+Resolución del Ministerio de Economía de la Provincia de Córdoba N° 2026/ME-00000140 de fecha 14 de octubre de 2026; (v) la
+autorización de la Secretaría de Hacienda del Ministerio de Economía de la Nación, otorgada en los términos del artículo 25 de
+la Ley N° 25.917 y sus modificatorias, mediante Nota NO-2026117409716-APN-SH#MEC de fecha 4 de diciembre de 2026; y (vi)
+la Comunicación “A” 8519 del BCRA de fecha 10 de diciembre de
+2026, por la cual el BCRA no formuló observaciones, en el marco
+de la restricción contenida en el punto 2.1. del texto ordenado
+sobre Financiamiento al Sector Público no Financiero, a que las
+entidades financieras adquieran los Títulos. La emisión de los
+Títulos de Deuda ha sido dispuesta por Resolución del Ministerio de Economía de la Provincia N° 2026/ME-00000222 de fecha
+14 de diciembre de 2026.
+AVISO IMPORTANTE: Si bien la oferta pública de los Títulos de
+Deuda no se encuentra comprendida en la Ley de Mercado de
+Capitales (conforme a su artículo 83), los Agentes Colocadores,
+los demás agentes que intervengan en la colocación y A3 Mercados se encuentran alcanzados por los deberes de información previstos en el Anexo I del Capítulo IV del Título VI de las
+Normas de la CNV, conforme la Resolución General N° 1169 de
+la CNV. Durante el período de transición previsto en dicha resolución, resultará de aplicación el Criterio Interpretativo N° 102
+de la CNV, conforme al cual todos los agentes que hubiesen participado en la colocación, ya sea como colocadores, ingresando
+ofertas a través de otros agentes o de manera directa en los
+sistemas informáticos de los mercados, deberán informar a la
+CNV, dentro de las cuarenta y ocho (48) horas hábiles desde la
+finalización de la colocación, a través del formulario “Otra información o reporte no público” de la Autopista de la Información
+Financiera de la CNV (la “AIF”) (de acceso restringido), el listado
+de los oferentes adjudicados (tanto de cartera propia, restringida y ampliada, como de terceros), y remitir en forma simultánea
+el aviso del ID de dicha publicación a la casilla de correo colocacionesprimariaspublicas@cnv.gov.ar. Hasta tanto se encuentre
+disponible el formulario “Colocaciones Primarias – Reporte No
+Público” de la AIF, dicha información deberá ser remitida conforme al mecanismo previsto en el Criterio Interpretativo N°
+
+VOLVER AL INICIO
+
