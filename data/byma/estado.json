@@ -4,24 +4,26 @@
   "2026-10-27",
   "2026-10-28"
  ],
- "boletines_leidos": [],
+ "boletines_leidos": [
+  "2026-12-17"
+ ],
  "byma_ok": true,
- "corrida": "2026-12-17T16:42:16-03:00",
- "fichas_ok": 640,
+ "corrida": "2026-12-17T22:47:52-03:00",
+ "fichas_ok": 639,
  "fichas_pedidas": 441,
  "inicio_http": 200,
  "subsoberanos": {
-  "consultadas_hoy": 252,
+  "consultadas_hoy": 251,
   "estado": "OK",
   "fallas": 0,
   "listados": {
    "lebacs": 194,
-   "public-bonds": 571
+   "public-bonds": 569
   },
   "motivos_falla": {},
   "sin_ficha": [],
-  "subsoberanas": 252
+  "subsoberanas": 251
  },
  "tickers_nuevos": [],
- "ultima_ok": "2026-12-17T16:42:16-03:00"
+ "ultima_ok": "2026-12-17T22:47:52-03:00"
 }

@@ -272,8 +272,12 @@
   "paginas": 4
  },
  "2026-12-17": {
-  "actualizado": "2026-12-17T16:42:16-03:00",
-  "error": "índice vacío (HTTP 200)",
-  "estado": "PENDIENTE"
+  "actualizado": "2026-12-17T22:47:52-03:00",
+  "avisos": 0,
+  "bytes_pdf": 21724430,
+  "estado": "OK",
+  "id": 506565,
+  "modo": "raw",
+  "paginas": 0
  }
 }
