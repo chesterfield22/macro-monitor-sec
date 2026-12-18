@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-17T22:47:52-03:00",
+ "corrida": "2026-12-18T16:43:13-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -236,6 +236,12 @@
    "http": 200,
    "montoNominal": 50551640000,
    "montoResidual": 25275820000
+  },
+  "BAM28": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 80000000000,
+   "montoResidual": 80000000000
   },
   "BAM7X": {
    "estado": "OK",
@@ -858,6 +864,12 @@
    "montoResidual": 26772623969
   },
   "BUA7D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 26772623969,
+   "montoResidual": 26772623969
+  },
+  "BUA7X": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 26772623969,
@@ -2420,6 +2432,12 @@
    "http": 200,
    "montoNominal": 291452393321,
    "montoResidual": 291452393321
+  },
+  "PBA7D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 274689290151,
+   "montoResidual": 274689290151
   },
   "PBA7X": {
    "estado": "OK",
