@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-18T22:42:13-03:00",
+ "corrida": "2026-12-21T19:33:45-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -34,10 +34,8 @@
    "montoResidual": 137989000
   },
   "AERAO": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 53066000,
-   "montoResidual": 1250187.82
+   "estado": "Sin datos",
+   "http": 200
   },
   "AERBO": {
    "estado": "Sin datos",
@@ -166,6 +164,18 @@
    "http": 200,
    "montoNominal": 16380036469,
    "montoResidual": 16380036469
+  },
+  "B3M7C": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2582300000,
+   "montoResidual": 2582300000
+  },
+  "B3M7D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2582300000,
+   "montoResidual": 2582300000
   },
   "BA37D": {
    "estado": "OK",
@@ -851,6 +861,12 @@
    "montoNominal": 16380036469,
    "montoResidual": 16380036469
   },
+  "BU3M7": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 2582300000,
+   "montoResidual": 2582300000
+  },
   "BUA27": {
    "estado": "OK",
    "http": 200,
@@ -1320,10 +1336,8 @@
    "montoResidual": 83573632
   },
   "CS40O": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 38210127,
-   "montoResidual": 12991443.18
+   "estado": "Sin datos",
+   "http": 200
   },
   "CS46O": {
    "estado": "OK",
@@ -2007,7 +2021,7 @@
    "estado": "OK",
    "http": 200,
    "montoNominal": 100000000,
-   "montoResidual": 50000000
+   "montoResidual": 25000000
   },
   "LOC5O": {
    "estado": "OK",
@@ -4062,14 +4076,14 @@
   "ZPC5O": {
    "estado": "OK",
    "http": 200,
-   "montoNominal": 20000000,
-   "montoResidual": 20000000
+   "montoNominal": 28422937,
+   "montoResidual": 28422937
   },
   "ZPC6O": {
    "estado": "OK",
    "http": 200,
-   "montoNominal": 15000000,
-   "montoResidual": 15000000
+   "montoNominal": 20022803,
+   "montoResidual": 20022803
   },
   "ZZC1O": {
    "estado": "OK",
