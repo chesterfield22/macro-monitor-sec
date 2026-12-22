@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-22T00:31:51-03:00",
+ "corrida": "2026-12-22T14:39:59-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -450,6 +450,42 @@
    "http": 200,
    "montoNominal": 15558511998,
    "montoResidual": 15558511998
+  },
+  "BBM27": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 24749434999,
+   "montoResidual": 24749434999
+  },
+  "BBM7C": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 24749434999,
+   "montoResidual": 24749434999
+  },
+  "BBM7D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 24749434999,
+   "montoResidual": 24749434999
+  },
+  "BBM7X": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 24749434999,
+   "montoResidual": 24749434999
+  },
+  "BBM7Y": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 24749434999,
+   "montoResidual": 24749434999
+  },
+  "BBM7Z": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 24749434999,
+   "montoResidual": 24749434999
   },
   "BBY27": {
    "estado": "OK",
@@ -1196,6 +1232,24 @@
    "http": 200,
    "montoNominal": 456226250,
    "montoResidual": 456226250
+  },
+  "CO29": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 40078719,
+   "montoResidual": 40078719
+  },
+  "CO29C": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 40078719,
+   "montoResidual": 40078719
+  },
+  "CO29D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 40078719,
+   "montoResidual": 40078719
   },
   "CO2D7": {
    "estado": "OK",
@@ -2994,8 +3048,8 @@
   "S26F7": {
    "estado": "OK",
    "http": 200,
-   "montoNominal": 2113388204956,
-   "montoResidual": 2113388204956
+   "montoNominal": 2116977609091,
+   "montoResidual": 2116977609091
   },
   "S29E7": {
    "estado": "OK",
@@ -3220,8 +3274,8 @@
   "T15E7": {
    "estado": "OK",
    "http": 200,
-   "montoNominal": 12513610233187,
-   "montoResidual": 12513610233187
+   "montoNominal": 12515955691959,
+   "montoResidual": 12515955691959
   },
   "T30A7": {
    "estado": "Montos no informados",
