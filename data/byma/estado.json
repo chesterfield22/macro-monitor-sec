@@ -6,12 +6,12 @@
  ],
  "boletines_leidos": [],
  "byma_ok": true,
- "corrida": "2026-12-22T14:39:59-03:00",
- "fichas_ok": 651,
+ "corrida": "2026-12-22T17:49:13-03:00",
+ "fichas_ok": 652,
  "fichas_pedidas": 441,
  "inicio_http": 200,
  "subsoberanos": {
-  "consultadas_hoy": 265,
+  "consultadas_hoy": 266,
   "estado": "OK",
   "fallas": 0,
   "listados": {
@@ -20,8 +20,8 @@
   },
   "motivos_falla": {},
   "sin_ficha": [],
-  "subsoberanas": 265
+  "subsoberanas": 266
  },
  "tickers_nuevos": [],
- "ultima_ok": "2026-12-22T14:39:59-03:00"
+ "ultima_ok": "2026-12-22T17:49:13-03:00"
 }
