@@ -306,5 +306,11 @@
   "id": 506806,
   "modo": "raw",
   "paginas": 4
+ },
+ "2026-12-23": {
+  "actualizado": "2026-12-23T14:31:15-03:00",
+  "error": "índice: HTTP 400 ",
+  "estado": "FALLA",
+  "intentos": 1
  }
 }

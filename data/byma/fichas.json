@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-22T23:57:39-03:00",
+ "corrida": "2026-12-23T14:31:15-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -42,8 +42,8 @@
    "http": 200
   },
   "AFCIO": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "AFCJO": {
    "estado": "OK",
@@ -246,12 +246,6 @@
    "http": 200,
    "montoNominal": 50551640000,
    "montoResidual": 25275820000
-  },
-  "BAM28": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 80000000000,
-   "montoResidual": 80000000000
   },
   "BAM7X": {
    "estado": "OK",
@@ -622,8 +616,8 @@
    "http": 200
   },
   "BF39O": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "BF40O": {
    "estado": "OK",
@@ -1018,10 +1012,8 @@
    "montoResidual": 10239990000
   },
   "BVCUD": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 8204906,
-   "montoResidual": 8204906
+   "estado": "Error HTTP",
+   "http": 400
   },
   "BVCWX": {
    "estado": "OK",
@@ -1048,8 +1040,8 @@
    "montoResidual": 325000000
   },
   "BYCWO": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "BYCXO": {
    "estado": "OK",
@@ -1184,8 +1176,8 @@
    "montoResidual": 116735997.23
   },
   "CIC7O": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "CIC8O": {
    "estado": "OK",
@@ -1733,11 +1725,11 @@
    "estado": "OK",
    "http": 200,
    "montoNominal": 50000000,
-   "montoResidual": 45835000
+   "montoResidual": 41670000
   },
   "GN37O": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "GN38O": {
    "estado": "OK",
@@ -1830,12 +1822,12 @@
    "montoResidual": ""
   },
   "HBCBO": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "HBCDO": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "HBCEO": {
    "estado": "OK",
@@ -2108,12 +2100,12 @@
    "montoResidual": 400000000
   },
   "LR7AO": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "LR7BO": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "LR8AO": {
    "estado": "OK",
@@ -2246,8 +2238,8 @@
    "montoResidual": 40000000
   },
   "MSSBO": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "MSSFO": {
    "estado": "OK",
@@ -2506,6 +2498,12 @@
    "http": 200,
    "montoNominal": 291452393321,
    "montoResidual": 291452393321
+  },
+  "PBA7D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 274689290151,
+   "montoResidual": 274689290151
   },
   "PBA7X": {
    "estado": "OK",
@@ -2914,8 +2912,8 @@
    "montoResidual": 350000000
   },
   "RC3CO": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "RC4CO": {
    "estado": "OK",
@@ -3064,12 +3062,12 @@
    "montoResidual": 7008587599955
   },
   "S30N6": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "S30O6": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "S31G7": {
    "estado": "OK",
@@ -3262,8 +3260,8 @@
    "montoResidual": 61241075513
   },
   "SXC5O": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "SXC6O": {
    "estado": "OK",
@@ -3490,8 +3488,8 @@
    "montoResidual": 100000000
   },
   "TTD26": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "TU27C": {
    "estado": "OK",
@@ -3670,8 +3668,8 @@
    "montoResidual": 896972243101
   },
   "TZXO6": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "TZXO7": {
    "estado": "OK",
@@ -3720,8 +3718,8 @@
    "montoResidual": 75577297.5
   },
   "VSCIO": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "VSCJO": {
    "estado": "OK",
@@ -3796,8 +3794,8 @@
    "montoResidual": 75000000
   },
   "VWCDO": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "VWCFO": {
    "estado": "OK",
@@ -3824,8 +3822,8 @@
    "montoResidual": 2196609621374
   },
   "X30N6": {
-   "estado": "Sin datos",
-   "http": 200
+   "estado": "Error HTTP",
+   "http": 400
   },
   "XBF27": {
    "estado": "OK",
