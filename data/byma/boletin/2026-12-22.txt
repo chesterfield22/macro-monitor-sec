@@ -1,0 +1,570 @@
+Boletín Diario BCBA 22/12/2026 — BYMA Open Data, id 506806 (https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/sba/download/506806). Páginas con "Adecuación de montos listados" y la siguiente, texto de pdftotext (orden de lectura).
+
+=== página 1 ===
+LA BOLSA
+
+Boletín Diario
+
+martes 22 de diciembre de 2026
+
+Año CXX - N° 17.856
+
+Este Boletín se emite por la Bolsa de Comercio de Buenos Aires por cuenta y orden Bolsas y Mercados Argentinos S.A.,
+como Entidad Calificada según Resolución Nº 18.629 de la CNV y en ejercicio de las facultades delegadas conforme al art. 32, inc. g) de la Ley 26.831
+
+INDICE
+RESUMEN Y PRECIOS DE CIERRE - PROMEDIO PONDERADO
+
+• Resumen Diario............................................................................. 2
+• Operaciones contado..............................................................3/11
+• Opciones. ..................................................................................... 12
+• Tasa de pases y cauciones......................................................... 12
+INFORMACIONES SOBRE SOCIEDADES ANONIMAS
+
+• Artículo 23 del Reglamento de Listado y/o Capítulo XXI
+de las Normas de la CNV...................................................... 13/15
+OBLIGACIONES NEGOCIABLES
+
+• Autorización de Listado.............................................................. 15
+• Incorporación al Panel Especial................................................. 16
+• Adecuación de Montos............................................................... 16
+• Suscripción............................................................................. 17/20
+• Resultado de Colocación...................................................... 21/26
+• Pago de Intereses y/o Amortización................................... 26/29
+PYME
+
+• Resultado de Colocación...................................................... 29/30
+• Pago de Intereses y/o Amortización................................... 30/31
+
+ANEXO I
+(PPT Prioridad-Precio-Tiempo e información Complementaria)
+OPERACIONES DE VALORES DE RENTA VARIABLE
+
+• Acciones Indice MSCI BYMA Argentina............................... 47/75
+• Acciones Panel General........................................................ 75/89
+• Certificado de Valores de Renta Variable. ...............................89
+• Cedears.................................................................................89/215
+• Fondos Cerrados de Inversion Cuotapartes..........................215
+OPERACIONES DE VALORES DE RENTA FIJA
+
+• Valores Públicos. ...............................................................216/432
+• Obligaciones Negociables. ...............................................432/460
+• Certificado de Participación.....................................................460
+• Títulos de Deuda. ......................................................................460
+OPCIONES
+
+• Operaciones de Opciones................................................461/479
+• Operaciones de Pases y Cauciones.................................480/514
+• Sociedades que se encuentran en “Negociaciones
+Especiales”. ................................................................................514
+
+• Préstamos de Títulos. ...............................................................515
+CEDEARS
+
+• Pago de Dividendo. ............................................................... 31/35
+
+ANEXO II
+Negociación Bilateral SENEBI e Información complementaria.
+
+TITULOS PUBLICOS
+
+• Adecuación de Montos Listados. .............................................. 36
+• Pago de Intereses y/o Amortización......................................... 36
+FIDEICOMISOS FINANCIEROS
+
+• Incorporación al Panel Especial........................................... 36/37
+• Resultado de Colocación...................................................... 37/38
+• Pago de Intereses y/o Amortización................................... 38/43
+INFORMACIONES DE BYMA S.A.
+
+SECUENCIA DE PRECIOS DE COMPRAS Y VENTAS
+REGISTRADAS EN SENEBI .(Segmento de Negociacion Bilateral)
+
+• Títulos Públicos. ................................................................ 516/525
+• Obligaciones Negociables................................................ 525/530
+• Titulos de Deuda....................................................................... 530
+• Certificados de Participación................................................... 530
+• Fondos Comunes de Inversión
+Valor de Libros de su Cuota Parte unitaria................... 531/565
+
+• Comunicado N° 19.052 y 19.053 de BYMA S.A.................. 43/44
+Se incluyen en la presente edición:
+ASAMBLEAS A REALIZARSE...................................................... 45
+
+• Síntesis Información Contable Ingresada, Situación
+• EDICTOS. ...................................................................................... 46
+
+Reglamentaria y Calendario de Vencimientos.
+
+
+=== página 2 ===
+LA BOLSA
+
+Resumen Diario
+Año CXX - N° 17.856
+
+martes 22 de diciembre de 2026
+
+EVOLUCION DEL MSCI MERVAL
+
+RESUMEN BURSATIL
+INDICE MSCI BYMA ARGENTINA- GENERAL
+Actual		
+﻿
+
+92.976,850
+		
+		
+
+92.021,300
+
+﻿
+
+Alza 695
+CONTADO
+
+Variación %
+0,010
+
+INDICE MSCI MERVAL
+
+Actual		
+95.972,820
+﻿
+
+Anterior		
+
+Anterior		
+95.351,390
+
+Variación %
+0,007
+
+ESPECIES CON MAYOR NEGOCIACION
+
+ESPECIES
+Baja 833
+VALOR NOMINAL
+
+Sin cambio 162
+VALOR NEGOCIADO
+
+Total General. ......................................13.554.058.239.614,800........... 24.694.428.413.952,700
+Total Mercado Garantizado (PPT).......8.792.523.995.735,760........... 13.516.213.148.483,900
+Total Contado. .......................................6.881.641.469.537,760........... 15.844.509.918.683,600
+Títulos Públicos. ....................................2.119.023.297.556,000..............4.209.003.234.667,290
+Renta Variable. .................................................958.801.948,760.................312.796.457.705,200
+Acciones. .............................................................39.229.859,760...................78.551.784.461,080
+Cedears................................................................43.376.520,000.................230.095.082.215,221
+Cupones Acciones............................................................... 0,000............................................0,000
+Cupones de Acciones a Plazo............................................ 0,000............................................0,000
+Total Renta Fija......................................6.880.682.667.589,000........... 15.531.713.460.978,100
+Oblig. Negociables. ..........................................125.126.154,000.................144.494.960.837,322
+Opciones. ................................................................. 323.371,000..................... 4.504.431.481,400
+Cauciones...............................................6.671.187.039.214,000..............8.773.859.023.374,520
+Futuros. ................................................................................ 0,000............................................0,000
+Futuros Indice...................................................................... 0,000............................................0,000
+Futuros Moneda.................................................................. 0,000............................................0,000
+Prestamos. .....................................................1.229.407.492,000...................71.555.040.416,180
+Plazo...................................................................................... 0,000............................................0,000
+Plazo por Lotes PPT. ........................................................... 0,000............................................0,000
+Renta Fija Plazo PPT............................................................ 0,000............................................0,000
+SENEBI. ...................................................4.761.534.243.879,000........... 11.178.215.265.472,000
+SENEBI Renta Fija. .................................4.761.534.243.879,000........... 11.178.215.265.472,000
+SENEBI Títulos Públicos........................4.739.755.384.263,000........... 10.662.251.366.218,800
+SENEBI Títulos Públicos Ctdo. Inm.. ...2.322.675.044.153,000..............5.717.510.152.354,920
+SENEBI Títulos Públicos 24Hs..............2.417.080.340.110,000..............4.944.741.213.863,890
+SENEBI Oblig. Negociables........................ 21.778.859.616,000.................515.963.899.253,211
+SENEBI Oblig. Negociables Ctdo. Inm.. ... 10.426.763.236,000.................238.691.336.392,730
+SENEBI Oblig. Negociables 24Hs.............. 11.352.096.380,000.................277.272.562.860,480
+Cantidad de operaciones en rueda del día de la fecha: 805.212
+(incluye 26.167 por Opciones)
+﻿
+
+ESPECIE
+
+VTO.
+
+ULTIMO
+
+TOTAL OPERADO
+
+AL30
+TML7X
+TML7X
+D15E7
+S29E7
+
+Inm.
+24
+Inm.
+24
+24
+
+88.280,000
+118,370
+118,300
+161.780,000
+108,958
+
+213.682.298.765,199
+177.845.991.070,150
+177.785.797.090,870
+167.159.957.951,100
+148.105.608.462,570
+
+PRINCIPALES ALZAS
+ESPECIE		
+
+PRECIO
+
+XROXD
+SATLC
+XROX
+MPD
+ALAC
+
+VARIACION %
+
+1,280
+3,200
+2.173,000
+4,355
+4,795
+
+43,820
+42,850
+16,700
+15,510
+14,160
+
+PRINCIPALES BAJAS
+ESPECIE		
+GCLAC
+IRENC
+RGTI
+ONDSD
+HUTC
+
+PRECIO
+
+VARIACION %
+
+1,100
+1,030
+9.990,000
+2,500
+11,370
+
+-47,610
+-11,200
+-10,720
+-10,550
+-10,400
+
+BANCO DE LA NACION ARGENTINA
+COTIZACIONES DE DIVISAS EN EL MERCADO LIBRE
+DE CAMBIOS AL CIERRE DE LAS OPERACIONES
+DEL DIA DE LA FECHA.
+DIVISAS
+
+TIPO
+COMPRADOR
+$
+
+TIPO
+VENDEDOR
+$
+
+Dolar U.S.A
+Libra Esterlina
+Euro
+Franco Suizos *
+YENES *
+Dolares Canadienses *
+Coronas Danesas *
+Coronas Noruegas *
+Coronas Suecas *
+Yuan *
+Dolar Australiano
+
+1.619,0000
+2.070,0534
+1.730,7110
+187.113,6147
+1.000,7273
+112.789,9197
+23.133,5879
+16.272,8983
+15.353,8437
+236.152,8271
+0,0000
+
+1.628,0000
+2.086,4448
+1.744,4020
+188.409,1254
+1.008,0669
+113.587,1600
+23.422,0477
+16.521,4462
+15.600,4331
+247.960,4685
+0,0000
+
+Dolar U.S.A.
+
+COTIZACIÓN DOLAR BILLETE
+$
+1.605,00
+
+(*) Cotización cada 100 unidades		
+
+VOLVER AL INICIO
+
+$
+1.655,00
+
+
+=== página 36 ===
+36
+
+Boletín Diario de la BCBA, martes 22 de diciembre de 2026
+
+TITULOS PUBLICOS
+
+FIDEICOMISOS FINANCIEROS
+
+ADECUACION DE MONTOS LISTADOS
+
+INCORPORACION AL PANEL ESPECIAL
+
+AVISO
+ADECUACIÓN DE MONTOS LISTADOS DE
+TÍTULOS PÚBLICOS
+
+AVISO
+INCORPORACIÓN AL PANEL ESPECIAL DE VALORES FIDUCIARIOS CON AUTORIZACIÓN AUTOMÁTICA POR SU MEDIANO
+IMPACTO AMPLIADO
+
+BONOS DE CONSOLIDACIÓN DÉCIMA SERIE (PR17)
+
+FIDEICOMISO FINANCIERO “TELLURIATM SERIE II”
+
+Emisor: Gobierno Nacional
+
+FIDUCIARIO: BANCO COMAFI S.A.
+
+En razón, de la información suministrada por el Ministerio de
+Economía de la Nación respecto al monto en circulación de los
+BONOS DE CONSOLIDACIÓN DÉCIMA SERIE (PR17), esta Bolsa de
+Comercio, en ejercicio de las actividades delegadas de conformidad al art. 32 inc. b) de la Ley 26.831, ha resuelto establecer el
+monto listado del precitado instrumento en $ 17.185.279.339.-.
+
+FIDUCIANTE: SYNGENTA AGRO S.A.
+
+Buenos Aires, 22 de diciembre de 2026.
+
+PAGO DE INTERESES Y/O AMORTIZACION
+
+MONTO Y MONEDA DE EMISIÓN:
+Valores de Deuda Fiduciaria por
+Certificados de Participación por
+
+v/n u$s 9.976.000,v/n u$s 3.143.581,v/n u$s 13.119.581,-
+
+DENOMINACIÓN MÍNIMA DE NEGOCIACIÓN:
+u$s 1,-
+
+PROVINCIA DE CORDOBA
+Córdoba, 14 de Diciembre de 2026
+Señores
+Bolsas y Mercados Argentinos S.A. – ByMA
+Presente
+Ref: Aviso de Pago de los TÍTULOS DE DEUDA
+INTERNACIONAL CON VENCIMIENTO EN 2032
+La Provincia de Córdoba, en su carácter de emisor de los TÍTULOS DE DEUDA INTERNACIONAL CON VENCIMIENTO EN
+2032, tiene el agrado de comunicar a los Sres. tenedores que
+con fecha 4 de enero de 2027 hará efectivo el pago, correspondiente al Tercer Servicio según el siguiente detalle:
+Fecha de Pago:
+
+04/01/2027.-
+
+Servicio Número:
+
+3.-
+
+VN Título:
+
+U$S 725.000.000,00.-
+
+Código ByMA:
+
+CO32D.-
+
+TNA según condiciones de emisión:
+
+9,75%.-
+
+Pago Intereses Dólares:
+
+U$S 35.343.750,00.-
+
+Pago Total del Período Dólares:
+
+U$S 35.343.750,00.-
+
+Valor Residual del Título Dólares
+(inicio de periodo):
+
+U$S 725.000.000,00.-
+
+Porcentaje de Intereses x VN:
+
+4,875%.-
+
+Sin otro particular, saludo a Uds. atentamente
+Cra. Daniela Rodolfi Tuzinkevicz
+Subsecretaria de Presupuesto y Contaduría General
+Secretaría de Administración Financiera
+Ministerio de Economía
+Fecha y hora: 17.12.2026 12:51:30
+Cra. Mónica Zornberg
+Secretaria de Administración Financiera
+Ministerio de Economía
+Fecha y hora: 17.12.2026 12:56:08
+
+Corresponde incorporar al Panel Especial de Valores Fiduciarios
+con Autorización Automática por su Mediano Impacto Ampliado
+a los siguientes valores fiduciarios:
+
+CÓDIGOS DE ESPECIE:
+Valores de Deuda Fiduciaria: TM02R
+Certificados de Participación: TM02H
+BIENES FIDEICOMITIDOS:
+Créditos originados por el Fiduciante derivados de la
+comercialización de insumos y productos agropecuarios e
+instrumentados en facturas electrónicas.
+La totalidad de las condiciones generales de la presente
+emisión consta en la Adenda al Suplemento de Prospecto
+enviado por la Emisora, difundido el 17.12.2026, en los medios informativos de este Mercado, de acuerdo con la delegación de actividades del artículo 32, inciso g) de la Ley N°
+26.831.
+La emisión cuenta con Autorización Automática de Oferta
+Pública por su Mediano Impacto Ampliado.
+Se deja expresamente aclarado que Bolsas y Mercados Argentinos S.A. no ha verificado ni emitido juicio sobre la emisión, ni respecto de los datos contenidos en los documentos
+difundidos, ni sobre la veracidad de la información contable, financiera, económica o de cualquier otra naturaleza
+suministrada en los mismos.
+Buenos Aires, 22 de diciembre de 2026.
+
+AVISO
+INCORPORACIÓN AL PANEL ESPECIAL DE VALORES
+FIDUCIARIOS CONAUTORIZACIÓN AUTOMÁTICA POR SU
+MEDIANO IMPACTO AMPLIADO
+FIDEICOMISO FINANCIERO FRÁVEGA CUPONES I
+FIDUCIARIO: BANCO DE VALORES S.A.
+FIDUCIANTE: FRAVEGA S.A.C.I. e I.
+Corresponde incorporar al Panel Especial de Valores Fiduciarios
+
+VOLVER AL INICIO
+
+
+=== página 37 ===
+Boletín Diario de la BCBA, martes 22 de diciembre de 2026
+con Autorización Automática por su Mediano Impacto Ampliado
+a los siguientes valores fiduciarios:
+MONTO Y MONEDA DE EMISIÓN:
+Valores de Deuda Fiduciaria por v/n $ 10.343.026.060,DENOMINACIÓN MÍNIMA DE NEGOCIACIÓN:
+$ 1,CÓDIGO DE ESPECIE:
+FU01R
+BIENES FIDEICOMITIDOS:
+Derechos de cobro del Fiduciante derivados de ventas
+realizadas en sus comercios o a través de canales electrónicos,
+mediante tarjetas de crédito VISA y MASTERCARD, cuyos pagos
+son procesados y canalizados bajo la modalidad Cuota a Cuota.
+La totalidad de las condiciones generales de la presente
+emisión consta en el Suplemento de Prospecto enviado por
+la Emisora, difundido el 16.12.2026, en los medios informativos de este Mercado, de acuerdo con la delegación de actividades del artículo 32, inciso g) de la Ley N° 26.831.
+La emisión cuenta con Autorización Automática de Oferta
+Pública por su Mediano Impacto Ampliado.
+Se deja expresamente aclarado que Bolsas y Mercados
+Argentinos S.A. no ha verificado ni emitido juicio sobre la
+emisión, ni respecto de los datos contenidos en los documentos difundidos, ni sobre la veracidad de la información
+contable, financiera, económica o de cualquier otra naturaleza suministrada en los mismos.
+Buenos Aires, 22 de diciembre de 2026.
+
+RESULTADO DE COLOCACION
+BANCO DE VALORES S.A.
+
+37
+
+Valores de Deuda Fiduciaria Clase A
+Valor Nominal a emitirse: $ 4.300.000.000.Tasa de Corte: 28,55%
+Precio de Integración: $ 97,6771
+Valor nominal de las ofertas recibidas: $5.203.500.000.Cantidad de ofertas recibidas 14 ofertas.
+Factor de prorrateo: 77,26
+Monto total adjudicado: $ 4.300.000.000.• Monto adjudicado entre terceros: $ 4.300.000.000.• Monto adjudicado al Fiduciante: $ 0.
+Duration: 6,3 meses.
+Fecha de vencimiento del título: 15/02/2030.
+Valores de Deuda Fiduciaria Clase B
+Valor Nominal a emitirse: $ 400.000.000.Tasa de Corte: 21%
+Precio de Integración: $ 100,25903
+Valor nominal de las ofertas recibidas: $ 0.
+Cantidad de ofertas recibidas: 0.
+Factor de prorrateo: 1.
+Monto total adjudicado: $ 400.000.000-.
+• Monto adjudicado entre terceros: $ 0.
+• Monto adjudicado a los Fiduciantes: $ 400.000.000.Duration: 13,38 meses.
+Fecha de vencimiento del título: 15/02/2030.
+Valores de Deuda Fiduciaria Clase C
+Valor Nominal a emitirse: $ 1.100.000.000.Tasa de Corte: 22%
+Precio de Integración: $ 100,15584
+Valor nominal de las ofertas recibidas: $ 0.
+Cantidad de ofertas recibidas: 0.
+Factor de prorrateo: 1.
+Monto total adjudicado: $ 1.100.000.000-.
+• Monto adjudicado entre terceros: $ 0.
+• Monto adjudicado a los Fiduciantes: $ 1.100.000.000.Duration: 16,59 meses.
+Fecha de vencimiento del título: 15/02/2030.
+Fechas de pago de los servicios:
+
+Buenos Aires, 22 de diciembre de 2026
+Señores:
+Bolsa de Comercio de Buenos Aires por cuenta y orden de
+Bolsas y Mercados Argentinos S.A. (BYMA)
+Presente
+Ref.: Aviso de Resultado de la Colocación del
+Fideicomiso Financiero Grancoop Créditos VI.
+De mi mayor consideración:
+Por la presente, en mi carácter de autorizado del Fiduciario
+(Banco de Valores S.A.) del Fideicomiso de la referencia, informo
+que ha sido suscripta la totalidad de la emisión de la Serie VI por
+un monto total de V/N $ 5.800.000.000.- Asimismo informamos
+que a la fecha se han formalizado todos los actos tendientes a
+la transferencia de los activos fideicomitidos.
+El presente Fideicomiso se emite bajo el Régimen de Oferta Pública de Valores Negociables Fiduciarios con Autorización Automática por su Mediano Impacto Ampliado de
+conformidad con la Sección XXI del Capítulo IV, Título V de
+las Normas de la CNV, y en el marco del Programa Global de
+Valores Fiduciarios Secuval III.
+
+Valores de Deuda Fiduciaria Clase A
+Fecha del primer pago: 15 de enero de 2027
+Fecha del último pago: 17 de enero de 2028
+Valores de Deuda Fiduciaria Clase B
+Fecha del primer pago: 17 de enero de 2028
+Fecha del último pago: 15 de febrero de 2028
+Valores de Deuda Fiduciaria Clase C
+Fecha del primer pago: 15 de febrero de 2028
+Fecha del último pago: 17 de julio de 2028
+Fecha de Corte: 01 de diciembre de 2026
+Fecha de vencimiento final de los VDF: 15 de febrero de
+2030.
+Fecha de cierre de Estados Contables: 30 de junio de cada
+año
+Fecha de Emisión: 23 de diciembre de 2026
+LA OFERTA CUENTA CON AUTORIZACIÓN AUTOMÁTICA DE
+OFERTA PÚBLICA. SI BIEN EL FIDUCIARIO SE ENCUENTRA
+REGISTRADO COMO FIDUCIARIO FINANCIERO ANTE LA CNV,
+LA EMISIÓN DEL PRESENTE FIDEICOMISO NO HA SIDO OBJETO DE REVISIÓN PREVIA POR PARTE DE LA CNV, SIN PER-
+
+VOLVER AL INICIO
+
