@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-23T23:56:27-03:00",
+ "corrida": "2026-12-24T14:25:35-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -1805,24 +1805,6 @@
    "montoNominal": 15000000,
    "montoResidual": 15000000
   },
-  "GYD26": {
-   "estado": "Montos no informados",
-   "http": 200,
-   "montoNominal": "",
-   "montoResidual": ""
-  },
-  "GYD6C": {
-   "estado": "Montos no informados",
-   "http": 200,
-   "montoNominal": "",
-   "montoResidual": ""
-  },
-  "GYD6D": {
-   "estado": "Montos no informados",
-   "http": 200,
-   "montoNominal": "",
-   "montoResidual": ""
-  },
   "HBCBO": {
    "estado": "Sin datos",
    "http": 200
@@ -2820,8 +2802,8 @@
   "PR17": {
    "estado": "OK",
    "http": 200,
-   "montoNominal": 16424535005,
-   "montoResidual": 12975382653.95
+   "montoNominal": 17185279339,
+   "montoResidual": 13576370677.81
   },
   "PU26C": {
    "estado": "OK",
@@ -3048,8 +3030,8 @@
   "S26F7": {
    "estado": "OK",
    "http": 200,
-   "montoNominal": 2116977609091,
-   "montoResidual": 2116977609091
+   "montoNominal": 2120327631011,
+   "montoResidual": 2120327631011
   },
   "S29E7": {
    "estado": "OK",
@@ -3274,8 +3256,8 @@
   "T15E7": {
    "estado": "OK",
    "http": 200,
-   "montoNominal": 12515955691959,
-   "montoResidual": 12515955691959
+   "montoNominal": 12518145041000,
+   "montoResidual": 12518145041000
   },
   "T30A7": {
    "estado": "Montos no informados",
