@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-24T14:25:35-03:00",
+ "corrida": "2026-12-24T17:37:12-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -1234,12 +1234,6 @@
    "montoResidual": 221256196838
   },
   "CO29": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 40078719,
-   "montoResidual": 40078719
-  },
-  "CO29C": {
    "estado": "OK",
    "http": 200,
    "montoNominal": 40078719,
