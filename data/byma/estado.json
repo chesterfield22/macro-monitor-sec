@@ -4,9 +4,11 @@
   "2026-10-27",
   "2026-10-28"
  ],
- "boletines_leidos": [],
+ "boletines_leidos": [
+  "2026-12-23"
+ ],
  "byma_ok": true,
- "corrida": "2026-12-23T17:37:17-03:00",
+ "corrida": "2026-12-23T23:56:27-03:00",
  "fichas_ok": 651,
  "fichas_pedidas": 441,
  "inicio_http": 200,
@@ -23,5 +25,5 @@
   "subsoberanas": 265
  },
  "tickers_nuevos": [],
- "ultima_ok": "2026-12-23T17:37:17-03:00"
+ "ultima_ok": "2026-12-23T23:56:27-03:00"
 }

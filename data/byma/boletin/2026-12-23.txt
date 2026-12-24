@@ -1,0 +1,567 @@
+Boletín Diario BCBA 23/12/2026 — BYMA Open Data, id 506914 (https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/sba/download/506914). Páginas con "Adecuación de montos listados" y la siguiente, texto de pdftotext (orden de lectura).
+
+=== página 1 ===
+LA BOLSA
+
+Boletín Diario
+
+miércoles 23 de diciembre de 2026
+
+Año CXX - N° 17.857
+
+Este Boletín se emite por la Bolsa de Comercio de Buenos Aires por cuenta y orden Bolsas y Mercados Argentinos S.A.,
+como Entidad Calificada según Resolución Nº 18.629 de la CNV y en ejercicio de las facultades delegadas conforme al art. 32, inc. g) de la Ley 26.831
+
+INDICE
+RESUMEN Y PRECIOS DE CIERRE - PROMEDIO PONDERADO
+
+• Resumen Diario............................................................................ 2
+
+ANEXO I
+(PPT Prioridad-Precio-Tiempo e información Complementaria)
+
+• Operaciones contado............................................................. 3/11
+• Opciones......................................................................................12
+• Tasa de pases y cauciones. .......................................................12
+INFORMACIONES SOBRE
+SOCIEDADES ANONIMAS
+
+• Artículo 23 del Reglamento de Listado y/o Capítulo XXI
+de las Normas de la CNV. .................................................... 13/19
+OBLIGACIONES NEGOCIABLES
+
+• Incorporación al Panel Especial. ...............................................19
+• Resolución de Asamblea...................................................... 20/21
+• Pago de Intereses y/o Amortización................................... 22/27
+PYME
+
+• Pago de Intereses y/o Amortización................................... 28/29
+CEDEARS
+
+• Pago de Dividendo................................................................ 29/35
+TITULOS PUBLICOS
+
+• Adecuación de Montos Listados...............................................36
+• Pago de Intereses y/o Amortización................................... 37/38
+FIDEICOMISOS FINANCIEROS
+
+• Incorporación al Panel Especial. ...............................................39
+• Pago de Intereses y/o Amortización................................... 39/47
+CAMARAS GREMIALES Y MERCADOS.....................................47
+INFORMACIONES DE BYMA S.A.
+
+• Comunicado N° 19.042 de BYMA S.A.......................................47
+• Asambleas a realizarse de Sociedades
+
+OPERACIONES DE VALORES DE RENTA VARIABLE
+
+• Acciones Indice MSCI BYMA Argentina. .............................50/74
+• Acciones Panel General........................................................74/85
+• Certificado de Valores de Renta Variable. .........................85/86
+• Cedears. ...............................................................................86/194
+• Fondos Cerrados de Inversion Cuotapartes......................... 194
+OPERACIONES DE VALORES DE RENTA FIJA
+
+• Valores Públicos............................................................... 195/384
+• Obligaciones Negociables............................................... 384/410
+• Certificado de Participación.................................................... 410
+• Títulos de Deuda...................................................................... 410
+OPCIONES
+
+• Operaciones de Opciones. ............................................. 411/424
+• Operaciones de Pases y Cauciones............................... 425/467
+• Sociedades que se encuentran en “Negociaciones
+Especiales”................................................................................ 467
+
+• Préstamos de Títulos....................................................... 468/469
+ANEXO II
+Negociación Bilateral SENEBI e Información complementaria.
+SECUENCIA DE PRECIOS DE COMPRAS Y VENTAS
+REGISTRADAS EN SENEBI .(Segmento de Negociacion Bilateral)
+
+• Títulos Públicos................................................................ 470/479
+• Obligaciones Negociables. ............................................. 479/484
+• Títulos de Deuda. .................................................................... 484
+• Certificados de Participación. ................................................ 484
+• Fondos Comunes Cerrados de Inversión
+Valor de Libros de su Cuota Parte unitaria.................. 485/519
+Se incluyen en la presente edición:
+
+Admitidas a Cotizar . ..................................................................48
+
+• EDICTOS. .....................................................................................49
+
+• Síntesis Información Contable Ingresada, Situación
+Reglamentaria y Calendario de Vencimientos.
+
+
+=== página 2 ===
+LA BOLSA
+
+Resumen Diario
+Año CXX - N° 17.857
+
+miércoles 23 de diciembre de 2026
+
+EVOLUCION DEL MSCI MERVAL
+
+RESUMEN BURSATIL
+INDICE MSCI BYMA ARGENTINA- GENERAL
+Actual		
+﻿
+
+Anterior		
+
+92.122,620
+
+92.976,850
+
+Variación %
+-0,009
+
+INDICE MSCI MERVAL
+Actual		
+
+Anterior		
+
+		
+		
+95.132,420
+
+95.972,820
+
+Variación %
+-0,009
+
+ESPECIES CON MAYOR NEGOCIACION
+
+ESPECIES
+Alza 1024
+CONTADO
+
+Baja 477
+VALOR NOMINAL
+
+Sin cambio 180
+VALOR NEGOCIADO
+
+Total General....................................... 15.590.978.893.795,600. ..........28.565.128.551.864,000
+Total Mercado Garantizado (PPT). .... 11.281.978.136.093,600. ..........17.000.531.674.220,000
+Total Contado........................................ 8.633.647.515.569,590. ..........19.136.118.084.115,200
+Títulos Públicos..................................... 4.324.506.070.990,000. ............ 7.247.910.121.155,980
+Renta Variable....................................................45.452.749,590. ............... 220.402.222.622,159
+Acciones..............................................................25.492.285,590. ................. 54.729.308.350,500
+Cedears...............................................................19.153.533,000. ............... 162.334.527.484,880
+Cupones Acciones. .............................................................0,000. ..........................................0,000
+Cupones de Acciones a Plazo. ..........................................0,000. ..........................................0,000
+Total Renta Fija...................................... 8.633.602.062.820,000. ..........18.915.715.861.493,200
+Oblig. Negociables.............................................95.234.128,000. ............... 103.208.862.690,660
+Opciones.................................................................. 179.807,000. ................... 2.757.899.439,600
+Cauciones. ............................................. 6.956.235.694.597,000. ............ 9.352.705.633.534,700
+Futuros.................................................................................0,000. ..........................................0,000
+Futuros Indice. ....................................................................0,000. ..........................................0,000
+Futuros Moneda. ................................................................0,000. ..........................................0,000
+Prestamos. ....................................................1.095.503.822,000. ................. 73.546.934.776,690
+Plazo.....................................................................................0,000. ..........................................0,000
+Plazo por Lotes PPT............................................................0,000. ..........................................0,000
+Renta Fija Plazo PPT. ..........................................................0,000. ..........................................0,000
+SENEBI. .................................................. 4.309.000.757.702,000. ..........11.564.596.877.645,700
+SENEBI Renta Fija. ................................ 4.309.000.757.702,000. ..........11.564.596.877.645,700
+SENEBI Títulos Públicos. ...................... 4.273.335.664.402,000. ..........10.921.145.570.807,800
+SENEBI Títulos Públicos Ctdo. Inm.. ... 2.205.308.082.769,000. ............ 6.622.856.376.075,410
+
+ESPECIE
+
+VTO.
+
+TML7X
+TML7X
+TXD7X
+SE7X
+D15E7
+
+24
+Inm.
+24
+24
+24
+
+SENEBI Oblig. Negociables Ctdo. Inm..... 23.314.804.428,000. ............... 281.164.036.028,360
+SENEBI Oblig. Negociables 24Hs.. ........... 12.350.288.872,000. ............... 362.287.270.809,590
+Cantidad de operaciones en rueda del día de la fecha: 720.971
+(incluye 18.588 por Opciones)
+﻿
+
+TOTAL OPERADO
+
+118,083
+117,680
+298,208
+109,255
+162.350,000
+
+439.453.841.505,780
+438.016.400.003,160
+417.140.985.504,330
+313.272.359.428,490
+294.438.815.549,800
+
+PRECIO
+
+VARIACION %
+
+PRINCIPALES ALZAS
+ESPECIE		
+MPC
+SAMID
+ANT
+CSCOC
+ANTD
+
+4,500
+0,220
+17.900,000
+26,670
+10,770
+
+23,960
+15,180
+10,970
+10,700
+10,340
+
+PRINCIPALES BAJAS
+ESPECIE		
+BPC
+SATLC
+RGTID
+HAVAD
+BNGC
+
+PRECIO
+
+VARIACION %
+
+8,720
+2,900
+5,650
+2,250
+17,830
+
+-9,880
+-9,370
+-6,910
+-13,460
+-12,080
+
+BANCO DE LA NACION ARGENTINA
+COTIZACIONES DE DIVISAS EN EL MERCADO LIBRE
+DE CAMBIOS AL CIERRE DE LAS OPERACIONES
+DEL DIA DE LA FECHA.
+DIVISAS
+
+TIPO
+COMPRADOR
+$
+
+TIPO
+VENDEDOR
+$
+
+Dolar U.S.A
+Libra Esterlina
+Euro
+Franco Suizos *
+YENES *
+Dolares Canadienses *
+Coronas Danesas *
+Coronas Noruegas *
+Coronas Suecas *
+Yuan *
+Dolar Australiano
+
+1.620,0000
+2.064,8520
+1.727,5680
+186.991,3820
+1.001,2216
+112.757,4071
+23.090,6374
+16.243,7725
+15.375,4808
+236.277,1621
+1.051,3800
+
+1.629,0000
+2.081,2104
+1.741,2381
+188.285,4520
+1.008,5615
+113.554,1414
+23.378,8115
+16.492,1443
+15.622,2601
+248.091,0202
+1.060,4790
+
+SENEBI Títulos Públicos 24Hs.. ........... 2.068.027.581.633,000. ............ 4.298.289.194.732,330
+SENEBI Oblig. Negociables. ...................... 35.665.093.300,000. ............... 643.451.306.837,950
+
+ULTIMO
+
+Dolar U.S.A.
+
+COTIZACIÓN DOLAR BILLETE
+$
+1.605,00
+
+(*) Cotización cada 100 unidades		
+
+VOLVER AL INICIO
+
+$
+1.655,00
+
+
+=== página 36 ===
+Boletín Diario de la BCBA, miércoles 23 de diciembre de 2026
+
+36
+
+TITULOS PUBLICOS
+ADECUACION DE MONTOS LISTADOS
+RECINTO DE SOCIOS
+Sarmiento 299
+AVISO
+ADECUACIÓN DE MONTOS LISTADOS
+DE TÍTULOS PÚBLICOS
+Emisor: Gobierno Nacional
+En virtud de lo solicitado por el Ministerio de Economía de la
+Nación, esta Bolsa de Comercio, en ejercicio de las actividades
+delegadas de conformidad al art. 32 inc. b) de la Ley 26.831, ha
+resuelto establecer los montos listados de los instrumentos que
+a continuación se detallan, quedando el valor nominal de los
+mismos según se indica:
+Denominación
+
+V/nominal listado
+
+BONO DEL TESORO NACIONAL
+CAPITALIZABLE EN PESOS CON
+VENCIMIENTO 15 DE ENERO DE
+2027 (T15E7)
+
+$ 12.517.712.483.165.-.
+
+LETRA DEL TESORO NACIONAL
+CAPITALIZABLE EN PESOS CON
+VENCIMIENTO 26 DE FEBRERO
+DE 2027 (S26F7)
+
+$ 2.119.665.783.619.-.
+
+BONO DEL TESORO NACIONAL
+CAPITALIZABLE EN PESOS CON
+VENCIMIENTO 30 DE ABRIL DE
+2027 (T30A7)
+
+$ 12.151.646.302.760.-.
+
+Buenos Aires, 22 de diciembre de 2026.
+
+AVISO
+ADECUACIÓN DE MONTOS LISTADOS
+DE TÍTULOS PÚBLICOS
+Emisor: Gobierno Nacional
+En virtud de lo solicitado por el Ministerio de Economía de la
+Nación, esta Bolsa de Comercio, en ejercicio de las actividades
+delegadas de conformidad al art. 32 inc. b) de la Ley 26.831, ha
+resuelto establecer los montos listados de los instrumentos que
+a continuación se detallan, quedando el valor nominal de los
+mismos según se indica:
+
+Denominación
+
+V/nominal listado
+
+BONO DEL TESORO NACIONAL
+CAPITALIZABLE EN PESOS CON
+VENCIMIENTO 15 DE ENERO DE
+2027 (T15E7)
+
+$ 12.518.145.041.000.-.
+
+LETRA DEL TESORO NACIONAL
+CAPITALIZABLE EN PESOS CON
+VENCIMIENTO 26 DE FEBRERO
+DE 2027 (S26F7)
+
+$ 2.120.327.631.011.-.
+
+BONO DEL TESORO NACIONAL
+CAPITALIZABLE EN PESOS CON
+VENCIMIENTO 30 DE ABRIL DE
+2027 (T30A7)
+
+$ 12.152.146.621.199.-.
+
+BIBLIOTECA
+Sala de lectura
+Consultas, entrega diario “La Bolsa”
+suscriptores
+
+10 a 18 hs.
+
+10 a 18 hs.
+10 a 18 hs.
+
+HEMEROTECA
+
+10 a 18 hs.
+
+CONTADURÍA
+Caja
+Registro de Contratos
+
+11 a 16 hs.
+
+ADMINISTRACIÓN
+25 de Mayo 347 2º entrepiso
+Tramitación solicitudes de socios
+Suscripciones al Boletín Diario y/o
+Boletín Semanal “La Bolsa”
+Compras
+
+10 a 16 hs.
+10 a 18 hs.
+
+SECRETARÍA ADMINISTRATIVA Y EVENTOS
+Consultas en general
+
+10 a 18 hs.
+
+EDICTOS
+T.E. 4316-7148
+
+10 a 17 hs.
+
+BOLETÍN
+T.E. 4316-7084
+Publicidad, Títulos Perdidos, etc.
+Sarmiento 299 piso 2º
+
+11 a 16 hs.
+
+VALORES MOBILIARIOS
+T.E. 4316-7159 Fax 4316-7121
+Atención sociedades que cotizan,
+recepción documentación, etc.
+Sarmiento 299 piso 2º
+
+10 a 18hs.
+
+BALANCES
+T.E. 4316-7100 Fax 4316-7128
+Recepción Balances sociedades
+y demás documentación contable
+Sarmiento 299 piso 2º
+
+10 a 18 hs.
+
+INFORMACIÓN SOCIETARIA
+T.E. 4316-7100
+Recepción información relevante de
+Sociedades que cotizan
+Sarmiento 299 piso 2º
+
+10 a 18hs.
+
+HORARIO DE OPERACIONES
+
+10.30 a 18hs.
+
+SESIÓN CONTINUA DE NEGOCIACIÓN
+
+10.30 a 18hs.
+
+CONMUTADOR BOLSA
+
+4316-7000
+
+Buenos Aires, 23 de diciembre de 2026.
+
+VOLVER AL INICIO
+
+
+=== página 37 ===
+Boletín Diario de la BCBA, miércoles 23 de diciembre de 2026
+
+37
+
+PAGO DE INTERESES Y/O AMORTIZACION
+MUNICIPALIDAD DE GODOY CRUZ
+Aviso de Pago
+Municipalidad de Godoy Cruz
+LETRAS SVS GODOY CRUZ SERIE IV Garantizadas
+Informamos que el día 29 de diciembre de 2026 procederemos
+a realizar el pago de servicios de intereses y amortización de
+capital correspondiente a las LETRAS SVS GODOY CRUZ SERIE
+IV Garantizadas por un V/N de $800.000.000, emitidas el 25 de
+noviembre de 2026, de acuerdo a los términos y condiciones de
+la emisión, según el siguiente detalle:
+Pago de Servicio Nro.: 1
+Período: 25 de noviembre de 2026 al 28 de diciembre de 2026.
+Fecha de Pago: 29 de diciembre de 2026.
+Tasa de Referencia: 24,2202%
+Tasa TAMAR + 3,5 % puntos básicos anuales 27,7202%
+Intereses Pagaderos del período en Pesos: $ 20.657.244,93
+(Pesos veinte millones seiscientos cincuenta y siete mil
+doscientos cuarenta y cuatro con noventa y tres centavos.)
+Porcentaje de Interés que se paga sobre V.N. inicial: 2,5822%
+Pago de Amortización de Capital Moneda de pago: Pesos
+Argentinos
+Pago de Capital: $800.000.000 (Pesos ochocientos millones)
+equivalente al 100% (cien por ciento) del capital de las
+obligaciones negociables.
+Fecha de puesta a disposición: 29/12/2026
+Agente de pago y domicilio: Caja de Valores S.A., 25 de mayo
+362, Capital Federal
+Horario dentro del cual se efectuará el pago: de 10 a 14
+horas.
+Moneda de pago: Pesos
+Se destaca que Caja de Valores S.A. tomará los recaudos necesarios para la acreditación de los fondos correspondientes a los respectivos tenedores LETRAS SVS GODOY CRUZ
+SERIE IV Garantizadas
+Cdor. Miguel J. Catalano
+Secretario de Hacienda
+Municipalidad de Godoy Cruz
+
+REPUBLICA ARGENTINA - PODER EJECUTIVO NACIONAL
+Nota
+Número: NO-2026-123152470-APN-DADP#MEC
+CIUDAD DE BUENOS AIRES
+Miércoles 23 de Diciembre de 2026
+Referencia: BONAR 6% VTO 2027
+Con Copia A:
+De mi mayor consideración:
+Me dirijo a Uds. a fin de informar el valor del cupón de renta
+del “Bono del Tesoro Nacional en dólares estadounidenses
+6% con vencimiento 29 de octubre de 2027”.
+BONAR 2027 - ISIN AR0676997536 - Código CVSA 9385
+Nº de servicio: 10
+
+PROVINCIA DEL CHUBUT
+
+Período del servicio: 30/11/2026 - 30/12/2026
+Fecha de vencimiento: 30/12/2026
+Tasa de interés nominal anual: 6,00 %
+Mínima Denominación: VN USD 1
+Cupón de Renta: USD 0,005 c/ VNO USD 1
+Sin otro particular saluda atte.
+
+Alejandro Gustavo Granieri
+Coordinador
+Dirección de Administración de la Deuda Pública
+Ministerio de Economía
+
+VOLVER AL INICIO
+
