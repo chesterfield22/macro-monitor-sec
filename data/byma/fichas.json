@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-29T15:16:08-03:00",
+ "corrida": "2026-12-29T18:48:31-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -2482,12 +2482,6 @@
    "http": 200,
    "montoNominal": 291452393321,
    "montoResidual": 291452393321
-  },
-  "PBA7D": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 274689290151,
-   "montoResidual": 274689290151
   },
   "PBA7X": {
    "estado": "OK",
