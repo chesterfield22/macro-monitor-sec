@@ -6,7 +6,7 @@
  ],
  "boletines_leidos": [],
  "byma_ok": true,
- "corrida": "2026-12-30T14:57:27-03:00",
+ "corrida": "2026-12-30T18:16:30-03:00",
  "fichas_ok": 651,
  "fichas_pedidas": 441,
  "inicio_http": 200,
@@ -16,12 +16,12 @@
   "fallas": 0,
   "listados": {
    "lebacs": 195,
-   "public-bonds": 575
+   "public-bonds": 576
   },
   "motivos_falla": {},
   "sin_ficha": [],
   "subsoberanas": 264
  },
  "tickers_nuevos": [],
- "ultima_ok": "2026-12-30T14:57:27-03:00"
+ "ultima_ok": "2026-12-30T18:16:30-03:00"
 }

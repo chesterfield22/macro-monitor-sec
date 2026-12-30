@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-30T14:57:27-03:00",
+ "corrida": "2026-12-30T18:16:30-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -2479,12 +2479,6 @@
    "montoNominal": 291452393321,
    "montoResidual": 291452393321
   },
-  "PBA7D": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 274689290151,
-   "montoResidual": 274689290151
-  },
   "PBA7X": {
    "estado": "OK",
    "http": 200,
@@ -3494,6 +3488,12 @@
    "http": 200,
    "montoNominal": 98000000,
    "montoResidual": 67620000
+  },
+  "TUCS4": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 400000000,
+   "montoResidual": 80000000000
   },
   "TX26": {
    "estado": "Sin datos",
