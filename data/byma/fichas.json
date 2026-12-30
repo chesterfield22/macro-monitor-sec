@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-30T00:01:41-03:00",
+ "corrida": "2026-12-30T14:57:27-03:00",
  "fichas": {
   "AE38": {
    "estado": "OK",
@@ -1052,10 +1052,8 @@
    "http": 200
   },
   "BYCXO": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 71863952,
-   "montoResidual": 71863952
+   "estado": "Sin datos",
+   "http": 200
   },
   "BYY1O": {
    "estado": "OK",
@@ -1418,10 +1416,8 @@
    "montoResidual": 70381079
   },
   "CS51O": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 46778518,
-   "montoResidual": 0
+   "estado": "Sin datos",
+   "http": 200
   },
   "CS52O": {
    "estado": "OK",
@@ -2483,6 +2479,12 @@
    "montoNominal": 291452393321,
    "montoResidual": 291452393321
   },
+  "PBA7D": {
+   "estado": "OK",
+   "http": 200,
+   "montoNominal": 274689290151,
+   "montoResidual": 274689290151
+  },
   "PBA7X": {
    "estado": "OK",
    "http": 200,
@@ -3493,12 +3495,6 @@
    "montoNominal": 98000000,
    "montoResidual": 67620000
   },
-  "TUCS4": {
-   "estado": "OK",
-   "http": 200,
-   "montoNominal": 400000000,
-   "montoResidual": 80000000000
-  },
   "TX26": {
    "estado": "Sin datos",
    "http": 200
@@ -4055,7 +4051,7 @@
    "estado": "OK",
    "http": 200,
    "montoNominal": 500224554,
-   "montoResidual": 641005276.24
+   "montoResidual": 357303252
   },
   "YMCJO": {
    "estado": "OK",
