@@ -1,0 +1,522 @@
+Boletín Diario BCBA 29/12/2026 — BYMA Open Data, id 507068 (https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/sba/download/507068). Páginas con "Adecuación de montos listados" y la siguiente, texto de pdftotext (orden de lectura).
+
+=== página 1 ===
+LA BOLSA
+
+Boletín Diario
+
+martes 29 de diciembre de 2026
+
+Año CXX - N° 17.860
+
+Este Boletín se emite por la Bolsa de Comercio de Buenos Aires por cuenta y orden Bolsas y Mercados Argentinos S.A.,
+como Entidad Calificada según Resolución Nº 18.629 de la CNV y en ejercicio de las facultades delegadas conforme al art. 32, inc. g) de la Ley 26.831
+
+INDICE
+RESUMEN Y PRECIOS DE CIERRE - PROMEDIO PONDERADO
+
+• Resumen Diario............................................................................. 2
+• Operaciones contado..............................................................3/11
+• Opciones. ..................................................................................... 12
+• Tasa de pases y cauciones......................................................... 12
+INFORMACIONES SOBRE
+SOCIEDADES ANONIMAS
+
+• Artículo 23 del Reglamento de Listado y/o Capítulo XXI
+de las Normas de la CNV...................................................... 13/15
+
+• Resolución de Asamblea. ..................................................... 15/16
+• Nómina de Directorio. .......................................................... 16/17
+• Reporte de Sustentabilidad. ...................................................... 17
+OBLIGACIONES NEGOCIABLES
+
+• Resolución de Asamblea. ........................................................... 17
+• Pago de Intereses y/o Amortización......................................... 18
+CEDEARS................................................................................. 18/19
+
+• Cancelación de Listado............................................................... 20
+• Pago de Dividendo. ............................................................... 20/22
+
+ANEXO I
+(PPT Prioridad-Precio-Tiempo e información Complementaria)
+OPERACIONES DE VALORES DE RENTA VARIABLE
+
+• Acciones Indice MSCI BYMA Argentina............................... 30/52
+• Acciones Panel General........................................................ 52/62
+• Certificado de Valores de Renta Variable. ...............................62
+• Cedears.................................................................................62/170
+• Fondos Cerrados de Inversion Cuotapartes..........................170
+OPERACIONES DE VALORES DE RENTA FIJA
+
+• Valores Públicos. ...............................................................171/423
+• Obligaciones Negociables. ...............................................423/452
+• Certificado de Participación.....................................................452
+• Títulos de Deuda. ......................................................................452
+OPCIONES
+
+• Operaciones de Opciones................................................453/468
+• Operaciones de Pases y Cauciones.................................469/505
+• Sociedades que se encuentran en “Negociaciones
+Especiales”. ................................................................................505
+
+• Préstamos de Títulos. .......................................................506/507
+ANEXO II
+Negociación Bilateral SENEBI e Información complementaria.
+
+TITULOS PUBLICOS
+
+• Adecuación de Montos Listados. .............................................. 22
+• Pago de Intereses y/o Amortización................................... 22/23
+FIDEICOMISOS FINANCIEROS............................................ 23/24
+
+• Pago de Intereses y/o Amortización................................... 24/27
+• Asambleas a realizarse de Sociedades
+Admitidas a Cotizar .................................................................... 28
+
+• CAMARAS GREMIALES Y MERCADOS..................................... 28
+
+SECUENCIA DE PRECIOS DE COMPRAS Y VENTAS
+REGISTRADAS EN SENEBI .(Segmento de Negociacion Bilateral)
+
+• Títulos Públicos. ................................................................508/517
+• Obligaciones Negociables................................................517/522
+• Títulos de Deuda.......................................................................522
+• Certificados de Participación...................................................522
+• Fondos Comunes Cerrados de Inversión
+Valor de Libros de su Cuota Parte unitaria...................523/557
+Se incluyen en la presente edición:
+
+• Síntesis Información Contable Ingresada, Situación
+• EDICTOS. ...................................................................................... 29
+
+Reglamentaria y Calendario de Vencimientos.
+
+
+=== página 2 ===
+LA BOLSA
+
+Resumen Diario
+Año CXX - N° 17.860
+
+martes 29 de diciembre de 2026
+
+EVOLUCION DEL MSCI MERVAL
+
+RESUMEN BURSATIL
+INDICE MSCI BYMA ARGENTINA- GENERAL
+Actual		
+﻿
+
+90.454,910
+		
+
+Anterior		
+90.500,550
+
+Variación %
+-0,001
+
+INDICE MSCI MERVAL
+
+Actual		
+
+Anterior		
+
+		
+93.189,850
+
+93.338,180
+
+Variación %
+-0,002
+
+ESPECIES CON MAYOR NEGOCIACION
+
+ESPECIES
+Alza 544
+CONTADO
+
+Baja 983
+VALOR NOMINAL
+
+Sin cambio 137
+VALOR NEGOCIADO
+
+Total General. ......................................14.081.439.868.832,300........... 24.345.468.995.543,200
+Total Mercado Garantizado (PPT).....10.504.713.887.072,300........... 15.609.481.515.766,600
+Total Contado. .......................................7.570.932.316.937,310........... 15.758.470.439.332,200
+Títulos Públicos. ....................................3.993.775.794.581,000..............6.651.537.019.166,210
+Renta Variable. .................................................328.613.465,310.................246.319.393.553,520
+Acciones. .............................................................40.042.590,310...................77.146.742.658,640
+Cedears................................................................18.659.683,000.................165.876.197.579,700
+Cupones Acciones............................................................... 0,000............................................0,000
+Cupones de Acciones a Plazo............................................ 0,000............................................0,000
+Total Renta Fija......................................7.570.603.703.472,000........... 15.512.151.045.778,400
+Oblig. Negociables. ..........................................101.927.131,000.................124.626.546.832,912
+Opciones. ................................................................. 196.540,000..................... 3.114.063.127,600
+Cauciones...............................................6.509.261.525.449,000..............8.520.923.537.207,540
+Futuros. ................................................................................ 0,000............................................0,000
+Futuros Indice...................................................................... 0,000............................................0,000
+Futuros Moneda.................................................................. 0,000............................................0,000
+Prestamos. .....................................................1.245.829.906,000...................62.960.955.877,070
+Plazo...................................................................................... 0,000............................................0,000
+Plazo por Lotes PPT. ........................................................... 0,000............................................0,000
+Renta Fija Plazo PPT............................................................ 0,000............................................0,000
+SENEBI. ...................................................3.576.725.981.760,000..............8.735.987.479.778,220
+SENEBI Renta Fija. .................................3.576.725.981.760,000..............8.735.987.479.778,220
+SENEBI Títulos Públicos........................3.559.199.132.996,000..............8.146.786.426.876,980
+SENEBI Títulos Públicos Ctdo. Inm.. ...1.836.745.729.732,000..............4.099.201.009.291,140
+
+ESPECIE
+
+VTO.
+
+S2F7X
+TXD7X
+TXD7X
+AL30
+S2F7X
+
+24
+24
+Inm.
+Inm.
+Inm.
+
+SENEBI Oblig. Negociables Ctdo. Inm.. ......5.209.205.651,000.................283.820.119.148,980
+SENEBI Oblig. Negociables 24Hs.............. 12.317.643.113,000.................305.380.933.752,280
+Cantidad de operaciones en rueda del día de la fecha: 843.548
+(incluye 17.955 por Opciones)
+﻿
+
+102,260
+298,015
+297,811
+87.960,000
+102,190
+
+TOTAL OPERADO
+255.276.967.912,700
+253.260.376.428,960
+246.860.703.838,410
+242.590.531.214,004
+229.069.455.600,150
+
+PRINCIPALES ALZAS
+ESPECIE		
+
+PRECIO
+
+TC
+MUXC
+MRNAD
+CSNA3
+TGSUB
+
+VARIACION %
+
+8,150
+5,290
+14,000
+984,000
+8.290,000
+
+9,980
+9,070
+8,520
+7,180
+29,730
+
+PRINCIPALES BAJAS
+ESPECIE		
+HIMSC
+TECOC
+SATLC
+BIOXD
+EDNB
+
+PRECIO
+
+VARIACION %
+
+3,200
+2,250
+2,600
+0,168
+1.262,000
+
+-8,300
+-7,970
+-6,970
+-6,660
+-43,120
+
+BANCO DE LA NACION ARGENTINA
+COTIZACIONES DE DIVISAS EN EL MERCADO LIBRE
+DE CAMBIOS AL CIERRE DE LAS OPERACIONES
+DEL DIA DE LA FECHA.
+DIVISAS
+
+TIPO
+COMPRADOR
+$
+
+TIPO
+VENDEDOR
+$
+
+Dolar U.S.A
+Libra Esterlina
+Euro
+Franco Suizos *
+YENES *
+Dolares Canadienses *
+Coronas Danesas *
+Coronas Noruegas *
+Coronas Suecas *
+Yuan *
+Dolar Australiano
+
+1.620,0000
+2.061,1260
+1.720,6020
+186.496,0974
+995,0677
+112.467,6000
+23.001,5395
+16.153,1948
+15.297,0410
+237.772,1611
+1.051,5420
+
+1.629,0000
+2.077,4637
+1.734,2334
+187.786,8411
+1.002,3696
+113.262,6026
+23.289,1164
+16.400,9355
+15.543,2347
+249.660,7692
+1.060,6419
+
+SENEBI Títulos Públicos 24Hs..............1.722.453.403.264,000..............4.047.585.417.585,840
+SENEBI Oblig. Negociables........................ 17.526.848.764,000.................589.201.052.901,260
+
+ULTIMO
+
+Dolar U.S.A.
+
+COTIZACIÓN DOLAR BILLETE
+$
+1.605,00
+
+(*) Cotización cada 100 unidades		
+
+VOLVER AL INICIO
+
+$
+1.655,00
+
+
+=== página 22 ===
+22
+
+Boletín Diario de la BCBA, martes 29 de diciembre de 2026
+BANCO COMAFI S.A.
+C.A.B.A., 29 de diciembre de 2026
+Bolsa de Comercio de Buenos Aires
+Gerencia Técnica y de Valores Negociables
+Comisión Nacional de Valores
+Gerencia de Emisoras
+
+PAGO DE INTERESES Y/O AMORTIZACION
+REPUBLICA ARGENTINA - PODER EJECUTIVO NACIONAL
+Nota
+Número: NO-2026-124066667-APN-DADP#MEC
+
+ANUNCIO DE DIVIDENDO
+Mediante la presente cumplimos en informar que el emisor de
+los siguientes títulos subyacentes de CEDEAR ha anunciado el
+pago del siguiente dividendo en Efectivo:
+Especie: ARCOS DORADOS HOLDING INC.
+Código Caja de Valores: 8496
+ISIN: ARBCOM460135
+CUSIP (títulos valores subyacentes): G0457F107
+Fecha de Registro: 23/12/2026
+Fecha Ex Date en USA: 23/12/2026
+Fecha de Pago: 29/12/2026
+Ratio a pagar por valor subyacente: 0,07
+Ratio (Cedear/Valor Subyacente): 0,5
+Ratio a pagar por Cedears (Imp. Bruto): U$D 0,140000
+Retenciones 0 %: U$D 0,000000
+Comisión (7%): U$D 0,009800
+IVA: U$D 0,002058
+Ratio a pagar por CEDEARs (Imp. Neto): U$D 0,128142
+Lugar de Pago: Caja de Valores S.A.
+Nro. de CEDEAR emitidos al Día de Registro: 235.096,00
+Total a pagar en USD (Ratio x CEDEAR emitidos): U$D
+30.125,67
+BANCO COMAFI S.A.
+Valeria Sabrina Amado
+Apoderada
+*La comisión aplicada corresponde a lo informado en el hecho
+relevante publicado con fecha 01/09/2022.
+
+TITULOS PUBLICOS
+
+CIUDAD DE BUENOS AIRES
+Lunes 28 de Diciembre de 2026
+Referencia: BONOS DISCOUNT EN PESOS 5,83% 2033
+Con Copia A:
+De mi mayor consideración:
+Me dirijo a Uds. a fin de informar el valor del cupón de renta y
+de amortización de los “Bonos de la República Argentina con
+descuento en PESOS 5,83% 2033”.
+DISCOUNT PESOS:
+
+– Código ISIN ARARGE03E121- Código CVSA: 45696
+– Código ISIN ARARGE03G696- Código CVSA: 5444
+Fecha de Emisión: 31/12/2003
+Nº de servicio: 46
+Período del servicio: 30/06/2026 - 31/12/2026
+Fecha de vencimiento: 31/12/2026
+Tasa de interés: 5,83 % p.a.
+Variación del CER a aplicar: 611,8316
+Coeficiente de Capitalización al 31/12/13: 1,2699357
+Mínima Denominación: VN $1
+Valor Residual: 0,75
+Cupón de Renta: $ 16,9868737 c/ VN $1
+Cupón de Amortización: $ 38,8493395 c/ VN $1
+Sin otro particular saluda atte.
+
+ADECUACION DE MONTOS LISTADOS
+
+Adriana Beatriz Altieri
+Directora
+Dirección de Administración
+de la Deuda Pública
+Ministerio de Economía
+
+AVISO
+ADECUACIÓN DE MONTOS LISTADOS DE
+TÍTULOS PÚBLICOS
+Emisor: Gobierno Nacional
+En virtud de lo solicitado por el Ministerio de Economía de la
+Nación, esta Bolsa de Comercio, en ejercicio de las actividades
+delegadas de conformidad al art. 32 inc. b) de la Ley 26.831, ha
+resuelto establecer los montos listados de los instrumentos que
+a continuación se detallan, quedando el valor nominal de los
+mismos según se indica:
+Denominación
+
+V/nominal listado
+
+BONO DEL TESORO NACIONAL
+CAPITALIZABLE EN PESOS CON
+VENCIMIENTO 15 DE ENERO DE
+2027 (T15E7)
+
+$ 5.353.949.375.975.-.
+
+LETRA DEL TESORO NACIONAL
+CAPITALIZABLE EN PESOS CON
+VENCIMIENTO 29 DE ENERO DE
+2027 (S29E7)
+
+$ 5.983.404.509.210.-.
+
+BONO DEL TESORO NACIONAL
+CAPITALIZABLE EN PESOS CON
+VENCIMIENTO 30 DE ABRIL DE
+2027 (T30A7)
+
+$ 20.836.919.432.370.-.
+
+REPUBLICA ARGENTINA – PODER EJECUTIVO NACIONAL
+Nota
+Número: NO-2026-124069734-APN-DADP#MEC
+CIUDAD DE BUENOS AIRES
+Lunes 28 de Diciembre de 2026
+Referencia: BONOS CUASI PAR EN PESOS 3,31% 2045
+Con Copia A:
+
+Buenos Aires, 29 de diciembre de 2026.
+
+De mi mayor consideración:
+Me dirijo a Uds. a fin de informar los valores del cupón de renta
+de los “Bonos de la República Argentina Cuasipar en Pesos
+3,31 % 2045”.
+
+VOLVER AL INICIO
+
+
+=== página 23 ===
+Boletín Diario de la BCBA, martes 29 de diciembre de 2026
+CUASIPAR PESOS – Código ISIN ARARGE03E139- Código CVSA:
+45697
+Fecha de Emisión: 31/12/2003
+Nº de servicio: 26
+Período del servicio efectivo: 30/06/2026 – 31/12/2026
+Fecha de vencimiento: 31/12/2026
+Tasa de interés: 3,31 % p.a.
+Variación del CER a aplicar: 611,8316
+Coeficiente de Capitalización al 31/12/13: 1,3885916
+Mínima Denominación: VN $1
+Cupón de Renta: $ 14,0606188 c /VN $ 1
+Sin otro particular saluda atte.
+Adriana Beatriz Altieri
+Directora
+Dirección de Administración
+de la Deuda Pública
+Ministerio de Economía
+
+23
+
+FIDEICOMISOS FINANCIEROS
+TMF TRUST COMPANY (ARGENTINA) S.A.
+Ciudad de Buenos Aires, 21 de diciembre de 2026
+Señores
+Comisión Nacional de Valores
+Gerencia de Fideicomisos Financieros
+Presente
+Señores
+Bolsas y Mercados Argentinos
+Presente
+Señores
+A3 Mercados S.A.
+Presente
+De nuestra mayor consideración:
+Ref.: Fideicomiso Financiero Vicentin Exportaciones VIII.
+Hecho relevante | Concurso Preventivo. Cobro de primera
+cuota del acuerdo concordatario homologado.
+Nos dirigimos a Ustedes en nuestro carácter de apoderados de
+TMF Trust Company (Argentina) S.A., fiduciario del Fideicomiso
+Financiero Vicentin Exportaciones VIII (respectivamente, el “Fiduciario” y el “Fideicomiso”), y no a título personal, en cumplimiento de lo establecido en el Capítulo I del Título XII de las Normas de la Comisión Nacional de Valores (Texto Ordenado 2013
+y sus complementarias y modificatorias).
+En relación con el concurso preventivo de Vicentin S.A.I.C. (“Vicentin”), y conforme fuera oportunamente informado al público
+inversor, con fecha 18 de diciembre de 2025 el juez a cargo del
+concurso resolvió homologar la propuesta concordataria formulada por Grassi S.A. en el marco del proceso de salvataje de
+Vicentin, cuya homologación adquirió posteriormente firmeza.
+Al respecto, se informa que, con fecha 18 de diciembre de 2026,
+el Fiduciario recibió de Vicentin el pago correspondiente a la primera cuota prevista bajo el acuerdo concordatario homologado, por la suma de $ 2.817.500.000 (pesos dos mil ochocientos
+diecisiete millones quinientos mil), equivalente a USD 1.750.000
+(dólares estadounidenses un millón setecientos cincuenta mil).
+El importe de dicha cuota resulta de aplicar al crédito verificado
+del Fideicomiso, de USD 50.000.000, la quita del 65% prevista
+en el acuerdo concordatario, determinando así un capital a recuperar de USD 17.500.000, pagadero en diez cuotas anuales
+iguales de USD 1.750.000 cada una.
+A efectos de determinar el importe pagadero en pesos, se aplicó el tipo de cambio de referencia Comunicación “A” 3500 del
+Banco Central de la República Argentina, correspondiente al día
+hábil anterior a la fecha de pago, de $ 1.610 por dólar estadounidense.
+Asimismo, se aclara que, conforme a los términos de la propuesta homologada, durante el primer año de gracia no se
+devengan intereses, por lo que el pago recibido corresponde
+exclusivamente a amortización de capital.
+En relación con los fondos recibidos, el Fiduciario procederá a
+practicar las provisiones necesarias para atender el pago de los
+gastos del Fideicomiso devengados y pendientes de cancelación, así como las previsiones correspondientes a gastos e impuestos que se devengarán en el futuro.
+Una vez determinadas dichas provisiones y previsiones, el Fiduciario procederá a adquirir dólares estadounidenses con los
+
+VOLVER AL INICIO
+
