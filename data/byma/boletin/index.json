@@ -358,13 +358,14 @@
   "paginas": 0
  },
  "2026-12-31": {
-  "actualizado": "2027-01-01T00:16:56-03:00",
+  "actualizado": "2027-01-01T15:27:55-03:00",
   "error": "índice vacío (HTTP 200)",
   "estado": "PENDIENTE"
  },
  "2027-01-01": {
-  "actualizado": "2027-01-01T00:16:56-03:00",
-  "error": "índice vacío (HTTP 200)",
-  "estado": "PENDIENTE"
+  "actualizado": "2027-01-01T15:27:55-03:00",
+  "error": "índice: HTTP 400 ",
+  "estado": "FALLA",
+  "intentos": 1
  }
 }
